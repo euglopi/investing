@@ -29,7 +29,8 @@ Last updated: 2026-12-05
 - Every stock report follows [theses/_template.md](theses/_template.md): status, verdict, key unknown, confidence; sections 0–7 in checklist order, each headed with its result; catalysts; short-term call; changes; sources. No checklist table: pass criteria live only in the [Stock Buy Checklist](stock-buy-checklist.md).
 - Say everything once. No number, point or meaning appears twice in a report. Simple and concise wins: fewest words, tables over prose.
 - Reports hold facts, results and important commentary (for example, analyst ratings, what the price implies). No calculation notes or method explanations; those rules live here.
-- Answer every item with the latest measured number and its date. Never write "recheck later"; do the research.
+- No lazy answers, ever. Answer every item with the latest measured number and its date; never write "recheck later," "unknown" or "not set" without first checking primary sources (filings, company releases, SEC records). If something truly isn't public, say what is known and when it's expected.
+- Report what happened, not what was expected: confirm events (for example, a missed filing) against the record before stating them as fact.
 - No jargon (for example "priced for a cliff," "binary event," "guide"). Use plain words; define a needed term once.
 - Every number carries a date. Personal positions (cost, gain/loss) go in chat only, never the repo.
 - Recent events go in section 0's evidence. Changes: one short line per update.

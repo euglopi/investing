@@ -9,7 +9,12 @@
 
 - **Market's view:** AI spending peaks, and legal and leadership trouble hurts the company.
 - **Evidence for:** record quarter (Nov 17); company expects $130B in sales next quarter, counting no China sales.
-- **Evidence against:** CEO Huang resigned Nov 12 (reported personal-conduct issues, alleged foreign intelligence investigation) and returned Nov 23; reported SEC civil probe; independent investigation ongoing; 10-Q missed its Dec 4 deadline; OpenAI, a big customer, behind its sales goals; stock -7.8% Dec 4.
+- **Evidence against:**
+  - CEO Huang resigned Nov 12 (reported personal-conduct issues, alleged foreign intelligence investigation) and returned Nov 23.
+  - Board investigation opened Nov 8, led by ex-federal prosecutor Joon Kim; reported SEC civil probe into whether Nvidia's disclosures misled investors (WSJ, Nov 17).
+  - Huang testified to Congress Dec 1 (House, closed) and Dec 3 (Senate, public), admitting for the first time that Nvidia chips were smuggled into China.
+  - No 10-Q or late-filing notice on SEC record by the Dec 4 deadline; no company comment.
+  - OpenAI, a big customer, behind its sales goals (WSJ, Dec 3); stock -7.8% Dec 4.
 
 ## 1. Size — Pass
 
@@ -53,7 +58,7 @@ $3.41T market cap (Dec 4, 2026).
 
 ## 5. Position size — Hold
 
-S&P 500 funds already hold about 7% Nvidia (earlier in 2026); count that toward the cap.
+S&P 500 funds already hold about 6.4% Nvidia (Nov 23); count that toward the cap.
 
 ## 6. Exit plan — Pass
 
@@ -70,10 +75,11 @@ Sell if:
 
 | Event | When |
 |---|---|
-| 10-Q | Dec 9 if extended |
+| 10-Q | Overdue; no new date given |
 | Fed meeting (a rate rise is expected) | Dec 8–9 |
-| Investigation / SEC probe results | Unknown |
-| Q4 FY27 earnings | Late Feb 2027 (not set) |
+| Commerce Secretary Lutnick's Senate interview on chip exports | Dec 17 |
+| Board investigation / SEC probe results | No date announced |
+| Q4 FY27 earnings | Late Feb 2027 (not announced; last year Feb 25) |
 
 ## Short-term (playbook) — No trade
 
@@ -84,12 +90,20 @@ The 10-Q could send the stock sharply up or down; no trade size makes that a goo
 | Date | Change |
 |---|---|
 | 2026-12-05 | Created; revised to the report standard. |
+| 2026-12-05 | Corrected 10-Q status (no extension filed); added investigation details, testimony, S&P weight, catalyst dates. |
 
 ## Sources
 
 - [Q3 FY27 results and balance sheet (Finviz/Nvidia)](https://finviz.com/news/424319/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
 - [Q3 FY27 details and Q4 sales forecast (StreetInsider)](https://www.streetinsider.com/dr/news.php?gfv=1&id=27363954)
 - [Huang resignation (Unite.AI)](https://unite.ai/nvidia-names-colette-kress-interim-ceo-following-huangs-resignation)
+- [Board investigation (The Next Web)](https://thenextweb.com/news/jensen-huang-nvidia-investigation-senate-lutnick-testify)
+- [SEC probe (Bloomberg Government)](https://news.bgov.com/securities-law/sec-is-probing-nvidia-amid-jensen-huangs-exit-wsj-reports)
+- [Senate testimony takeaways (NPR/OPB)](https://www.opb.org/article/2026/12/03/four-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony/)
+- [Lutnick Dec 17 interview (KTVU)](https://www.ktvu.com/news/nvidias-jensen-huang-faces-senate-showdown-thursday-after-unconvincing-house-session)
+- [S&P 500 weight (J.P. Morgan)](https://www.chase.com/personal/investments/learning-and-insights/article/sp-500-biggest-stocks-over-time)
+- [Q4 FY26 call date (Nvidia)](https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-fourth-quarter-financial-results-6916259)
+- SEC filing list through Dec 4: Robinhood
 - [Huang reinstatement 8-K (SEC)](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm)
 - [10-Q deadline (FourWeekMBA)](https://fourweekmba.com/ai-nvidia-holds-its-10-q-after-9-same-day-filings-due-dec-4/)
 - [10-Q delay tied to investigation (Emergent)](https://emergent.sh/news/nvidia-delays-10-q-filing-amid-sec)
