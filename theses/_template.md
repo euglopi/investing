@@ -1,23 +1,14 @@
 # Company (TICKER)
 
 **Status:** Buy / Starter / Hold / Hold, don't add / Watchlist / Pass
-**Price:** $0 (date) · **Market cap:** $0
+**Market cap:** $0 (date)
 **Verdict:** One sentence.
 **Key unknown:** The one thing that would change the call.
 **Confidence:** Low / Medium / High, and why in a few words.
 
-## Price scenarios (estimates)
-
-| Case | Earnings per share (next 12 months) | P/E | Price | vs. today |
-|---|---|---|---|---|
-| **Today (date)** | Reported (last 12 months) / consensus range | Trailing (Robinhood) / forward range | Official close | — |
-| Bear | | | | |
-| Base | | | | |
-| Bull | | | | |
-
-How built: EPS assumption × P/E assumption. P/E choices come from the 5-year range and the benchmarks below. The Today row is required: it shows where the stock sits now, so each scenario reads as a move from today.
-
 ## Checklist
+
+The Why column summarizes in words; numbers live only in the sections below.
 
 | # | Step | Pass if | Result | Why (fewest words) |
 |---|---|---|---|---|
@@ -27,7 +18,7 @@ How built: EPS assumption × P/E assumption. P/E choices come from the 5-year ra
 | 3 | Financial health | Free cash flow positive; net debt/EBITDA under 3 | | |
 | 4 | Valuation | P/E table filled; gap explained | | |
 | 5 | Position size | Under 5% to start; never over 10% | | |
-| 6 | Exit plan | Sell triggers written | | See sell triggers |
+| 6 | Exit plan | Sell triggers written | | |
 | 7 | Mechanics | Limit order; trade logged | | |
 
 ## 0. Why not an index fund?
@@ -35,7 +26,7 @@ How built: EPS assumption × P/E assumption. P/E choices come from the 5-year ra
 - **Market's view:**
 - **Our view:**
 - **Evidence for:**
-- **Evidence against:**
+- **Evidence against:** (include dated recent events here)
 
 ## 2. Business
 
@@ -53,20 +44,30 @@ How built: EPS assumption × P/E assumption. P/E choices come from the 5-year ra
 | Net debt / EBITDA | |
 | Share count trend | |
 
-## 4. Valuation
+## 4. Valuation (P/E)
+
+All P/E lives here: Today row, scenarios, benchmarks and PEG.
+
+| Case | P/E | Price | vs. today |
+|---|---|---|---|
+| **Today (date)** | Trailing (Robinhood) / forward range | Official close | — |
+| Bear: earnings __% below consensus | | | |
+| Base | | | |
+| Bull | | | |
+
+How built: price = consensus earnings × P/E, unless the case says otherwise. Name the forward P/E sources and which benchmark each scenario P/E comes from.
 
 Every row needs a number and a date. If one isn't available, write "n/a" and why.
 
-| P/E vs. | P/E (date) | Stock (trailing __x / forward __x) |
+| Benchmark | P/E (date) | Stock vs. it |
 |---|---|---|
-| Industry | | Above / below |
-| Closest rivals | | |
-| Own 5-year range | Low __x · median __x · high __x | Near low / mid / high |
+| Industry (forward) | | Above / below |
+| Closest rivals (forward) | | |
 | S&P 500 (forward) | | |
+| Own 5-year range (trailing) | Low __x · median __x · high __x | Near low / mid / high |
 | PEG (P/E ÷ expected EPS growth) | | |
 
-- **Leader?** Yes/No. Premium or discount, and why.
-- **Price assumes:**
+- **Leader?** Yes/No. Premium or discount, why, and what the price assumes.
 
 ## 6. Sell triggers
 
