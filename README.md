@@ -6,7 +6,8 @@ Notes and tools for buying stocks, kept as two separate strategies.
 - [Stock Buy Checklist](stock-buy-checklist.md): a pre-buy framework for long-term holds.
 
 **Stock research**
-- [Netflix (NFLX)](theses/nflx.md): watchlist. Bull and bear case, what the price assumes, checklist and catalysts.
+- [Netflix (NFLX)](theses/nflx.md): starter candidate. Bull and bear case, what the price assumes, checklist and catalysts.
+- [Nvidia (NVDA)](theses/nvda.md): hold, don't add until the delayed 10-Q is filed. Recent events, valuation, checklist and catalysts.
 
 **Short-term trading**
 - [Trading Playbook](trading-playbook.md): rules for trades held days to weeks.
