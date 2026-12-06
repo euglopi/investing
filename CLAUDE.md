@@ -34,7 +34,9 @@ Last updated: 2026-12-05
 - No jargon (for example "priced for a cliff," "binary event," "guide"). Say it in plain words; define a needed term once.
 - Label valuation as "P/E" (trailing, forward), not "x next year's earnings."
 - The Today row shows today's price and both P/Es: trailing (real reported earnings) and forward (analysts' estimate). Never call a forward P/E "actual."
-- Use one data source per number across a report. If sources disagree, say so.
+- Price: the official closing price, not the last trade.
+- Trailing P/E: Robinhood (sources agree on it).
+- Forward P/E and other estimates: show the range across sources that disagree, and name them. Scenario prices built on them are ranges too.
 - PEG uses expected EPS growth, never revenue growth.
 
 ## Research standards
