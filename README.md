@@ -6,8 +6,14 @@ Notes and tools for buying stocks, kept as two separate strategies.
 - [Stock Buy Checklist](stock-buy-checklist.md): a pre-buy framework for long-term holds.
 
 **Stock research** (every report follows the [template](theses/_template.md))
-- [Netflix (NFLX)](theses/nflx.md): starter candidate. Bull and bear case, what the price assumes, checklist and catalysts.
-- [Nvidia (NVDA)](theses/nvda.md): hold, don't add until the delayed 10-Q is filed. Recent events, valuation, checklist and catalysts.
+- [Netflix (NFLX)](theses/nflx.md): starter candidate.
+- [Nvidia (NVDA)](theses/nvda.md): hold, don't add until the delayed 10-Q is filed.
+- Hyperscalers (big cloud companies):
+  - [Microsoft (MSFT)](theses/msft.md): starter candidate. Top quality at a 5-year-low valuation.
+  - [Alphabet (GOOGL)](theses/googl.md): starter candidate. Net cash, cloud doubling, priced near the market.
+  - [Amazon (AMZN)](theses/amzn.md): watchlist. Free cash flow below zero during the AI build-out.
+  - [Meta (META)](theses/meta.md): watchlist. Selling stock and borrowing to fund AI.
+  - [Oracle (ORCL)](theses/orcl.md): pass. Fails financial health (debt, cash burn).
 
 **Short-term trading**
 - [Trading Playbook](trading-playbook.md): rules for trades held days to weeks.
@@ -16,5 +22,7 @@ Notes and tools for buying stocks, kept as two separate strategies.
 **Shared**
 - [Tracking Investor Trades](tracking-investor-trades.md): how to follow 13D, Form 4, 13F and ARK trades, real-time filing alerts, plus a look at the Dub app.
 - [Repo Rules and Agreements](CLAUDE.md): how this repo is organized and maintained.
+
+Last updated: 2026-12-06
 
 _Not personal financial advice._

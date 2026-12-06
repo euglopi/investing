@@ -34,17 +34,21 @@ Last updated: 2026-12-06
 - No jargon (for example "priced for a cliff," "binary event," "guide"). Use plain words; define a needed term once.
 - Every number carries a date. Personal positions (cost, gain/loss) go in chat only, never the repo.
 - Recent events go in section 0's evidence. Changes: one short line per update.
+- Watchlist and Pass reports replace sell triggers with "Revisit if" triggers in step 6.
 - Answers in chat follow the same order. Whenever a report is updated, show the full updated report in chat.
 
 ### Debt (section 3), how it's figured (not written in reports)
 
 - Debt table: cash ÷ debt, net debt ÷ EBITDA (the checklist test: under 3), debt ÷ EBITDA, interest coverage, credit rating (S&P / Moody's, with any watch or outlook change). Show the company, its two closest peers and the industry.
 - Company and peer figures from StockAnalysis (debt includes leases), so all compare on one basis; industry figures from Damodaran. Write "Not published" where no industry figure exists.
+- Show free cash flow (last 12 months) as a share of operating profit, so paper gains on investments don't hide a cash shortfall.
 
 ### Valuation (section 4), how it's figured (not written in reports)
 
 - Today row: official closing price (not the last trade); trailing P/E from Robinhood (sources agree); forward P/E as a range across sources that disagree, named in Sources.
 - Trailing P/E = price ÷ reported earnings (last 12 months). Forward P/E = price ÷ analysts' estimate; never call it "actual." Label valuation "P/E," not "x next year's earnings."
+- Scenario P/Es: Bear = earnings 20% below consensus at the 5-year low P/E or today's forward P/E, whichever is lower; Base = consensus at the S&P 500's forward P/E; Bull = consensus at the 5-year median P/E.
+- The scenario P/E column names the benchmark used (for example "5-year low") instead of repeating its number.
 - Scenarios: no EPS column. Price = consensus earnings × P/E; a case that changes earnings says so in its label (for example "Bear: earnings 30% below consensus"). Prices built on forward ranges are ranges.
 - Benchmarks: industry, closest rivals, S&P 500, own 5-year range, PEG. PEG uses expected EPS growth, never revenue growth.
 - Add the leader premium/discount and analyst ratings.
