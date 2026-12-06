@@ -10,7 +10,7 @@
 
 | Case | Earnings per share (next 12 months) | P/E | Price | vs. today |
 |---|---|---|---|---|
-| **Today (date)** | Consensus | Actual forward P/E | Current price | — |
+| **Today (date)** | Reported (last 12 months) / consensus | Trailing / forward | Current price | — |
 | Bear | | | | |
 | Base | | | | |
 | Bull | | | | |

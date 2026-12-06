@@ -14,6 +14,8 @@ Last updated: 2026-12-05
 ## Who does what
 
 - Claude runs every checklist and playbook step, including step 0, and gives a verdict with evidence for and against. Eugene makes the final call.
+- Every correction Eugene makes becomes a rule in this file, in the same change as the fix.
+- Change only what Eugene asks for. Propose any other changes and wait for a yes.
 
 ## Following big investors
 
@@ -24,12 +26,16 @@ Last updated: 2026-12-05
 
 ## Report standard
 
-- Every stock report uses [theses/_template.md](theses/_template.md): status, price, verdict, key unknown, confidence, price scenarios (with a Today row showing the actual P/E and price), checklist table with pass criteria, then sections in checklist order (0 → 7), sell triggers, catalysts, short-term call, change log, sources.
+- Every stock report uses [theses/_template.md](theses/_template.md): status, price, verdict, key unknown, confidence, price scenarios (with a Today row), checklist table with pass criteria, then sections in checklist order (0 → 7), sell triggers, catalysts, short-term call, change log, sources.
 - Every number carries a date. Personal positions (cost, gain/loss) go in chat only, never the repo.
 - Answers in chat follow the same order.
 - Whenever a report is updated, show the full updated report in chat, not just the changes.
 - Fewest words per point. Distinct points only; no repeats. Tables over prose.
+- No jargon (for example "priced for a cliff," "binary event," "guide"). Say it in plain words; define a needed term once.
 - Label valuation as "P/E" (trailing, forward), not "x next year's earnings."
+- The Today row shows today's price and both P/Es: trailing (real reported earnings) and forward (analysts' estimate). Never call a forward P/E "actual."
+- Use one data source per number across a report. If sources disagree, say so.
+- PEG uses expected EPS growth, never revenue growth.
 
 ## Research standards
 

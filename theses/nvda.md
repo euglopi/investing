@@ -1,8 +1,8 @@
 # Nvidia (NVDA)
 
-**Status:** Hold, don't add (until the delayed 10-Q is filed and reviewed)
+**Status:** Hold, don't add (until the delayed 10-Q, the quarterly report to regulators, is filed and reviewed)
 **Price:** $138.63 (Dec 4, 2026) · **Market cap:** $3.41T
-**Verdict:** Exceptional, cheap business with unmeasured legal and governance risk.
+**Verdict:** Exceptional, cheap business with legal and leadership risks no one can size yet.
 **Key unknown:** What the delayed 10-Q and the investigation reveal.
 **Confidence:** Low near term (legal unknowns); high on the business.
 
@@ -10,12 +10,12 @@
 
 | Case | EPS (next 12 months) | P/E | Price | vs. today |
 |---|---|---|---|---|
-| **Today (Dec 4)** | **$15.60 (consensus)** | **8.9x (actual forward)** | **$138.63** | — |
+| **Today (Dec 4)** | **$9.30 reported (last 12 months) / $15.60 consensus** | **14.9x trailing / 8.9x forward** | **$138.63** | — |
 | Bear | $10.90 (AI spending slows; EPS -30%) | 10x | $109 | -21% |
 | Base | $15.60 (consensus) | 13.5x (5-year low) | $211 | +52% |
 | Bull | $15.60 (consensus) | 20x (about the S&P 500; well under its 5-year median) | $312 | +125% |
 
-How built: EPS × P/E. Consensus EPS of about $15.60 comes from the forward P/E of 8.9x at the Dec 4 close. Today's P/E is below every scenario's P/E; the bear case is lower only because it also cuts EPS 30%. A legal blow-up would sit at or below the bear case.
+How built: EPS × P/E. Trailing P/E uses real reported earnings (about $9.30); forward P/E uses consensus, analysts' average estimate (about $15.60). Analysts expect EPS to rise about 68%; the forward P/E is only this low if that happens. Today's forward P/E is below every scenario's P/E; the bear case is lower only because it also cuts EPS 30%. A legal blow-up would sit at or below the bear case.
 
 ## Checklist
 
@@ -23,8 +23,8 @@ How built: EPS × P/E. Consensus EPS of about $15.60 comes from the forward P/E 
 |---|---|---|---|---|
 | 0 | Why not an index fund? | Specific reason, not a tip | Open | Business passes; legal unknowns too big to add |
 | 1 | Size | Above $10B | Pass | $3.4T |
-| 2 | Business | Two-sentence explanation | Pass | Dominant AI chips, 75% gross margin |
-| 3 | Financial health | FCF positive; net debt/EBITDA under 3 | Pass, recheck | $65B quarterly profit; balance sheet in 10-Q |
+| 2 | Business | Two-sentence explanation | Pass | Top AI chipmaker; keeps 75% of sales after making costs |
+| 3 | Financial health | FCF positive; net debt/EBITDA under 3 | Pass, recheck | $65B profit last quarter; debt check waits for 10-Q |
 | 4 | Valuation | P/E table filled; gap explained | Pass, very cheap | Forward P/E 8.9x vs. industry 37x; near 5-year low |
 | 5 | Position size | Under 5%; never over 10% | Hold | Count index-fund exposure too |
 | 6 | Exit plan | Sell triggers written | Pass | See sell triggers |
@@ -32,17 +32,17 @@ How built: EPS × P/E. Consensus EPS of about $15.60 comes from the forward P/E 
 
 ## 0. Why not an index fund?
 
-- **Market's view:** AI spending peaks, and legal/governance damage is coming.
-- **Our view:** the business is priced for a cliff, but the legal risk can't be measured until the 10-Q.
-- **Evidence for:** revenue +103%; $130B next-quarter guide with zero China; half the market's P/E.
-- **Evidence against:** 10-Q late; reported SEC civil probe; independent investigation ongoing; CEO resigned (Nov 12) and returned (Nov 23); OpenAI behind revenue targets.
+- **Market's view:** AI spending peaks, and legal and leadership trouble hurts the company.
+- **Our view:** the price only makes sense if profits drop sharply soon. The business doesn't point that way, but the legal risk can't be judged until the 10-Q.
+- **Evidence for:** sales +103%; company expects $130B in sales next quarter, counting no China sales; half the market's P/E.
+- **Evidence against:** 10-Q late; reported SEC civil probe; independent investigation ongoing; CEO resigned (Nov 12) and returned (Nov 23); OpenAI, a big customer, behind its sales goals.
 - **Note:** an S&P 500 fund already holds a lot of Nvidia (about 7% of the index earlier in 2026).
 
 ## 2. Business
 
-- **Makes money by:** AI data center chips and systems (93% of revenue).
+- **Makes money by:** AI data center chips and systems (93% of sales).
 - **Customers choose it because:** fastest chips plus the software everyone builds on.
-- **Could change:** big cloud companies cut spending; custom chips (Google TPUs) take share.
+- **Could change:** big cloud companies cut spending; custom chips (like Google's) win customers.
 
 ## 3. Financial health
 
@@ -56,7 +56,7 @@ How built: EPS × P/E. Consensus EPS of about $15.60 comes from the forward P/E 
 
 ## 4. Valuation
 
-| P/E vs. | P/E (date) | Nvidia (trailing 14.8x / forward 8.9x, Dec 4) |
+| P/E vs. | P/E (date) | Nvidia (trailing 14.9x / forward 8.9x, Dec 4) |
 |---|---|---|
 | Semiconductor industry | Forward 37x; profitable firms 49x trailing (Jan 2026) | Far below (Nvidia is a big part of this average) |
 | Broadcom / AMD (forward) | 19-22x / 32-40x (Nov 2026) | Far below |
@@ -64,36 +64,36 @@ How built: EPS × P/E. Consensus EPS of about $15.60 comes from the forward P/E 
 | S&P 500 (forward) | 18.3x (Nov 13) | About half |
 | PEG | 0.36, on 40.7% expected EPS growth (Dec 4) | Very cheap |
 
-- **Leader?** Yes. Trades at half the market's P/E; the market is pricing in an earnings collapse or legal damage.
-- **Price assumes:** profits roughly halve after next year, or legal risk keeps the P/E depressed.
+- **Leader?** Yes, yet it costs half the market's P/E: buyers expect profits to collapse or legal trouble to hit.
+- **Price assumes:** profits roughly halve after next year, or legal worries keep the P/E low.
 
 ## 6. Sell triggers
 
-- 10-Q shows a restatement, control weakness or major legal exposure.
+- 10-Q corrects past results, shows weak accounting checks, or reveals big legal risk.
 - Huang leaves again, or the investigation leads to penalties or export limits.
-- Revenue guidance misses, or data center growth below about 25%.
+- Sales forecast misses, or data center sales growth falls below about 25%.
 - Big cloud companies cut AI spending.
-- Gross margin below about 70%.
+- Share of sales kept after making costs falls below about 70%.
 
 ## Recent events
 
 - **Nov 12:** Huang resigned amid reported personal-conduct issues and an alleged foreign intelligence investigation.
-- **Nov 17:** Record quarter; 10-Q not filed same day; export-control oversight committee formed.
+- **Nov 17:** Record quarter; 10-Q not filed the same day; committee formed to watch compliance with chip export rules.
 - **Nov 23:** Huang reinstated.
-- **Dec 4:** -7.8% on reports of a missed 10-Q deadline and OpenAI revenue shortfalls.
+- **Dec 4:** -7.8% on reports of a missed 10-Q deadline and OpenAI sales shortfalls.
 
 ## Catalysts
 
 | Event | When | Watch |
 |---|---|---|
-| 10-Q | Overdue; Dec 9 if extended | Risk factors, legal proceedings, controls |
-| Fed meeting | Dec 8-9 | Rate increase partly priced in |
+| 10-Q | Overdue; Dec 9 if extended | Risks, lawsuits, accounting checks |
+| Fed meeting | Dec 8-9 | Investors already expect a possible rate rise |
 | Investigation / SEC probe | Unknown | Findings, penalties |
-| Q4 FY27 earnings | Late Feb 2027 (not set) | vs. $130B guide; FY28 outlook |
+| Q4 FY27 earnings | Late Feb 2027 (not set) | Sales vs. the $130B forecast; next year's forecast |
 
 ## Short-term (playbook)
 
-No trade. The 10-Q is a binary event; no position sizing makes that a good bet.
+No trade. The 10-Q could send the stock sharply up or down; no trade size makes that a good bet.
 
 ## Changes
 
@@ -103,6 +103,8 @@ No trade. The 10-Q is a binary event; no position sizing makes that a good bet.
 | 2026-12-05 | Added industry P/E and 5-year range; corrected PEG to use EPS growth (0.36). |
 | 2026-12-05 | Added price scenarios, key unknown, confidence and pass criteria. |
 | 2026-12-05 | Added a Today row (actual forward P/E 8.9x, $138.63) to price scenarios. |
+| 2026-12-05 | Replaced jargon with plain language. |
+| 2026-12-05 | Today row shows trailing and forward P/E; removed "actual" label (forward uses estimates); trailing P/E 14.8x → 14.9x to use one data source. |
 
 ## Sources
 
