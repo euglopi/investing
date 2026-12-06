@@ -12,7 +12,7 @@
 | 1 | Size | Pass | $3.4T |
 | 2 | Business | Pass | Dominant AI chips, 75% gross margin |
 | 3 | Financial health | Pass, recheck | $65B quarterly profit; recheck when 10-Q lands |
-| 4 | Valuation | Pass, very cheap | Forward P/E 9-11x, lowest since 2011 |
+| 4 | Valuation | Pass, very cheap | Forward P/E 8.9x vs. industry 37x; near 5-year low |
 | 5 | Position size | Hold | Under 5%, counting index-fund exposure |
 | 6 | Exit plan | Set | See sell triggers |
 | 7 | Mechanics | | Limit orders |
@@ -43,14 +43,13 @@
 
 ## 4. Valuation
 
-| P/E vs. | P/E | Nvidia |
+| P/E vs. | P/E | Nvidia (trailing 14.8x / forward 8.9x) |
 |---|---|---|
-| Nvidia (trailing / forward) | 15x / 9-11x | |
-| Broadcom (forward) | 19-22x | Well below |
-| AMD (forward) | 32-40x | Far below |
-| Own history | Forward lowest since 2011-2012 | Bottom |
-| S&P 500 (forward) | 18.3x | About half |
-| PEG | About 0.15 (75% growth forecast) | Extremely cheap |
+| Semiconductor industry (Jan 2026) | Forward 37x; profitable firms 49x trailing | Far below (Nvidia is a big part of this average) |
+| Broadcom / AMD (forward, Nov 2026) | 19-22x / 32-40x | Far below |
+| Own 5-year range (trailing) | Low 13.5x · median 54.8x · high 245.6x | Near the low |
+| S&P 500 (forward, Nov 13) | 18.3x | About half |
+| PEG | 0.36 (40.7% expected EPS growth) | Very cheap |
 
 - **Leader?** Yes. Trades at half the market's P/E; the market is pricing in an earnings collapse or legal damage.
 - **Price assumes:** profits roughly halve after next year, or legal risk keeps the P/E depressed.
@@ -93,6 +92,8 @@ No trade. The 10-Q is a binary event; no position sizing makes that a good bet.
 - [10-Q delay tied to investigation (Emergent)](https://emergent.sh/news/nvidia-delays-10-q-filing-amid-sec)
 - [Dec 4 drop (Motley Fool)](https://www.fool.com/investing/2026/12/04/why-nvidia-just-dropped-again/)
 - [Dec 4 drop (Bloomberg)](https://www.bloomberg.com/news/articles/2026-12-04/nvidia-slides-after-openai-fears-slow-10-q-weigh-on-investors)
+- [P/E 5-year range and PEG (Arincen)](https://en.arincen.com/instruments/NVDA/pe-ratio)
+- [Industry P/E (Damodaran, Jan 2026)](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html)
 - [Forward P/E vs. peers (FourWeekMBA, Nov 10)](https://fourweekmba.com/ai-nvidia-at-10-7x-next-year-earnings-vs-broadcom-19x-amd-32x/)
 - [Forward P/E vs. peers and S&P 500 (FourWeekMBA, Nov 13)](https://fourweekmba.com/ai-nvidia-at-13-5x-forward-earnings-vs-broadcom-22x-amd-40x/)
 - Market data (price, market cap, 52-week range, analyst ratings), Dec 4-5, 2026

@@ -42,14 +42,15 @@
 
 ## 4. Valuation
 
-| P/E vs. | P/E | Stock |
+Every row needs a number and a date. If one isn't available, write "n/a" and why.
+
+| P/E vs. | P/E (date) | Stock (trailing __x / forward __x) |
 |---|---|---|
-| Stock (trailing / forward) | | |
-| Industry | | |
+| Industry | | Above / below |
 | Closest rivals | | |
-| Own 5-year range | | |
+| Own 5-year range | Low __x · median __x · high __x | Near low / mid / high |
 | S&P 500 (forward) | | |
-| PEG | | |
+| PEG (P/E ÷ expected EPS growth) | | |
 
 - **Leader?** Yes/No. Premium or discount, and why.
 - **Price assumes:**
