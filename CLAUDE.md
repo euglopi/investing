@@ -22,6 +22,13 @@ Last updated: 2026-12-05
 - Purchase prices are rarely disclosed. A 13F shows only quarter-end value. 13Ds and Form 4s show exact trade prices. Label any price worked out from other data as an estimate and show how it was worked out.
 - Pershing Square is tracked with a weekly filings digest (Saturday mornings) and real-time EDGAR feed alerts. See [Tracking Investor Trades](tracking-investor-trades.md).
 
+## Report standard
+
+- Every stock report uses [theses/_template.md](theses/_template.md): status, price, one-line verdict, checklist table, then sections in checklist order (0 → 7), sell triggers, catalysts, short-term call, sources.
+- Answers in chat follow the same order.
+- Fewest words per point. Distinct points only; no repeats. Tables over prose.
+- Label valuation as "P/E" (trailing, forward), not "x next year's earnings."
+
 ## Research standards
 
 - Use current data, with dates, and link sources.
