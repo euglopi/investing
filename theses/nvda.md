@@ -10,11 +10,12 @@
 
 | Case | EPS (next 12 months) | P/E | Price | vs. today |
 |---|---|---|---|---|
+| **Today (Dec 4)** | **$15.60 (consensus)** | **8.9x (actual forward)** | **$138.63** | — |
 | Bear | $10.90 (AI spending slows; EPS -30%) | 10x | $109 | -21% |
 | Base | $15.60 (consensus) | 13.5x (5-year low) | $211 | +52% |
 | Bull | $15.60 (consensus) | 20x (about the S&P 500; well under its 5-year median) | $312 | +125% |
 
-How built: EPS × P/E. Consensus EPS of about $15.60 comes from the forward P/E of 8.9x at $138.66 (Dec 4). A legal blow-up would sit at or below the bear case.
+How built: EPS × P/E. Consensus EPS of about $15.60 comes from the forward P/E of 8.9x at the Dec 4 close. Today's P/E is below every scenario's P/E; the bear case is lower only because it also cuts EPS 30%. A legal blow-up would sit at or below the bear case.
 
 ## Checklist
 
@@ -101,6 +102,7 @@ No trade. The 10-Q is a binary event; no position sizing makes that a good bet.
 | 2026-12-05 | Created. Status: hold, don't add. |
 | 2026-12-05 | Added industry P/E and 5-year range; corrected PEG to use EPS growth (0.36). |
 | 2026-12-05 | Added price scenarios, key unknown, confidence and pass criteria. |
+| 2026-12-05 | Added a Today row (actual forward P/E 8.9x, $138.63) to price scenarios. |
 
 ## Sources
 

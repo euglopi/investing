@@ -24,7 +24,7 @@ Last updated: 2026-12-05
 
 ## Report standard
 
-- Every stock report uses [theses/_template.md](theses/_template.md): status, price, verdict, key unknown, confidence, price scenarios, checklist table with pass criteria, then sections in checklist order (0 → 7), sell triggers, catalysts, short-term call, change log, sources.
+- Every stock report uses [theses/_template.md](theses/_template.md): status, price, verdict, key unknown, confidence, price scenarios (with a Today row showing the actual P/E and price), checklist table with pass criteria, then sections in checklist order (0 → 7), sell triggers, catalysts, short-term call, change log, sources.
 - Every number carries a date. Personal positions (cost, gain/loss) go in chat only, never the repo.
 - Answers in chat follow the same order.
 - Whenever a report is updated, show the full updated report in chat, not just the changes.

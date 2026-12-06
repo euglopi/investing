@@ -10,11 +10,12 @@
 
 | Case | Earnings per share (next 12 months) | P/E | Price | vs. today |
 |---|---|---|---|---|
+| **Today (date)** | Consensus | Actual forward P/E | Current price | — |
 | Bear | | | | |
 | Base | | | | |
 | Bull | | | | |
 
-How built: EPS assumption × P/E assumption. P/E choices come from the 5-year range and the benchmarks below.
+How built: EPS assumption × P/E assumption. P/E choices come from the 5-year range and the benchmarks below. The Today row is required: it shows where the stock sits now, so each scenario reads as a move from today.
 
 ## Checklist
 
