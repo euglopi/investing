@@ -8,7 +8,7 @@ Last updated: 2026-12-05
 
 - **Long-term investing:** [Stock Buy Checklist](stock-buy-checklist.md). Hold for years and sell when the reason for owning breaks. Position caps: under 5% starting out, never over 10%.
 - **Short-term trading:** [Trading Playbook](trading-playbook.md) and [Trade Log](trade-log.md). Hold days to weeks, with risk-based sizing and stops.
-- **Stock research:** one file per stock in `theses/` (for example `theses/nflx.md`), with status, bull and bear case, what the price assumes, checklist results, what would make you sell, and upcoming catalysts.
+- **Stock research:** one file per stock in `theses/` (for example `theses/nvda.md`), following the report standard below.
 - Keep them apart. A long-term holding doesn't get a trading stop, and a losing trade doesn't become a long-term holding.
 
 ## Who does what
@@ -24,7 +24,8 @@ Last updated: 2026-12-05
 
 ## Report standard
 
-- Every stock report uses [theses/_template.md](theses/_template.md): status, price, one-line verdict, checklist table, then sections in checklist order (0 → 7), sell triggers, catalysts, short-term call, sources.
+- Every stock report uses [theses/_template.md](theses/_template.md): status, price, verdict, key unknown, confidence, price scenarios, checklist table with pass criteria, then sections in checklist order (0 → 7), sell triggers, catalysts, short-term call, change log, sources.
+- Every number carries a date. Personal positions (cost, gain/loss) go in chat only, never the repo.
 - Answers in chat follow the same order.
 - Fewest words per point. Distinct points only; no repeats. Tables over prose.
 - Label valuation as "P/E" (trailing, forward), not "x next year's earnings."

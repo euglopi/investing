@@ -3,19 +3,31 @@
 **Status:** Hold, don't add (until the delayed 10-Q is filed and reviewed)
 **Price:** $138.63 (Dec 4, 2026) · **Market cap:** $3.41T
 **Verdict:** Exceptional, cheap business with unmeasured legal and governance risk.
+**Key unknown:** What the delayed 10-Q and the investigation reveal.
+**Confidence:** Low near term (legal unknowns); high on the business.
+
+## Price scenarios (estimates)
+
+| Case | EPS (next 12 months) | P/E | Price | vs. today |
+|---|---|---|---|---|
+| Bear | $10.90 (AI spending slows; EPS -30%) | 10x | $109 | -21% |
+| Base | $15.60 (consensus) | 13.5x (5-year low) | $211 | +52% |
+| Bull | $15.60 (consensus) | 20x (about the S&P 500; well under its 5-year median) | $312 | +125% |
+
+How built: EPS × P/E. Consensus EPS of about $15.60 comes from the forward P/E of 8.9x at $138.66 (Dec 4). A legal blow-up would sit at or below the bear case.
 
 ## Checklist
 
-| # | Step | Result | Why |
-|---|---|---|---|
-| 0 | Why not an index fund? | Open | Business passes; legal unknowns too big to add |
-| 1 | Size | Pass | $3.4T |
-| 2 | Business | Pass | Dominant AI chips, 75% gross margin |
-| 3 | Financial health | Pass, recheck | $65B quarterly profit; recheck when 10-Q lands |
-| 4 | Valuation | Pass, very cheap | Forward P/E 8.9x vs. industry 37x; near 5-year low |
-| 5 | Position size | Hold | Under 5%, counting index-fund exposure |
-| 6 | Exit plan | Set | See sell triggers |
-| 7 | Mechanics | | Limit orders |
+| # | Step | Pass if | Result | Why |
+|---|---|---|---|---|
+| 0 | Why not an index fund? | Specific reason, not a tip | Open | Business passes; legal unknowns too big to add |
+| 1 | Size | Above $10B | Pass | $3.4T |
+| 2 | Business | Two-sentence explanation | Pass | Dominant AI chips, 75% gross margin |
+| 3 | Financial health | FCF positive; net debt/EBITDA under 3 | Pass, recheck | $65B quarterly profit; balance sheet in 10-Q |
+| 4 | Valuation | P/E table filled; gap explained | Pass, very cheap | Forward P/E 8.9x vs. industry 37x; near 5-year low |
+| 5 | Position size | Under 5%; never over 10% | Hold | Count index-fund exposure too |
+| 6 | Exit plan | Sell triggers written | Pass | See sell triggers |
+| 7 | Mechanics | Limit order; logged | | Limit orders only |
 
 ## 0. Why not an index fund?
 
@@ -33,23 +45,23 @@
 
 ## 3. Financial health
 
-| Item | Value |
+| Item | Value (date) |
 |---|---|
-| Revenue growth | +103% (Q3 FY27: $115.8B) |
-| Operating margin | About 67% ($77.5B operating income) |
-| Free cash flow | Strong; $28.1B returned to shareholders in Q3 |
+| Revenue growth | +103%, $115.8B (Q3 FY27, ended Oct 25, 2026) |
+| Operating margin | About 67%, $77.5B operating income (Q3 FY27) |
+| Free cash flow | Strong; $28.1B returned to shareholders (Q3 FY27) |
 | Net debt / EBITDA | Recheck in 10-Q |
-| Share count trend | Buybacks ($227B authorization left) |
+| Share count trend | Buybacks; $227B authorization left (Q3 FY27) |
 
 ## 4. Valuation
 
-| P/E vs. | P/E | Nvidia (trailing 14.8x / forward 8.9x) |
+| P/E vs. | P/E (date) | Nvidia (trailing 14.8x / forward 8.9x, Dec 4) |
 |---|---|---|
-| Semiconductor industry (Jan 2026) | Forward 37x; profitable firms 49x trailing | Far below (Nvidia is a big part of this average) |
-| Broadcom / AMD (forward, Nov 2026) | 19-22x / 32-40x | Far below |
-| Own 5-year range (trailing) | Low 13.5x · median 54.8x · high 245.6x | Near the low |
-| S&P 500 (forward, Nov 13) | 18.3x | About half |
-| PEG | 0.36 (40.7% expected EPS growth) | Very cheap |
+| Semiconductor industry | Forward 37x; profitable firms 49x trailing (Jan 2026) | Far below (Nvidia is a big part of this average) |
+| Broadcom / AMD (forward) | 19-22x / 32-40x (Nov 2026) | Far below |
+| Own 5-year range (trailing) | Low 13.5x · median 54.8x · high 245.6x (Dec 4) | Near the low |
+| S&P 500 (forward) | 18.3x (Nov 13) | About half |
+| PEG | 0.36, on 40.7% expected EPS growth (Dec 4) | Very cheap |
 
 - **Leader?** Yes. Trades at half the market's P/E; the market is pricing in an earnings collapse or legal damage.
 - **Price assumes:** profits roughly halve after next year, or legal risk keeps the P/E depressed.
@@ -81,6 +93,14 @@
 ## Short-term (playbook)
 
 No trade. The 10-Q is a binary event; no position sizing makes that a good bet.
+
+## Changes
+
+| Date | Change |
+|---|---|
+| 2026-12-05 | Created. Status: hold, don't add. |
+| 2026-12-05 | Added industry P/E and 5-year range; corrected PEG to use EPS growth (0.36). |
+| 2026-12-05 | Added price scenarios, key unknown, confidence and pass criteria. |
 
 ## Sources
 
