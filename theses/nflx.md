@@ -1,6 +1,6 @@
 # Netflix (NFLX)
 
-Status: **Watchlist** (long-term idea; no short-term trade)
+Status: **Starter candidate** (long-term: step 0 passed narrowly, up to 2.5% before the January report; no short-term trade)
 
 Last updated: 2026-12-05. Price $57.98 (Dec 4, 2026 close).
 
@@ -30,6 +30,25 @@ Last updated: 2026-12-05. Price $57.98 (Dec 4, 2026 close).
 - Viewing is **not falling**. First half of 2026: more than 97B hours, a record for a half-year, up about 2%.
 - The concern is that growth is slow: around 2% a year while prices rise.
 - Netflix is moving its "What We Watched" viewing report from twice a year to once a year, published in Q1 starting 2027, separate from earnings.
+
+## Step 0: why Netflix instead of an index fund?
+
+**The market's view:** YouTube is taking TV time from Netflix, so Netflix's lead and pricing power are fading. That's why a market leader trades below Disney, below the S&P 500 and near its 5-year low.
+
+**Where we disagree:** losing share of TV *time* isn't the same as losing *money*. Netflix still raises prices without losing members, and it earns far more per hour watched than YouTube. The market is pricing in about 4% growth forever while revenue grows 12-13%.
+
+**Evidence for the market's view (real, not ignored):**
+- US share of TV time fell from 8.7% (Aug 2025) to 7.7% (Aug 2026), down from a 9% high in Dec 2025. YouTube rose from 13.1% to a record 15.8% over the same year (Nielsen).
+- Ad revenue outlook cut 10% for 2026.
+
+**Evidence for our view:**
+- Monthly churn has stayed around 2% for years, versus 4-6% at most rival streamers (Antenna).
+- US prices went up about 11% in March 2026 (Standard $17.99 to $19.99), and management said churn improved year over year across all regions.
+- Global viewing still hit a record in the first half of 2026 (+2%).
+- Revenue +12%, operating margin up to 34.6% in Q3, $12B of free cash flow expected for 2026.
+- Versus an index fund: about 16x next year's earnings with mid-to-high-teens expected growth, against about 20x for the S&P 500.
+
+**Verdict: passes, narrowly.** The case is good enough for a small starter, not a full position. Viewing share is a real, measured decline. If it starts showing up as higher churn or slower revenue, the case is wrong.
 
 ## Bull case
 
@@ -73,7 +92,7 @@ Last updated: 2026-12-05. Price $57.98 (Dec 4, 2026 close).
 
 | Step | Result |
 |---|---|
-| 0. Why not an index fund? | Open. Needs your own view on the viewing question. |
+| 0. Why not an index fund? | Pass, narrowly (see Step 0) |
 | 1. Size | Pass ($238B) |
 | 2. Business | Pass, with the viewing-growth risk noted |
 | 3. Financial health | Pass (net debt under 1x profit, strong cash flow) |
@@ -90,6 +109,8 @@ No trade. There's no catalyst in the next few weeks, and the stock is falling to
 - Viewing hours fall year over year in the annual report.
 - Revenue growth drops below about 8%.
 - Operating margin stops rising.
+- Churn rises meaningfully after a price increase (watch Antenna data and management comments).
+- US share of TV time keeps falling while revenue growth also slows. Falling share alone isn't enough.
 
 ## Upcoming catalysts
 
@@ -105,6 +126,10 @@ No trade. There's no catalyst in the next few weeks, and the stock is falling to
 - [Netflix quote and stats (Morningstar)](https://www.morningstar.com/stocks/xnas/nflx/quote)
 - [Netflix key data (Forbes)](https://www.forbes.com/companies/netflix/)
 - [Price history (Macrotrends)](https://www.macrotrends.net/stocks/charts/NFLX/netflix/stock-price-history)
+- [Nielsen Gauge, August 2026](https://www.nielsen.com/news-center/2026/tv-viewing-cools-off-in-nielsens-august-gauge-reports-as-sports-take-a-breather-and-school-resumes/)
+- [YouTube vs. Netflix share, year over year (FourWeekMBA)](https://fourweekmba.com/ai-youtube-took-a-record-15-8-of-us-tv-in-august-2x-netflix/)
+- [Netflix churn vs. rivals (Puck)](https://puck.news/sports/2026/4/netflix-priceonomics-why-price-hikes-keep-working)
+- [March 2026 price increase and churn (Yahoo Finance)](https://finance.yahoo.com/news/netflix-price-surge-signals-end-213300632.html)
 - [Netflix P/E 5-year range (Arincen)](https://en.arincen.com/instruments/NFLX/pe-ratio)
 - [Industry P/E (Damodaran, Jan 2026)](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html)
 - [Analyst consensus (MarketScreener)](https://ca.marketscreener.com/quote/stock/NETFLIX-INC-165412802/consensus/)

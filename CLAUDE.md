@@ -11,6 +11,10 @@ Last updated: 2026-12-05
 - **Stock research:** one file per stock in `theses/` (for example `theses/nflx.md`), with status, bull and bear case, what the price assumes, checklist results, what would make you sell, and upcoming catalysts.
 - Keep them apart. A long-term holding doesn't get a trading stop, and a losing trade doesn't become a long-term holding.
 
+## Who does what
+
+- Claude runs every checklist and playbook step, including step 0, and gives a verdict with evidence for and against. Eugene makes the final call.
+
 ## Following big investors
 
 - Filings are a source of ideas, not buy signals. Every idea goes through the checklist or the playbook.
