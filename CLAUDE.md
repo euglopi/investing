@@ -2,7 +2,7 @@
 
 How this repo is organized and the rules for adding to it. Claude reads this file automatically when working in the repo.
 
-Last updated: 2026-12-05
+Last updated: 2026-12-06
 
 ## Two separate strategies
 
@@ -35,6 +35,11 @@ Last updated: 2026-12-05
 - Every number carries a date. Personal positions (cost, gain/loss) go in chat only, never the repo.
 - Recent events go in section 0's evidence. Changes: one short line per update.
 - Answers in chat follow the same order. Whenever a report is updated, show the full updated report in chat.
+
+### Debt (section 3), how it's figured (not written in reports)
+
+- Debt table: cash ÷ debt, net debt ÷ EBITDA (the checklist test: under 3), debt ÷ EBITDA, interest coverage, credit rating (S&P / Moody's, with any watch or outlook change). Show the company, its two closest peers and the industry.
+- Company and peer figures from StockAnalysis (debt includes leases), so all compare on one basis; industry figures from Damodaran. Write "Not published" where no industry figure exists.
 
 ### Valuation (section 4), how it's figured (not written in reports)
 

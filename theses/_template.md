@@ -28,8 +28,15 @@ Market cap (date).
 | Sales growth | |
 | Operating margin | |
 | Free cash flow | |
-| Net debt / EBITDA | |
 | Buybacks / share count | |
+
+| Debt (latest quarter) | Company | Peer 1 | Peer 2 | Industry (date) |
+|---|---|---|---|---|
+| Cash ÷ debt | | | | |
+| Net debt ÷ EBITDA | | | | |
+| Debt ÷ EBITDA | | | | |
+| Interest coverage | | | | |
+| Credit rating (S&P / Moody's) | | | | — |
 
 ## 4. Valuation — Result
 

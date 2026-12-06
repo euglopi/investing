@@ -33,8 +33,17 @@ $3.41T market cap (Dec 4, 2026).
 | Sales growth | +103%, $115.8B |
 | Operating margin | About 67% ($77.5B) |
 | Free cash flow | $43.8B |
-| Net debt / EBITDA | Below zero (more cash than debt): $53.5B cash and bonds vs. $32.4B debt; debt up from $8.5B (Jan 25, 2026) |
 | Buybacks | $28.1B returned to shareholders; $227B approved buybacks left |
+
+| Debt (latest quarter) | Nvidia | Broadcom | AMD | Semiconductor industry (Jan 2026) |
+|---|---|---|---|---|
+| Cash ÷ debt | 2.56 | 0.40 | 1.71 | Not published |
+| Net debt ÷ EBITDA | Below zero (net cash) | 0.68 | Below zero (net cash) | Not published |
+| Debt ÷ EBITDA | 0.16 | 1.13 | 0.80 | 1.09 |
+| Interest coverage | 923x | 14x | 47x | 23x |
+| Credit rating (S&P / Moody's) | AA, on watch for a cut since Nov 25 (governance) / Aa2 | A- / A3 | A / A1 | — |
+
+- **Borrowing up in 2026:** long-term debt $8.5B (Jan 25) → $32.4B (Oct 25).
 
 ## 4. Valuation — Pass, very cheap
 
@@ -91,6 +100,7 @@ The 10-Q could send the stock sharply up or down; no trade size makes that a goo
 |---|---|
 | 2026-12-05 | Created; revised to the report standard. |
 | 2026-12-05 | Corrected 10-Q status (no extension filed); added investigation details, testimony, S&P weight, catalyst dates. |
+| 2026-12-06 | Added debt table vs. peers and industry, with credit ratings. |
 
 ## Sources
 
@@ -115,8 +125,12 @@ The 10-Q could send the stock sharply up or down; no trade size makes that a goo
 - [Industry P/E (Damodaran, Jan 2026)](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html)
 - [Rivals' P/E (FourWeekMBA, Nov 10)](https://fourweekmba.com/ai-nvidia-at-10-7x-next-year-earnings-vs-broadcom-19x-amd-32x/)
 - [Rivals' and S&P 500 P/E (FourWeekMBA, Nov 13)](https://fourweekmba.com/ai-nvidia-at-13-5x-forward-earnings-vs-broadcom-22x-amd-40x/)
+- [Debt figures: Nvidia](https://stockanalysis.com/stocks/nvda/statistics/), [Broadcom](https://stockanalysis.com/stocks/avgo/statistics/), [AMD](https://stockanalysis.com/stocks/amd/statistics/) (StockAnalysis, Dec 2026)
+- [Industry debt ratios (Damodaran, Jan 2026)](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html)
+- [S&P watch for a downgrade (Reuters/NST, Nov 26)](https://www.nst.com.my/amp/business/corporate/2026/11/1586014/sp-flags-nvidia-board-risks-puts-rating-downgrade-watch); [Moody's Aa2 (Investing.com)](https://ng.investing.com/news/stock-market-news/moodys-lifts-nvidia-stock-rating-to-aa2-maintains-positive-outlook-1834705)
+- Ratings: [Broadcom S&P A- (S&P via KuCoin)](https://www.kucoin.com/news/flash/s-p-global-ratings-flags-broadcom-s-ai-tranche-as-credit-negative), [Broadcom Moody's A3](https://ng.investing.com/news/stock-market-news/moodys-upgrades-broadcoms-senior-unsecured-rating-to-a3-93CH-2113805), [AMD S&P A](https://www.insidermonkey.com/blog/sp-global-upgrades-advanced-micro-devices-inc-amd-to-a-rating-ai-growth-and-strong-market-share-propel-outlook-1421521/), [AMD Moody's A1](https://ng.investing.com/news/stock-market-news/amds-rating-upgraded-to-a1-by-moodys-on-openai-partnership-93CH-2140547)
 - Trailing P/E and analyst ratings: Robinhood
 
-Last updated: 2026-12-05
+Last updated: 2026-12-06
 
 _Not personal financial advice._
