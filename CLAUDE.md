@@ -22,7 +22,7 @@ Last updated: 2026-12-05
 
 - Use current data, with dates, and link sources.
 - Keep facts, estimates and opinions clearly separate.
-- Compare valuation within the same industry and on the same basis (forward vs. forward, past vs. past).
+- Compare valuation on the same basis (forward vs. forward, past vs. past) against the industry, the closest rivals, the stock's own 5-year range, the market and its growth (PEG). Note whether the company is the market leader and whether its premium or discount makes sense. Use the P/E table in the checklist.
 - Not personal financial advice.
 
 ## Repo upkeep

@@ -12,10 +12,26 @@ Last updated: 2026-12-05
 | 1 | Size screen | What's the market cap? | Above $10B (a conservative starter filter). |
 | 2 | Business | How does it make money, why do customers pick it, and what could change that? | You can answer in two sentences. If you can't, put it on the watchlist. |
 | 3 | Financial health | Does it make cash, and can it carry its debt? | Over 3–5 years, free cash flow is positive and keeps up with earnings, and the share count isn't creeping up. Net debt/EBITDA is under 3 (or normal for its sector), interest is easily covered, and no big debt comes due without the cash to pay it. |
-| 4 | Valuation | Is the price fair for what it earns? | P/E is near its industry's normal level (compare forward to forward, or past to past), or you can explain why it's higher. If it's losing money, P/E doesn't apply, so rely on step 3. |
+| 4 | Valuation | Is the price fair for what it earns? | You've filled in the P/E table below and can explain the gap. A premium is fine if growth and quality justify it; a discount is only good if you can say why the market is too pessimistic. If it's losing money, P/E doesn't apply, so rely on step 3. |
 | 5 | Position size | How much? | Under 5% when starting out, never over 10%. Count what you already own through funds and in the same sector. |
 | 6 | Exit plan | When would you sell? | You've written down why you bought and what would prove you wrong. Sell when that happens, trim when it grows past your cap, and recheck after each earnings report. |
 | 7 | Mechanics and log | How will you buy it? | You know the account type and tax treatment, you'll use a limit order, you've checked fees and spread, and you've decided whether to buy all at once or in stages. Log the trade with its reason and exit trigger. |
+
+## How to judge P/E (step 4)
+
+Fill in this table for every stock, using the same basis throughout (forward vs. forward, or past vs. past):
+
+| Compare against | Why |
+|---|---|
+| Its industry | What's normal for this kind of business. Industry averages can be skewed by money-losing firms or by one giant company, so treat them as a rough guide. |
+| Its 2-3 closest rivals | The cleanest comparison. |
+| Its own 5-year range | Shows whether it's cheap or expensive versus its own history. |
+| The whole market (S&P 500) | The alternative: an index fund. |
+| Its expected growth (PEG = P/E ÷ growth %) | A higher P/E can be fair if earnings grow faster. Under 1 is cheap for the growth, over 2 is expensive. |
+
+**Market leaders usually deserve a premium.** The biggest player in an industry often has higher margins, more pricing power and a business that's harder to disrupt. So:
+- A leader trading **above** its rivals is normal. Check that growth and margins justify the gap.
+- A leader trading **at or below** its rivals is a signal. Either the market thinks the lead is shrinking, or it's an opportunity. Your job is to decide which, and write down why.
 
 ## Not covered: short-term trading
 

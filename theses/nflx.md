@@ -44,6 +44,19 @@ Last updated: 2026-12-05. Price $57.98 (Dec 4, 2026 close).
 2. **YouTube and short video** compete for the same TV time without paying for most of their content.
 3. **Ads behind plan.** The 2026 ad outlook was cut by 10%.
 
+## P/E versus benchmarks
+
+| Compare against | P/E | Netflix (about 17x past year, 16x next year) |
+|---|---|---|
+| Entertainment industry (profitable firms, Jan 2026) | About 32x | Well below. Netflix itself was a big part of that average when its own P/E was near 40x, so this is a rough guide. |
+| Disney | About 21-22x | Below |
+| Comcast | About 7x | Above (cable business, slow growth) |
+| Netflix's own 5-year range | 14.7x to 61.7x, median 40.5x | Near the bottom |
+| Whole market (S&P 500, forward) | About 20x | Below |
+| Growth (PEG) | 16x ÷ 15-19% expected growth = about 0.9 | Cheap for the growth |
+
+**Market-leader check:** Netflix is the biggest streaming service, with the highest margins in its group (31.5% expected for 2026), and it's growing faster than Disney or the market. Leaders usually trade at a premium. Netflix trades at a discount to Disney and the market and near its 5-year low. That means the market believes its lead is weakening, mainly because of slow viewing growth and competition from YouTube. If that belief is wrong, the discount is the opportunity. If it's right, the low P/E is a trap.
+
 ## What the price assumes
 
 - At about 20x free cash flow, a 9% yearly return only requires free cash flow to grow about 4% a year forever (5% cash yield + 4% growth = 9%). This is an estimate.
@@ -92,6 +105,8 @@ No trade. There's no catalyst in the next few weeks, and the stock is falling to
 - [Netflix quote and stats (Morningstar)](https://www.morningstar.com/stocks/xnas/nflx/quote)
 - [Netflix key data (Forbes)](https://www.forbes.com/companies/netflix/)
 - [Price history (Macrotrends)](https://www.macrotrends.net/stocks/charts/NFLX/netflix/stock-price-history)
+- [Netflix P/E 5-year range (Arincen)](https://en.arincen.com/instruments/NFLX/pe-ratio)
+- [Industry P/E (Damodaran, Jan 2026)](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html)
 - [Analyst consensus (MarketScreener)](https://ca.marketscreener.com/quote/stock/NETFLIX-INC-165412802/consensus/)
 - [Projected Q4 2026 earnings date (MarketScreener)](https://in.marketscreener.com/quote/stock/NETFLIX-INC-44292425/calendar/)
 - [What We Watched, first half of 2026 (Netflix)](https://about.netflix.com/en/news/what-we-watched-the-first-half-of-2026)
