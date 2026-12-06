@@ -17,14 +17,9 @@ Last updated: 2026-12-05
 | 6 | Exit plan | When would you sell? | You've written down why you bought and what would prove you wrong. Sell when that happens, trim when it grows past your cap, and recheck after each earnings report. |
 | 7 | Mechanics and log | How will you buy it? | You know the account type and tax treatment, you'll use a limit order, you've checked fees and spread, and you've decided whether to buy all at once or in stages. Log the trade with its reason and exit trigger. |
 
-## Not covered: swing trading
+## Not covered: short-term trading
 
-This checklist is for long-term holds. Swing trading (holding for weeks) needs its own rules:
-
-- Stops based on how much the stock normally moves, not a flat percentage.
-- A win rate high enough for the target to pay off. A 2:1 target only works if you win more than 1 in 3 trades after costs.
-- Earnings dates, since a report can make the stock open well past your stop.
-- Short-term capital gains tax, which in the US is charged at ordinary income rates.
+This checklist is for long-term holds. Trades held days to weeks follow their own rules in the [Trading Playbook](trading-playbook.md).
 
 ## Why these rules
 

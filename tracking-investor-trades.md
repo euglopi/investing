@@ -6,7 +6,7 @@ Last updated: 2026-12-05
 
 ## The short version
 
-There is no legal way to see a hedge fund's trades the moment they happen. The fastest sources are below. Use them as a source of ideas, then run each idea through the [Stock Buy Checklist](stock-buy-checklist.md).
+There is no legal way to see a hedge fund's trades the moment they happen. The fastest sources are below. Use them as a source of ideas, then run each idea through the [Stock Buy Checklist](stock-buy-checklist.md) for long-term holds or the [Trading Playbook](trading-playbook.md) for short-term trades.
 
 ## Sources, fastest first
 
@@ -20,6 +20,23 @@ There is no legal way to see a hedge fund's trades the moment they happen. The f
 | 13F | Funds managing over $100M | Up to 45 days after each quarter ends | No. Quarter-end value only |
 
 ## How to follow each one
+
+### Real-time alerts (fastest)
+
+EDGAR has a free feed for every filer. Add these to an RSS reader app that sends phone notifications, and you'll hear about a new Pershing filing within minutes.
+
+| What | Feed address |
+|---|---|
+| All Pershing Square Capital Management filings | `https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001336528&type=&dateb=&owner=include&count=40&output=atom` |
+| Ackman's personal filings (Form 4s) | `https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001056513&type=&dateb=&owner=include&count=40&output=atom` |
+
+To follow a different investor, replace the CIK number with theirs (find it with the EDGAR search below). To get only one form type, put it after `type=`, for example `type=SC+13D`.
+
+Note: CIK 0002026053 is Pershing Square Inc., Ackman's own listed company. Its filings are mostly about that company, not his stock picks.
+
+### Weekly digest
+
+A scheduled weekly check (Saturday mornings) summarizes any new Pershing filings, with prices when the filing lists them, and gives new holdings a quick first look against the checklist.
 
 ### 13D and Form 4 (SEC EDGAR)
 
@@ -46,7 +63,7 @@ Same EDGAR search, filtered to **13F-HR**. Filing deadlines are about February 1
 
 ## Watch-outs
 
-- **You always buy after them.** Even the fastest filing is days old, and popular moves get priced in quickly.
+- **You always buy after them.** Even the fastest filing is days old, and popular moves get priced in quickly. For activist 13Ds, stocks rose 7-8% on average over the 20 trading days around the filing, much of it before the filing appeared. Those gains didn't reverse over the next year (Brav et al., 2008).
 - **You see sells late too.** A 13F won't show an exit until the next quarter's filing.
 - **Small stakes are invisible between quarters.** A stake under 5% of a company never triggers a 13D. Ackman's Alcon stake is about 3%.
 - **13Fs leave things out.** Short positions, most options and non-US holdings aren't shown.
@@ -75,6 +92,8 @@ Same EDGAR search, filtered to **13F-HR**. Filing deadlines are about February 1
 ## Sources
 
 - [SEC fact sheet on 13D and 13G deadlines](https://www.sec.gov/files/33-11253-fact-sheet.pdf)
+- [SEC RSS feeds](https://www.sec.gov/about/secrss.shtml)
+- [Brav et al., Hedge Fund Activism (2008)](https://law.duke.edu/sites/default/files/centers/gfmc/session_3/2_brav_et_al-hedge_fund_activism-2008.pdf)
 - [ARK trade notifications](https://ark-funds.com/trade-notifications)
 - [Pershing Square 13F replication (financialtechwiz)](https://www.financialtechwiz.com/investors/bill-ackman-pershing-square/)
 - [Dub website](https://web.dubapp.com/)

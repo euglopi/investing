@@ -1,0 +1,32 @@
+# Repo Rules and Agreements
+
+How this repo is organized and the rules for adding to it. Claude reads this file automatically when working in the repo.
+
+Last updated: 2026-12-05
+
+## Two separate strategies
+
+- **Long-term investing:** [Stock Buy Checklist](stock-buy-checklist.md). Hold for years and sell when the reason for owning breaks. Position caps: under 5% starting out, never over 10%.
+- **Short-term trading:** [Trading Playbook](trading-playbook.md) and [Trade Log](trade-log.md). Hold days to weeks, with risk-based sizing and stops.
+- Keep them apart. A long-term holding doesn't get a trading stop, and a losing trade doesn't become a long-term holding.
+
+## Following big investors
+
+- Filings are a source of ideas, not buy signals. Every idea goes through the checklist or the playbook.
+- Check every claim in a stock pitch (social posts, newsletters) against the filings and current data. Say what's wrong or missing.
+- Purchase prices are rarely disclosed. A 13F shows only quarter-end value. 13Ds and Form 4s show exact trade prices. Label any price worked out from other data as an estimate and show how it was worked out.
+- Pershing Square is tracked with a weekly filings digest (Saturday mornings) and real-time EDGAR feed alerts. See [Tracking Investor Trades](tracking-investor-trades.md).
+
+## Research standards
+
+- Use current data, with dates, and link sources.
+- Keep facts, estimates and opinions clearly separate.
+- Compare valuation within the same industry and on the same basis (forward vs. forward, past vs. past).
+- Not personal financial advice.
+
+## Repo upkeep
+
+- Whenever something is added, update the README index and the GitHub repo description ("About" box) in the same change.
+- Each doc carries a "Last updated" date.
+- The repo is public: no account numbers, emails, logins or other personal details.
+- Write in plain language a 10th grader can follow.
