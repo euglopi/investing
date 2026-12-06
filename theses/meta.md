@@ -1,7 +1,7 @@
 # Meta Platforms (META)
 
 **Status:** Watchlist
-**Verdict:** Strong ad business at a market price, but it's now selling stock and borrowing to fund AI.
+**Verdict:** Strong ad business; AI costs are rising faster than sales.
 **Key unknown:** How much 2027 spending and new stock sales shrink each share's slice of profit.
 **Confidence:** Medium.
 

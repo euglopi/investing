@@ -12,7 +12,7 @@ Notes and tools for buying stocks, kept as two separate strategies.
   - [Microsoft (MSFT)](theses/msft.md): starter candidate. Top quality at a 5-year-low valuation.
   - [Alphabet (GOOGL)](theses/googl.md): starter candidate. Net cash, cloud doubling, priced near the market.
   - [Amazon (AMZN)](theses/amzn.md): watchlist. Free cash flow below zero during the AI build-out.
-  - [Meta (META)](theses/meta.md): watchlist. Selling stock and borrowing to fund AI.
+  - [Meta (META)](theses/meta.md): watchlist. AI costs rising faster than sales; selling new stock.
   - [Oracle (ORCL)](theses/orcl.md): pass. Fails financial health (debt, cash burn).
 
 **Short-term trading**

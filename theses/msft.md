@@ -1,7 +1,7 @@
 # Microsoft (MSFT)
 
 **Status:** Starter candidate
-**Verdict:** Top-quality business at its lowest valuation in five years.
+**Verdict:** Top-quality business at a low price for its quality.
 **Key unknown:** Whether its AI spending pays off, given its large stake in OpenAI.
 **Confidence:** Medium.
 

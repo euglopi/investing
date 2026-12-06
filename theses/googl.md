@@ -1,7 +1,7 @@
 # Alphabet (GOOGL)
 
 **Status:** Starter candidate
-**Verdict:** Strongest balance sheet of the cloud companies, cloud sales doubling, priced near the market.
+**Verdict:** Strong, growing business at a fair price.
 **Key unknown:** How much 2027 spending rises (detail due with Q4 results).
 **Confidence:** Medium.
 

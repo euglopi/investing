@@ -1,7 +1,7 @@
 # Amazon (AMZN)
 
 **Status:** Watchlist
-**Verdict:** AWS is booming, but the AI build-out is burning cash, and the stock isn't cheap on expected earnings.
+**Verdict:** Great business at a full price.
 **Key unknown:** When AI spending turns back into free cash flow.
 **Confidence:** Medium.
 

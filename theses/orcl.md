@@ -1,19 +1,18 @@
 # Oracle (ORCL)
 
 **Status:** Pass (fails financial health)
-**Verdict:** Cheap for a reason: a debt-funded bet on one customer.
+**Verdict:** Cheap for a reason.
 **Key unknown:** Whether OpenAI can pay for its contract, the bulk of Oracle's signed-but-unbilled sales.
 **Confidence:** Medium.
 
 ## 0. Why not an index fund? — Fail
 
-- **Market's view:** Oracle borrowed heavily to build data centers for OpenAI, which may not be able to pay.
+- **Market's view:** Oracle borrowed too heavily to build AI data centers.
 - **Evidence for:** cloud infrastructure sales +121%; signed-but-unbilled contracts (RPO) $664B; company expects at least $90B in sales this fiscal year (Sep 10).
 - **Evidence against:**
   - OpenAI, which holds most of that backlog through a $300B contract, is behind its sales goals (WSJ, Dec 3).
   - Cost of insuring its debt against default and its bond yields at records (Reuters, Dec 4).
   - Stock -9.5% Dec 4; down by half this year, its worst year since 2001.
-  - Selling stock to fund spending.
 
 ## 1. Size — Pass
 
@@ -23,7 +22,7 @@ $304B market cap (Dec 4, 2026).
 
 - **Makes money by:** database and business software, and renting AI computing capacity (cloud infrastructure: $7.4B a quarter).
 - **Customers choose it because:** big companies run critical systems on its databases; it can deliver AI capacity fast.
-- **Could change:** one customer, OpenAI, dominates future sales.
+- **Could change:** rival clouds undercut its prices for AI capacity.
 
 ## 3. Financial health — Fail
 
@@ -62,7 +61,7 @@ $304B market cap (Dec 4, 2026).
 | Own 5-year range (trailing) | Low 15.0x · median 31.4x · high 74.0x (Dec 4) | At the low |
 | PEG | 0.4 (Dec 4) | Very cheap |
 
-- **Former leader at a deep discount:** the price says investors expect the OpenAI contract to fall short or the debt to force more stock sales.
+- **Former leader at a deep discount:** priced as if earnings will fall well short of forecasts.
 - **Analysts (Nov 7, before most of the drop):** 37 Buy, 5 Hold, 1 Sell; average target $244 (+150%), range $110–$400.
 
 ## 5. Position size — None
