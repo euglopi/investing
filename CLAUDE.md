@@ -26,21 +26,22 @@ Last updated: 2026-12-05
 
 ## Report standard
 
-- Every stock report uses [theses/_template.md](theses/_template.md): status, market cap, verdict, key unknown, confidence, checklist table with pass criteria, then sections in checklist order (0 → 7), sell triggers, catalysts, short-term call, change log, sources.
-- Section 4 holds all P/E in one place: Today row, price scenarios, benchmarks (industry, rivals, S&P 500, own 5-year range) and PEG.
-- Say everything once. No number, point or meaning appears twice in a report; the checklist's Why column summarizes in words without numbers. Recent events go in section 0's evidence.
-- Scenarios have no EPS column. Price = consensus earnings × P/E; a case that changes earnings says so in its label (for example "Bear: earnings 30% below consensus").
+- Every stock report follows [theses/_template.md](theses/_template.md): status, verdict, key unknown, confidence; sections 0–7 in checklist order, each headed with its result; catalysts; short-term call; changes; sources. No checklist table: pass criteria live only in the [Stock Buy Checklist](stock-buy-checklist.md).
+- Say everything once. No number, point or meaning appears twice in a report. Simple and concise wins: fewest words, tables over prose.
+- Reports hold facts, results and important commentary (for example, analyst ratings, what the price implies). No calculation notes or method explanations; those rules live here.
+- Answer every item with the latest measured number and its date. Never write "recheck later"; do the research.
+- No jargon (for example "priced for a cliff," "binary event," "guide"). Use plain words; define a needed term once.
 - Every number carries a date. Personal positions (cost, gain/loss) go in chat only, never the repo.
-- Answers in chat follow the same order.
-- Whenever a report is updated, show the full updated report in chat, not just the changes.
-- Fewest words per point. Distinct points only; no repeats. Tables over prose.
-- No jargon (for example "priced for a cliff," "binary event," "guide"). Say it in plain words; define a needed term once.
-- Label valuation as "P/E" (trailing, forward), not "x next year's earnings."
-- The Today row shows today's price and both P/Es: trailing (real reported earnings) and forward (analysts' estimate). Never call a forward P/E "actual."
-- Price: the official closing price, not the last trade.
-- Trailing P/E: Robinhood (sources agree on it).
-- Forward P/E and other estimates: show the range across sources that disagree, and name them. Scenario prices built on them are ranges too.
-- PEG uses expected EPS growth, never revenue growth.
+- Recent events go in section 0's evidence. Changes: one short line per update.
+- Answers in chat follow the same order. Whenever a report is updated, show the full updated report in chat.
+
+### Valuation (section 4), how it's figured (not written in reports)
+
+- Today row: official closing price (not the last trade); trailing P/E from Robinhood (sources agree); forward P/E as a range across sources that disagree, named in Sources.
+- Trailing P/E = price ÷ reported earnings (last 12 months). Forward P/E = price ÷ analysts' estimate; never call it "actual." Label valuation "P/E," not "x next year's earnings."
+- Scenarios: no EPS column. Price = consensus earnings × P/E; a case that changes earnings says so in its label (for example "Bear: earnings 30% below consensus"). Prices built on forward ranges are ranges.
+- Benchmarks: industry, closest rivals, S&P 500, own 5-year range, PEG. PEG uses expected EPS growth, never revenue growth.
+- Add the leader premium/discount and analyst ratings.
 
 ## Research standards
 
