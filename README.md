@@ -5,6 +5,9 @@ Notes and tools for buying stocks, kept as two separate strategies.
 **Long-term investing**
 - [Stock Buy Checklist](stock-buy-checklist.md): a pre-buy framework for long-term holds.
 
+**Stock research**
+- [Netflix (NFLX)](theses/nflx.md): watchlist. Bull and bear case, what the price assumes, checklist and catalysts.
+
 **Short-term trading**
 - [Trading Playbook](trading-playbook.md): rules for trades held days to weeks.
 - [Trade Log](trade-log.md): a record of every trade.

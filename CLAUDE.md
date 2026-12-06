@@ -8,6 +8,7 @@ Last updated: 2026-12-05
 
 - **Long-term investing:** [Stock Buy Checklist](stock-buy-checklist.md). Hold for years and sell when the reason for owning breaks. Position caps: under 5% starting out, never over 10%.
 - **Short-term trading:** [Trading Playbook](trading-playbook.md) and [Trade Log](trade-log.md). Hold days to weeks, with risk-based sizing and stops.
+- **Stock research:** one file per stock in `theses/` (for example `theses/nflx.md`), with status, bull and bear case, what the price assumes, checklist results, what would make you sell, and upcoming catalysts.
 - Keep them apart. A long-term holding doesn't get a trading stop, and a losing trade doesn't become a long-term holding.
 
 ## Following big investors
