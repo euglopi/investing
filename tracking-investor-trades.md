@@ -2,7 +2,7 @@
 
 How to see what big investors buy and sell, how fast each source is, and what it shows.
 
-Last updated: 2026-12-05
+Last updated: 2026-12-06
 
 ## The short version
 
@@ -17,6 +17,7 @@ There is no legal way to see a hedge fund's trades the moment they happen. The f
 | 13D | Anyone owning over 5% of a company (activists like Ackman) | Within 5 business days of crossing 5%; changes within 2 business days | Yes, every trade in the past 60 days |
 | Investor's own posts and letters | Whoever chooses to share | Whenever they want | Sometimes |
 | Congress trading reports | Members of Congress | Up to 45 days | Dollar ranges only |
+| TipRanks | Repackages the sources in this table | As fast as each underlying filing (see below) | Same as the filing |
 | 13F | Funds managing over $100M | Up to 45 days after each quarter ends | No. Quarter-end value only |
 
 ## How to follow each one
@@ -69,6 +70,20 @@ Same EDGAR search, filtered to **13F-HR**. Filing deadlines are about February 1
 - **13Fs leave things out.** Short positions, most options and non-US holdings aren't shown.
 - **Copying 13Fs hasn't worked lately for Pershing.** A simulation that copied Pershing's 13Fs on each filing date lost 2.4% over the year to November 2026, while SPY gained 7.5%.
 
+## TipRanks (tipranks.com): how current it is
+
+TipRanks repackages the public filings above, so it is no faster than they are. Its value is convenience: it ranks insiders, analysts and funds by track record, and screens for unusual insider buying across many stocks.
+
+| What it shows | How current | Why |
+|---|---|---|
+| Analyst ratings | Near real time | Most appear when picked up; a few are held for manual review |
+| Company insiders (Form 4) | About 0-2 business days | Insiders file within 2 business days; TipRanks scans SEC filings |
+| Hedge funds (13F) | 45 to 135 days old | Updated quarterly as 13Fs arrive, up to 45 days after quarter end |
+| Members of Congress | Up to 45 days | Same congressional reports as above |
+| Individual investors ("Top Investors," Crowd Wisdom) | Close to real time | From users who link brokerage accounts; anonymized ordinary investors, not professionals |
+
+**Verdict.** Not worth paying for to follow trades: 13Ds and Form 4s are faster straight from EDGAR, and the only near-real-time data (retail crowd activity) is the weakest signal. The free tier is useful for checking analyst ratings and spotting unusual insider buying. Treat anything found there as an idea for the checklist, not a signal.
+
 ## Dub (dubapp.com): how it works and whether it's real
 
 **What it is.** A copy-trading app. You open a brokerage account with Dub, pick a portfolio, and turn on Auto-Copy. When that portfolio changes, your account trades the same way, scaled to your investment.
@@ -96,6 +111,9 @@ Same EDGAR search, filtered to **13F-HR**. Filing deadlines are about February 1
 - [Brav et al., Hedge Fund Activism (2008)](https://law.duke.edu/sites/default/files/centers/gfmc/session_3/2_brav_et_al-hedge_fund_activism-2008.pdf)
 - [ARK trade notifications](https://ark-funds.com/trade-notifications)
 - [Pershing Square 13F replication (financialtechwiz)](https://www.financialtechwiz.com/investors/bill-ackman-pershing-square/)
+- [TipRanks FAQ: rating and hedge fund update timing](https://www.tipranks.com/faq)
+- [TipRanks insider trading data](https://www.tipranks.com/news/labs/the-best-insider-trading-website-as-insider-sales-surge)
+- [TipRanks individual investor sentiment (FA Magazine)](https://www.fa-mag.com/news/tipranks-harnesses-wisdom-crowd-new-investor-sentiment-feature-48675.html?print)
 - [Dub website](https://web.dubapp.com/)
 - [Dub on the App Store](https://apps.apple.com/app/1598920501)
 - [Massachusetts consent order against dub Advisors](https://www.sec.state.ma.us/divisions/securities/download/2025-0072-Dub-Advisors-Consent-Order.pdf)
