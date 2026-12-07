@@ -8,6 +8,7 @@ Notes and tools for buying stocks, kept as two separate strategies.
 **Stock research** (every report follows the [template](theses/_template.md))
 - [Netflix (NFLX)](theses/nflx.md): starter candidate.
 - [Nvidia (NVDA)](theses/nvda.md): hold, don't add until the delayed 10-Q is filed.
+- [SK hynix (SKHY)](theses/skhy.md): watchlist. HBM leader at a low P/E built on peak memory profits; US shares cost about 39% more than Seoul's.
 - Hyperscalers (big cloud companies):
   - [Microsoft (MSFT)](theses/msft.md): starter candidate. Top quality at a 5-year-low valuation.
   - [Alphabet (GOOGL)](theses/googl.md): starter candidate. Net cash, cloud doubling, priced near the market.
