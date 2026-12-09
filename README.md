@@ -17,13 +17,13 @@ Notes and tools for buying stocks, kept as two separate strategies.
   - [Oracle (ORCL)](theses/orcl.md): pass. Fails financial health (debt, cash burn).
 
 **Short-term trading**
-- [Trading Playbook](trading-playbook.md): rules for trades held days to weeks.
+- [Trading Playbook](trading-playbook.md): rules for trades held days to weeks, including options.
 - [Trade Log](trade-log.md): a record of every trade.
 
 **Shared**
 - [Tracking Investor Trades](tracking-investor-trades.md): how to follow 13D, Form 4, 13F and ARK trades, real-time filing alerts, plus a look at the Dub app.
 - [Repo Rules and Agreements](CLAUDE.md): how this repo is organized and maintained.
 
-Last updated: 2026-12-06
+Last updated: 2026-12-08
 
 _Not personal financial advice._
