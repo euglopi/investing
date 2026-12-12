@@ -2,7 +2,7 @@
 
 How this repo is organized and the rules for adding to it. Claude reads this file automatically when working in the repo.
 
-Last updated: 2026-12-06
+Last updated: 2026-12-12
 
 ## Two separate strategies
 
@@ -32,6 +32,9 @@ Last updated: 2026-12-06
 - No lazy answers, ever. Answer every item with the latest measured number and its date; never write "recheck later," "unknown" or "not set" without first checking primary sources (filings, company releases, SEC records). If something truly isn't public, say what is known and when it's expected.
 - Report what happened, not what was expected: confirm events (for example, a missed filing) against the record before stating them as fact.
 - No jargon (for example "priced for a cliff," "binary event," "guide"). Use plain words; define a needed term once.
+- When a company is one of a few makers of something, name the others.
+- When comparing with a rival, say who it is in the same line (for example, "CXMT, China's state-backed memory maker").
+- Customer or supply contracts: give their length, end year and share of sales covered. Keep one-year commitments separate from multi-year contracts.
 - Every number carries a date. Personal positions (cost, gain/loss) go in chat only, never the repo.
 - Recent events go in section 0's evidence. Changes: one short line per update.
 - Watchlist and Pass reports replace sell triggers with "Revisit if" triggers in step 6.
