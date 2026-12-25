@@ -3,7 +3,7 @@
 Read the [shared investing rules](CLAUDE.md) first. The [agent entry point](AGENTS.md) points to the same rules.
 
 **Long-term investing**
-- [Portfolio example](portfolio-example.md) · Conditional budgets, [sector and industry weights](portfolio-example.md#sector-and-industry-weights), upside tests and exit rules.
+- [Portfolio example](portfolio-example.md) · Regular stocks, a separate breakout budget, [sector and AI exposure](portfolio-example.md#sector-and-industry-weights), price checks and exits.
 - [Stock Buy Checklist](stock-buy-checklist.md): business-specific financial tests, entry price, risk limits and review rules for long-term holds.
 
 **Stock research**
@@ -24,7 +24,7 @@ This list is the only watchlist. These are dated research notes. Check the date 
   - [MercadoLibre (MELI)](theses/meli.md): the $2,700 high implies a $1,080 review level. Check margins and loan losses.
   - [Netflix (NFLX)](theses/nflx.md) · Experimental holding only. No new allocation.
   - [ICE (ICE)](theses/ice.md): watchlist at $178. Exchange owner, Pershing Square's newest position; debt 3.3x cash earnings.
-  - [Alphabet (GOOGL)](theses/googl.md): watchlist at $264 under the [exception](portfolio-example.md#3-conditional-stock-budgets). Search, YouTube, Android, Cloud, Gemini, AI chips and Waymo.
+  - [Alphabet (GOOGL)](theses/googl.md): watchlist at $264 under the [exception](portfolio-example.md#regular-stock-targets). Search, YouTube, Android, Cloud, Gemini, AI chips and Waymo.
   - [Amazon (AMZN)](theses/amzn.md): watchlist at $219. Free cash flow below zero during the AI build-out.
   - [Meta (META)](theses/meta.md): watchlist at $575. AI costs rising faster than sales; selling new stock.
   - [TSMC (TSM)](theses/tsm.md): watchlist at $230. Best chip maker; price needs the AI boom through 2029.
@@ -38,7 +38,7 @@ This list is the only watchlist. These are dated research notes. Check the date 
   - [SK hynix (SKHY)](theses/skhy.md): watchlist. HBM leader at a low P/E built on peak memory profits; US shares cost about 39% more than Seoul's.
 - Hold: [Nvidia (NVDA)](theses/nvda.md): experimental position, hold and don't add; the Dec 9 quarterly filing met the report's sell trigger (weak accounting checks), decision parked with Eugene.
 - Pass: [Oracle (ORCL)](theses/orcl.md): fails financial health (debt, cash burn).
-- [Next-wave sleeve](theses/next-wave-sleeve.md) · Biotech first, then quantum and robotics. Fund exposure and individual reports share the same limits.
+- [Next-wave sleeve](theses/next-wave-sleeve.md) · Breakout candidates, biotech first, then quantum and robotics. Compare funds separately.
 
 - [Regal Rexnord (RRX)](theses/rrx.md) · Pass. Replace a generic robot story with orders, debt reduction and sustained free cash flow.
 - [Vista Energy (VIST)](theses/vist.md) · Pass. Real production growth. Test low oil prices and refinancing together.
