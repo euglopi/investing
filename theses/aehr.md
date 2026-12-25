@@ -54,7 +54,7 @@ Comparable net cash / trailing free cash flow, USD at the Dec 24 snapshot. [AEHR
 
 251 sessions. Highest 20-close average and gap in 2026 $107.60 (08-03 to 08-28), -52.9%. From year-end 2025 ($20.19) +151.1%. The available 2026 low and high were $20.98 and $147.40. Largest daily moves in the sample were -19.2% and +27.9%.
 
-Jefferies, Kevin Garrigan, Nov 3. The high was cut from $175 to $140. At this scale even $500M in future sales needs several repeat programs. Ratings overlap. No management premium or entry follows from this target.
+**Forecast evidence, 2026.** [Jefferies, Kevin Garrigan](https://stockanalysis.com/stocks/aehr/forecast/) cut $175 to $140 on Nov 3. Even $500M in future sales needs several repeat programs. Panels can share analysts. A dated forecast alone cannot justify an entry.
 
 **December 2031 illustrations.** The commercial scenario assumes 100 production systems a year at an assumed $4M each plus $100M in related products. At 18% net margin and 25× earnings, a delay leaves a quarter of commercial sales, half the margin and three quarters of the multiple. The other sales cases are sensitivities. No terminal cash credit. Profits must cover ongoing financing and development.
 
@@ -100,6 +100,7 @@ No exception. The information above cannot clear the full purchase test.
 
 | Date | Finding |
 |---|---|
+| 2026-12-25 | Checked the dates and support for the analyst highs. |
 | 2026-12-25 | Tested the 2027 milestone, financing through a delay and sales needed per share. |
 
 ## Sources

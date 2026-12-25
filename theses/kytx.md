@@ -22,7 +22,7 @@ Dec 24 market value $334.44M. 488,410 shares traded in the short session, 0.76×
 
 ## 2. The advantage depends on execution
 
-The [company estimates](https://ir.kyvernatx.com/node/8546/html) 6,000 people with diagnosed stiff person syndrome in the US. The 5× case below requires about 1,700 courses each year at the assumed $300,000 net. That is about 28% of the entire current US pool every year before narrowing for eligibility. Sustainable sales at that level likely require other indications or countries.
+The [company estimates](https://ir.kyvernatx.com/node/8546/html) 6,000 people with diagnosed stiff person syndrome in the US. The 5× case below requires about 1,916 courses each year at the assumed $300,000 net. That is about 32% of the entire current US pool every year before narrowing for eligibility. Sustainable sales at that level likely require other indications or countries.
 
 A one-time immune reset could displace repeated immune therapy. Specialist centers need safe delivery, patient referrals and reimbursement. The initial pool of eligible patients can shrink faster than new cases arrive.
 
@@ -56,27 +56,27 @@ Comparable net cash / trailing free cash flow, USD at the Dec 24 snapshot. [KYTX
 
 251 sessions. Highest 20-close average and gap in 2026 $9.57 (04-17 to 05-14), -44.7%. From year-end 2025 ($9.40) -43.7%. The available 2026 low and high were $3.88 and $11.62. Largest daily moves in the sample were -13.7% and +26.6%.
 
-Wells Fargo, Derek Archila, Dec 8. The high predates Dec 15 acceptance. Widening to other diseases needs its own evidence. Ratings overlap. No management premium or entry follows from this target.
+**Forecast evidence, 2026.** [Wells Fargo, Derek Archila](https://www.gurufocus.com/news/9245261/kytx-price-target-raised-to-41-by-wells-fargo) raised the target to $41 on Dec 8, before Dec 15 filing acceptance. Recheck the label assumptions and the cost of launch. Panels can share analysts. A dated forecast alone cannot justify an entry.
 
 **December 2031 illustrations.** The commercial scenario assumes 1,500 one-time treatments each year at an assumed $300,000 retained per patient. At 25% net margin and 20× earnings, a delay leaves a quarter of commercial sales, half the margin and three quarters of the multiple. The other sales cases are sensitivities. No terminal cash credit. Profits must cover ongoing financing and development.
 
-Start with 63.220M modeled shares. Stress 96.647M, up 52.9%, allowing for future equity needs. At a 30% discount the incremental shares would raise $123.8M if all sold for cash. Awards and conversions can dilute without producing this cash. Actual awards, warrants and debt conversions can change the final count.
+**Share check.** No warrants requiring only a token payment to exercise were identified in the [September filing](https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/kytx-20260930.htm). Nov 6 common shares of 63.222M plus September options of 9.939M and units of 2.070M, plus 33.432M shares to cover $123.8M at 30% below the close before fees. Excluding the awards gives about $511M in sales for 5×. Counting them raises this to $575M. Stress total 108.663M shares. This combines different dates as a sensitivity. Some awards may have vested since September or may never vest. No credit for exercise proceeds.
 
 | Outcome | Annual sales | Net income | Share value | Multiple |
 |---|---:|---:|---:|---:|
 | Failure | $0.0M | $0.0M | $0.00 | 0.00× |
-| Two-year delay | $112.5M | $14.1M | $2.18 | 0.41× |
-| Commercial success | $450.0M | $112.5M | $23.28 | 4.40× |
-| Exceptional | $1,200.0M | $300.0M | $62.08 | 11.74× |
+| Two-year delay | $112.5M | $14.1M | $1.94 | 0.37× |
+| Commercial success | $450.0M | $112.5M | $20.71 | 3.91× |
+| Exceptional | $1,200.0M | $300.0M | $55.22 | 10.44× |
 
 | Required return at the close | Equity value | Net income | Annual sales |
 |---|---:|---:|---:|
-| 2.5× | $1,278M | $64M | $256M |
-| 3× | $1,534M | $77M | $307M |
-| 5× | $2,556M | $128M | $511M |
-| 10× | $5,113M | $256M | $1,023M |
+| 2.5× | $1,437M | $72M | $287M |
+| 3× | $1,724M | $86M | $345M |
+| 5× | $2,874M | $144M | $575M |
+| 10× | $5,748M | $287M | $1,150M |
 
-The [BIO study](https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf#page=6) reports eventual approval after submission in 90.6% of 1,453 decisions including repeat submissions. That tells us little about first-cycle labels or adoption. If other outcomes return zero, the exceptional case must occur at least 21.2% of the time to earn 20% annually. A 5× outcome needs 49.8% under the same zero-recovery assumption. No defensible joint probability for clinical benefit, approval, paid use and funding supports a purchase. No entry price is proposed.
+The [BIO study](https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf#page=6) reports eventual approval after submission in 90.6% of 1,453 decisions including repeat submissions. That tells us little about first-cycle labels or adoption. If other outcomes return zero, the exceptional case must occur at least 23.8% of the time to earn 20% annually. A 5× outcome needs 49.8% under the same zero-recovery assumption. No defensible joint probability for clinical benefit, approval, paid use and funding supports a purchase. No entry price is proposed.
 
 ## 5. No new allocation
 
@@ -102,6 +102,7 @@ No exception. The information above cannot clear the full purchase test.
 
 | Date | Finding |
 |---|---|
+| 2026-12-25 | Checked the dates and support for the analyst highs. Recalculated the sales needed after potential dilution. |
 | 2026-12-25 | Tested the 2027 milestone, financing through a delay and sales needed per share. |
 
 ## Sources

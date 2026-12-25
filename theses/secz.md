@@ -18,7 +18,7 @@ Over 20 sessions through Dec 24 the stock moved -12.8%, versus +3.3% for [SPY](h
 
 ## 1. Market size and trading risk
 
-Dec 24 market value $1.02B. 1,069,672 shares traded in the short session, 1.07× the prior 20-session median after scaling for hours. The daily move was +1.9%. Reported short interest as a share of float was 4.86% at the data snapshot. Neither measure proves investor intent.
+Dec 24 market value $978M using the Nov 13 common count or $1.02B using the provider count. 1,069,672 shares traded in the short session, 1.07× the prior 20-session median after scaling for hours. The daily move was +1.9%. Reported short interest as a share of float was 4.86% at the data snapshot. Neither measure proves investor intent.
 
 ## 2. Fee growth and accounting both matter
 
@@ -26,7 +26,7 @@ Transfer, recordkeeping and regulated trading services could make digital funds 
 
 ## 3. Can the company afford a 6-month delay?
 
-Management reported ineffective September disclosure controls because of material weaknesses. Check earnout shares, other classes and warrant terms after the business combination. Early releases can change the lock-up exposure.
+Management reported ineffective September disclosure controls because of material weaknesses. Check earnout shares, other classes and warrant terms after the business combination. The [180-day terms](https://www.sec.gov/Archives/edgar/data/2094496/000162828026051182/secz-20260731.htm) point to Dec 28 after the July 1 close. Exclusions and early releases apply. Eligibility to sell does not prove sales.
 
 The accounting block overrides the valuation.
 
@@ -54,27 +54,27 @@ Comparable net cash / trailing free cash flow, USD at the Dec 24 snapshot. [SECZ
 
 124 sessions. Highest 20-close average and gap in 2026 $13.26 (09-18 to 10-15), -54.9%. From the first available close ($11.78) -49.2%. The available 2026 low and high were $4.42 and $17.01. Largest daily moves in the sample were -27.5% and +24.3%.
 
-The $18 high appears in both panels. The platform still has to demonstrate the growth and retained fees needed to earn that valuation. Ratings overlap. No management premium or entry follows from this target.
+**Forecast evidence, 2026.** [StoneX, Mark Palmer](https://www.tipranks.com/stocks/secz/forecast) matches $18 on Nov 3. Fee growth and accurate financial statements matter more than the high. Panels can share analysts. A dated forecast alone cannot justify an entry.
 
 **December 2031 illustrations.** The commercial scenario assumes $250B in average fee-bearing assets at 0.20% in annual retained fees. At 25% net margin and 20× earnings, a delay leaves a quarter of commercial sales, half the margin and three quarters of the multiple. The other sales cases are sensitivities. No terminal cash credit. Profits must cover ongoing financing and development.
 
-Start with 171.330M modeled shares. Stress 231.296M, up 35.0%, allowing for future equity needs. At a 30% discount the incremental shares would raise $251.0M if all sold for cash. Awards and conversions can dilute without producing this cash. Actual awards, warrants and debt conversions can change the final count.
+**Share check.** No warrants requiring only a token payment to exercise were identified in the [September filing](https://www.sec.gov/Archives/edgar/data/2094496/000162828026073910/secz-20260930.htm). Nov 13 common shares of 163.536M plus 35%. The September table lists 28.200M potential shares. Subtract 1.800M sponsor shares already in common shares. The remaining 26.400M fit inside the allowance and comprise 14.129M options, 2.309M units, up to 6.250M performance shares and 3.712M conditional J Digital 6 warrants at $3.375. The warrants vest in 4 stages. The [data provider](https://stockanalysis.com/stocks/secz/statistics/) uses 171.330M shares. The difference remains unresolved. Applying 35% to that count instead would require about $830M annual sales for 3×. Stress total 220.774M shares. This combines different dates as a sensitivity. Some awards may have vested since September or may never vest. No credit for exercise proceeds.
 
 | Outcome | Annual sales | Net income | Share value | Multiple |
 |---|---:|---:|---:|---:|
 | Failure | $0.0M | $0.0M | $0.00 | 0.00× |
-| Two-year delay | $125.0M | $15.6M | $1.01 | 0.17× |
-| Commercial success | $500.0M | $125.0M | $10.81 | 1.81× |
-| Exceptional | $1,400.0M | $350.0M | $30.26 | 5.06× |
+| Two-year delay | $125.0M | $15.6M | $1.06 | 0.18× |
+| Commercial success | $500.0M | $125.0M | $11.32 | 1.89× |
+| Exceptional | $1,400.0M | $350.0M | $31.71 | 5.30× |
 
 | Required return at the close | Equity value | Net income | Annual sales |
 |---|---:|---:|---:|
-| 2.5× | $3,458M | $173M | $692M |
-| 3× | $4,149M | $207M | $830M |
-| 5× | $6,916M | $346M | $1,383M |
-| 10× | $13,831M | $692M | $2,766M |
+| 2.5× | $3,301M | $165M | $660M |
+| 3× | $3,961M | $198M | $792M |
+| 5× | $6,601M | $330M | $1,320M |
+| 10× | $13,202M | $660M | $2,640M |
 
-If other outcomes return zero, the exceptional case must occur at least 49.2% of the time to earn 20% annually. A 5× outcome needs 49.8% under the same zero-recovery assumption. No defensible joint probability for customer acceptance, sustained sales, unit economics and funding supports a purchase. No entry price is proposed.
+If other outcomes return zero, the exceptional case must occur at least 46.9% of the time to earn 20% annually. A 5× outcome needs 49.8% under the same zero-recovery assumption. No defensible joint probability for customer acceptance, sustained sales, unit economics and funding supports a purchase. No entry price is proposed.
 
 ## 5. No new allocation
 
@@ -100,6 +100,7 @@ No exception. The information above cannot clear the full purchase test.
 
 | Date | Finding |
 |---|---|
+| 2026-12-25 | Checked the dates and support for the analyst highs. Recalculated the sales needed after potential dilution. |
 | 2026-12-25 | Tested the 2027 milestone, financing through a delay and sales needed per share. |
 
 ## Sources

@@ -54,7 +54,7 @@ Comparable net cash / trailing free cash flow, USD at the Dec 24 snapshot. [STDN
 
 114 sessions. Highest 20-close average and gap in 2026 $13.58 (08-25 to 09-22), -43.5%. From the first available close ($12.30) -37.6%. The available 2026 low and high were $6.35 and $17.34. Largest daily moves in the sample were -15.4% and +35.7%.
 
-S&P shows $20 and TipRanks $18. The $23 estimate used elsewhere lacks current support. Even the more favorable panel cannot override the accounting block. Ratings overlap. No management premium or entry follows from this target.
+**Forecast evidence, 2026.** [Goldman Sachs](https://www.investing.com/news/analyst-ratings/goldman-sachs-initiates-standard-nuclear-stock-coverage-with-buy-rating-93CH-4849708) set $18 on Aug 10, only 2.34×. [UBS, Jon Windham](https://finance.yahoo.com/markets/stocks/articles/ubs-adjusts-standard-nuclear-price-121933506.html) had $20 on Sep 1 and [cut to $15 on Nov 24](https://stockanalysis.com/stocks/stdn/forecast/). No verified active $20 or $23 case. Neither gets credit. Panels can share analysts. A dated forecast alone cannot justify an entry.
 
 **December 2031 illustrations.** The commercial scenario assumes 11 equivalent fuel orders worth $50M of recognized revenue each year. At 20% net margin and 22× earnings, a delay leaves a quarter of commercial sales, half the margin and three quarters of the multiple. The other sales cases are sensitivities. No terminal cash credit. Profits must cover ongoing financing and development.
 
@@ -100,6 +100,7 @@ No exception. The information above cannot clear the full purchase test.
 
 | Date | Finding |
 |---|---|
+| 2026-12-25 | Checked the dates and support for the analyst highs. |
 | 2026-12-25 | Tested the 2027 milestone, financing through a delay and sales needed per share. |
 
 ## Sources

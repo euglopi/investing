@@ -56,7 +56,7 @@ Comparable net cash / trailing free cash flow, USD at the Dec 24 snapshot. [CTMX
 
 251 sessions. Highest 20-close average and gap in 2026 $5.61 (01-22 to 02-19), -63.0%. From year-end 2025 ($4.26) -51.2%. The available 2026 low and high were $1.87 and $8.21. Largest daily moves in the sample were -19.3% and +44.2%.
 
-Barclays, Etzer Darout, Nov 18. A 7.69× high requires clinical progress well beyond an early presentation. Ratings overlap. No management premium or entry follows from this target.
+**Forecast evidence, 2026.** [Barclays, Etzer Darout](https://stockanalysis.com/stocks/ctmx/forecast/) matches $16 on Nov 18. The case needs more durable responses and evidence on severe side effects. Panels can share analysts. A dated forecast alone cannot justify an entry.
 
 **December 2031 illustrations.** The commercial scenario assumes 10,000 annual courses at $50,000 retained per course. At 25% net margin and 20× earnings, a delay leaves a quarter of commercial sales, half the margin and three quarters of the multiple. The other sales cases are sensitivities. No terminal cash credit. Profits must cover ongoing financing and development.
 
@@ -102,6 +102,7 @@ No exception. The information above cannot clear the full purchase test.
 
 | Date | Finding |
 |---|---|
+| 2026-12-25 | Checked the dates and support for the analyst highs. |
 | 2026-12-25 | Tested the 2027 milestone, financing through a delay and sales needed per share. |
 
 ## Sources
