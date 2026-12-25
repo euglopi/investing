@@ -106,7 +106,7 @@ The central value rounds down to $56.49. Rebuild the case on evidence of profita
 | [S&P Global](https://stockanalysis.com/stocks/fslr/forecast/) | 29 / 6 / 1 | 80.6% | Panel 36 | $239.57 / $243.50 | $154.00–$307.00 | +59.9% | 37.5% |
 | [TipRanks](https://www.tipranks.com/stocks/fslr/forecast) | 21 / 3 / 1 | 84.0% | 25 | $241.70 / undisclosed | $168.00–$307.00 | +61.4% | 38.0% |
 
-Retrieved Dec 25. S&P and TipRanks cover 12 months. TipRanks uses the latest 3 months. Robinhood’s target horizon is unconfirmed, so it stays separate. Panels overlap. Missing medians and target counts are undisclosed here. Buy includes strong buys. Highs imply 2.05× at the close and 5.43× at the modeled reference price. The 30% upside test alone allows $184.28. Business value is lower. Goldman cut $272 to $241 while GLJ raised $161 to $176 on Dec 17. The key question is how much cash survives the credit phaseout. The top target lacks a verified profit case and gets no extra weight.
+Retrieved Dec 25. S&P and TipRanks cover 12 months. TipRanks uses the latest 3 months. Robinhood’s target horizon is unconfirmed, so it stays separate. Panels overlap. Missing medians and target counts are undisclosed here. Buy includes strong buys. Highs imply 2.05× at the close and 5.43× at the modeled reference price. The 50% upside test alone allows $159.71. Business value is lower. Goldman cut $272 to $241 while GLJ raised $161 to $176 on Dec 17. The key question is how much cash survives the credit phaseout. The top target lacks a verified profit case and gets no extra weight.
 
 ### Investor purchases and sales
 

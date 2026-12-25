@@ -2,8 +2,8 @@
 
 Last updated: 2026-12-25
 
-**Status:** Starter, at $450 or less (Codex: Watchlist at $400). The $870 high is shown for ranking only.
-**Verdict:** The $450 business limit is within the current analyst screen. Verify whether AI usage offsets lost seats and cloud investment.
+**Status:** Watchlist. Review at $423.54 or less. The $870 high is shown for ranking only.
+**Verdict:** The [S&P mean of $635.32](https://stockanalysis.com/stocks/msft/forecast/) implies 36.15% upside at the Dec 24 close. The 50% test limits entry to $423.54, below the $450 business limit. Verify whether AI usage offsets lost seats and cloud investment.
 **Key unknown:** How much of its cloud growth and signed backlog depends on OpenAI, and whether OpenAI can keep paying.
 **Confidence:** Medium.
 **Market (Dec 24, 2026):** 10-year Treasury 5.04%; S&P 500 P/E 16.9 on next year's expected earnings (FactSet, Dec 18), about 24 on past earnings.

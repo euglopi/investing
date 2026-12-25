@@ -106,7 +106,7 @@ $71B market cap (Dec 24, 2026).
 
 **Dec 24 price check.** The [regular close](https://robinhood.com/us/en/stocks/VRT/) was $185.55, +16.9% / -26.7% / -51.2% versus the trailing 12-month low / average close / high. The S&P and TipRanks highs imply 2.03–2.24× here and 2.68–2.97× at the limit. Panels overlap. No added weight for a high without verified assumptions.
 
-The 30% S&P upside test gives $236.06. The business is worth $140.08 discounted at 15%. The tighter first and full position limit is **$140.07**, 24.5% below the close. The case gives $11 of profit at 20× plus $25 of accumulated cash. Do not count that cash again as a dividend. Recheck orders and the next annual forecast. This is a watch price. Measure AI exposure across all positions before buying.
+The 50% S&P upside test gives $204.59. The business is worth $140.08 discounted at 15%. The tighter first and full position limit is **$140.07**, 24.5% below the close. The case gives $11 of profit at 20× plus $25 of accumulated cash. Do not count that cash again as a dividend. Recheck orders and the next annual forecast. This is a watch price. Measure AI exposure across all positions before buying.
 
 - **Revisions, disagreement, missing data and what could break the estimates:** profit estimates rose while several targets were cut in December (JPMorgan $233, Jefferies $210, BMO $279, Wells Fargo $249). The targets range widely. Vertiv gives its 2027 forecast in February; a cut in big cloud companies' 2027 building plans would break the estimates.
 

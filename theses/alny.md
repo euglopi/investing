@@ -93,7 +93,7 @@ At about 1.7× the Q3 annualized sales pace, the central case needs continued he
 | [S&P Global](https://stockanalysis.com/stocks/alny/forecast/) | 21 / 9 / 0 | 70.0% | Panel 30 | $284.19 / $287.00 | $180.00–$410.00 | +65.2% | 39.5% |
 | [TipRanks](https://www.tipranks.com/stocks/alny/forecast) | 18 / 8 / 0 | 69.2% | 26 | $286.46 / undisclosed | $199.00–$410.00 | +66.5% | 40.0% |
 
-Retrieved Dec 25. S&P and TipRanks cover 12 months. TipRanks uses the latest 3 months. Robinhood’s target horizon is unconfirmed, so it stays separate. Panels overlap. Missing medians and target counts are undisclosed here. Buy includes strong buys. Highs imply 2.38× at the close and 2.39× at the first review price. The 30% upside test alone allows $218.60. Business value is lower. Stifel cut its target from $225 to $220 on Dec 14. New starts and net pricing matter more than the tax-driven earnings multiple. The top target lacks a verified profit case and gets no extra weight.
+Retrieved Dec 25. S&P and TipRanks cover 12 months. TipRanks uses the latest 3 months. Robinhood’s target horizon is unconfirmed, so it stays separate. Panels overlap. Missing medians and target counts are undisclosed here. Buy includes strong buys. Highs imply 2.38× at the close and 2.39× at the first review price. The 50% upside test alone allows $189.46. Business value is lower. Stifel cut its target from $225 to $220 on Dec 14. New starts and net pricing matter more than the tax-driven earnings multiple. The top target lacks a verified profit case and gets no extra weight.
 
 ### Investor purchases and sales
 

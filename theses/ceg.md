@@ -126,7 +126,7 @@ The company values each 1 GW nuclear deal at $20–$50 per MWh above the floor a
 
 **Dec 24 price check.** The [regular close](https://finance.yahoo.com/quote/CEG/history/) was $280.66, +24.5% / +0.3% / -25.8% versus the trailing 12-month low / average close / high. The S&P and TipRanks highs imply 1.43× here and 1.82× at the limit. Panels overlap. No added weight for a high without verified assumptions.
 
-The 30% S&P upside test gives $257.26. The business is worth $223.19 discounted at 15%. The tighter first and full position limit is **$220.00**, 21.6% below the close. At 19×, $17.50 in earnings and $2 a year in dividends leave little room for weaker contract prices. Keep the prior $220 limit within the uncertainty of the estimates. The current close also fails the 30% test. This is a watch price. Measure AI exposure across all positions before buying.
+The 50% S&P upside test gives $222.96. The business is worth $223.19 discounted at 15%. The tighter first and full position limit is **$220.00**, 21.6% below the close. At 19×, $17.50 in earnings and $2 a year in dividends leave little room for weaker contract prices. Keep the prior $220 limit within the uncertainty of the estimates. The current close also fails the 50% test. This is a watch price. Measure AI exposure across all positions before buying.
 
 - **Revisions, disagreement, missing data and what could break the estimates:** December was mixed: Citi cut to $292 (Dec 10), Morgan Stanley raised to $400 (Dec 15), Bank of America raised to $371 (Dec 21). Consensus adjusted EPS is $12.64 for 2026 and $13.38 for 2027, only 6% growth. Gas price spreads, plant outages, the Crane grid connection and grid rules could break the estimates.
 

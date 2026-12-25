@@ -96,7 +96,7 @@ The central case needs roughly 12% yearly sales growth from the Q3 pace. The net
 | [S&P Global](https://stockanalysis.com/stocks/se/forecast/) | 28 / 1 / 0 | 96.6% | Panel 29 | $128.48 / $130.00 | $70.00–$170.00 | +67.3% | 40.2% |
 | [TipRanks](https://www.tipranks.com/stocks/se/forecast) | 10 / 2 / 0 | 83.3% | 12 | $123.64 / undisclosed | $70.00–$150.00 | +61.0% | 37.9% |
 
-Retrieved Dec 25. S&P and TipRanks cover 12 months. TipRanks uses the latest 3 months. Robinhood’s target horizon is unconfirmed, so it stays separate. Panels overlap. Missing medians and target counts are undisclosed here. Buy includes strong buys. Highs imply 1.95–2.21× at the close and 2.17–2.46× at the first review price. The 30% upside test alone allows $98.83. Business value is lower. DBS raised $85 to $100 on Dec 14 after Phillip cut $170 to $130 on Nov 15. Which loans go bad as the book grows determines the value of that growth. The top target lacks a verified profit case and gets no extra weight.
+Retrieved Dec 25. S&P and TipRanks cover 12 months. TipRanks uses the latest 3 months. Robinhood’s target horizon is unconfirmed, so it stays separate. Panels overlap. Missing medians and target counts are undisclosed here. Buy includes strong buys. Highs imply 1.95–2.21× at the close and 2.17–2.46× at the first review price. The 50% upside test alone allows $85.65. Business value is lower. DBS raised $85 to $100 on Dec 14 after Phillip cut $170 to $130 on Nov 15. Which loans go bad as the book grows determines the value of that growth. The top target lacks a verified profit case and gets no extra weight.
 
 ### Investor purchases and sales
 
