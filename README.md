@@ -5,6 +5,16 @@ Read the [shared investing rules](CLAUDE.md) first. The [agent entry point](AGEN
 **Seasonal investing**
 - [January to June 2027 portfolio proposal](seasonal-portfolio.md) · 10 ranked main candidates, 50% average upside goal and documented exceptions, 7 separate Unicorn Hunt ideas, flexible seasonal estimates and sizing, weekly budgets and broker constraints. [Dec 28 review of 6 proposed $100 lots on hold](seasonal-portfolio.md#weekly-plan).
 
+**Unicorn Hunt research · Dec 25, 2026**
+All 7 are on watch. Each case tests the value needed per share after funding.
+- [uniQure (QURE)](theses/qure.md) · The strongest dated test, but a small study can make a large effect look more reliable than it is.
+- [Immix Biopharma (IMMX)](theses/immx.md) · The response is striking. Test whether it lasts and reduces organ damage.
+- [4D Molecular Therapeutics (FDMT)](theses/fdmt.md) · 2 chances to test whether one treatment preserves sight with fewer injections. Both depend on the same medicine.
+- [Mineralys Therapeutics (MLYS)](theses/mlys.md) · Approval removed one hurdle. A crowded market makes the first repeat prescriptions the real test.
+- [Unusual Machines (UMAC)](theses/umac.md) · The $16.9M Powerus order came after a $30M investment in that buyer. Seek demand independent of that relationship.
+- [Energy Fuels (UUUU)](theses/uuuu.md) · A supply agreement is useful. The proposed acquisition could change what one share owns more than the first shipment does.
+- [Neurogene (NGNE)](theses/ngne.md) · The 8.70× analyst high needs unusual commercial success. The trial has a concrete test of benefit and a serious safety history.
+
 **Long-term investing**
 - [Portfolio example](portfolio-example.md) · Regular stocks and Next Wave with dollar allocations, budget percentages, [12-month forecast ranges, Buy ratings and trailing comparisons](portfolio-example.md#regular-stock-targets), [sector and AI exposure](portfolio-example.md#sector-and-industry-weights), price checks and exits.
 - [Stock Buy Checklist](stock-buy-checklist.md): business-specific financial tests, entry price, risk limits and review rules for long-term holds.
