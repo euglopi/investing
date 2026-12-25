@@ -2,49 +2,57 @@
 
 Last updated: 2026-12-25
 
-11 regular targets and 2 separate breakout opportunities. This dated example uses percentages of a new budget, with no assumption that every target qualifies. It is not a record of holdings or trade instructions. The [shared rules](CLAUDE.md) and [checklist](stock-buy-checklist.md) apply throughout.
+12 regular targets and 5 separate breakout opportunities. This dated example uses percentages of a new budget, with no assumption that every target qualifies. It is not a record of holdings or trade instructions. The [shared rules](CLAUDE.md) and [checklist](stock-buy-checklist.md) apply throughout.
 
 ## Regular stock targets
 
-Upside compares the S&P Global 12-month mean with the Dec 24 close. Buy ratings are Robinhood’s share of positive ratings. Review prices reopen research. The analyst high must be independently credible before it can qualify a stock.
+Upside compares the S&P Global 12-month mean with the Dec 24 close. Buy ratings are Robinhood’s share of positive ratings. High target spans the lowest and highest of the published highs from Robinhood, S&P Global and TipRanks, divided by the Dec 24, 2026 close for the multiple. Matching highs appear once. TipRanks uses 12-month targets issued within 3 months. Robinhood horizons and individual issue dates may be unknown. The 2.5× test needs a supported 12-month high. Neither endpoint automatically qualifies. Verified holders are dated disclosures checked for later sales through Dec 25, 2026. Unless marked otherwise, holdings are as of Sep 30 and changes compare June and September share counts. Reports can lag. Fund stakes belong to the fund. A blank means no confirmed match in the sources checked. Alphabet Class C (GOOG) is shown separately from Class A (GOOGL).
 
-| Stock | Industry | Upside | Buy ratings | Allocation | Investment case and risk | Review price |
-|---|---|---:|---:|---:|---|---:|
-| [Uber Technologies (UBER)](https://assets.pershingsquareholdings.com/wp-content/uploads/2026/12/14145953/PSH-Fact-Sheet-November-2026-Website.pdf#page=1) | Rides and delivery | 53.5% | 78.8% | 9% | Ackman’s Pershing Square still listed Uber on Nov 30. Its rider network matters if robotaxi fleets use it instead of selling direct. | $59 |
-| [MercadoLibre (MELI)](theses/meli.md) | Online retail, payments and lending | 39.2% | 82.1% | 9% | Delivery, payments and credit reinforce each other. Require a 7% operating margin and loan losses growing no faster than loans. | $1,080 |
-| [Alphabet (GOOGL)](https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx) | Search, YouTube, Cloud, AI chips, Gemini and Waymo · AI infrastructure | 33.7% | 86.1% | 5% | Google can sell AI computing and use its chips to run Gemini. The case weakens if AI answers replace profitable ad clicks. | $264 |
-| [Taiwan Semiconductor (TSM)](theses/tsm.md) | Advanced chip manufacturing · AI infrastructure | 70.1% | 95.5% | 5% | Making leading chips at scale is hard to copy. Test customer orders and Taiwan disruption risk. | $230 |
-| [Kratos Defense (KTOS)](https://www.kratosdefense.com/newsroom/kratos-reports-third-quarter-2026-financial-results) | Defense systems and drones | 110.9% | 92.9% | 7% | Q3 orders were 2.2× sales. Funded deliveries must translate into cash without heavy share issuance. | Open |
-| [First Solar (FSLR)](https://investor.firstsolar.com/financials/quarterly-results/default.aspx) | Solar modules | 59.9% | 80.0% | 7% | Domestic production and contracted sales help. Test project cancellations and profits without tax credits. | Open |
-| [Cameco (CCJ)](https://www.cameco.com/media/news/cameco-reports-2026-third-quarter-results) | Uranium and nuclear services | 67.8% | 95.5% | 7% | Uranium contracts and Westinghouse provide 2 ways to earn. Mine delays and expensive replacement fuel can erode earnings. | Open |
-| [ASML (ASML)](theses/asml.md) | Chipmaking equipment · AI infrastructure | 46.6% | 84.4% | 3.5% | Few can replicate its advanced lithography tools. Export restrictions and customer spending cuts can delay orders. | $910 |
-| [Vista Energy (VIST)](theses/vist.md) | Oil production | 76.5% | 100.0% | 6% | Oil production adds a different source of profit. Require cash after drilling at lower oil prices and manageable debt. | $31.32 |
-| [Vertiv (VRT)](theses/vrt.md) | Data center cooling and power · AI infrastructure | 65.4% | 84.2% | 2% | High-density servers require cooling and reliable power. Check whether orders turn into cash if AI investment slows. | $143 |
-| [Tesla (TSLA)](https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf#page=7) | EVs, batteries, robotaxis and robotics | 3.5% | 45.5% | 5% | Musk scaled EVs and grid batteries. Paid driverless trips could add profit. Q3 operating margin was only 2.6%. | $160 |
-| **Total (11)** | | | | **65.5%** | | |
+Quarterly changes use [Appaloosa’s June filing](https://www.sec.gov/Archives/edgar/data/1656456/000165645626000003/xslForm13F_X02/Form13FInfoTable.xml), [Altimeter’s June filing](https://www.sec.gov/Archives/edgar/data/1541617/000154161726000008/xslForm13F_X02/2026altimeterq2.xml) and [Duquesne’s June filing](https://www.sec.gov/Archives/edgar/data/1536411/000153641126000006/form13f_20260630.xml). A Musk trust reported a gift of SpaceX shares and retained a stake. Review prices reopen research. No entry is planned. See [forecasts and peak areas](#forecasts-and-peak-areas) for sources.
+
+| Stock | Industry | Upside | Buy ratings | High target | Allocation | Notes | Verified holders |
+|---|---|---:|---:|---:|---:|---|---|
+| [Uber Technologies (UBER)](https://assets.pershingsquareholdings.com/wp-content/uploads/2026/12/14145953/PSH-Fact-Sheet-November-2026-Website.pdf#page=1) | Rides and delivery | 53.5% | 78.8% | $119–$150<br>1.93–2.43× | 9% | The rider network could fill self-driving cars. Fleets could also cut Uber out by selling directly. | [Ackman’s Pershing · Nov 30](https://assets.pershingsquareholdings.com/wp-content/uploads/2026/12/14145953/PSH-Fact-Sheet-November-2026-Website.pdf)<br>[Gerstner’s Altimeter +19.5%](https://www.sec.gov/Archives/edgar/data/1541617/000154161726000010/xslForm13F_X02/q3202613f.xml)<br>[Tepper’s Appaloosa −4.9%](https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/xslForm13F_X02/Form13FInfoTable.xml) |
+| [MercadoLibre (MELI)](theses/meli.md) | Online retail, payments and lending | 39.2% | 82.1% | $2,500–$2,700<br>1.63–1.76× | 9% | Delivery, payments and credit reinforce each other. Require a 7% operating margin and loan losses growing no faster than loans. | [Michael Burry added · Nov 10](https://finance.yahoo.com/markets/stocks/articles/michael-burry-sees-nvidia-becoming-022008093.html)<br>[Wood’s ARKF · Dec 22](https://stockanalysis.com/etf/arkf/holdings/) |
+| [SpaceX (SPCX)](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm) | Launch, Starlink and AI rentals · AI infrastructure | 63.8% | 79.2% | $800<br>5.16× | 2.5% | Starlink made $2.37B in Q3 operating profit. Reusable rockets lower launch costs. AI rentals need to cover equipment spending. | [Musk trust · Dec 18 gift](https://www.sec.gov/Archives/edgar/data/1181412/000110465926139807/xslF345X06/tm2632362-1_4seq1.xml)<br>[Wood’s ARK · Dec 24](https://arketftracker.com/etfs/combined/stocks/spcx)<br>[Tepper’s Appaloosa added](https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/xslForm13F_X02/Form13FInfoTable.xml)<br>[Druckenmiller’s Duquesne new](https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/xslForm13F_X02/form13f_20260930.xml)<br>[Gerstner’s Altimeter −40.5%](https://www.sec.gov/Archives/edgar/data/1541617/000154161726000010/xslForm13F_X02/q3202613f.xml)<br>[Nvidia](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000084/xslForm13F_X02/information_table.xml) |
+| [Alphabet (GOOGL)](https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx) | Search, YouTube, Cloud, AI chips, Gemini and Waymo · AI infrastructure | 33.7% | 86.1% | $490–$500<br>1.67–1.71× | 5% | Google can sell AI computing and use its chips to run Gemini. The case weakens if AI answers replace profitable ad clicks. | [Berkshire · A and C](https://hedgefundalpha.com/news/q3-2026-13f-berkshire-hathaway/)<br>[Tepper’s Appaloosa cut Class C](https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/xslForm13F_X02/Form13FInfoTable.xml)<br>[Wood’s ARKQ · C · Dec 22](https://stockanalysis.com/etf/arkq/holdings/) |
+| [Taiwan Semiconductor (TSM)](theses/tsm.md) | Advanced chip manufacturing · AI infrastructure | 70.1% | 95.5% | $670–$1,000<br>1.92–2.87× | 5% | Making leading chips at scale is hard to copy. Test customer orders and Taiwan disruption risk. | [Gerstner’s Altimeter +0.3%](https://www.sec.gov/Archives/edgar/data/1541617/000154161726000010/xslForm13F_X02/q3202613f.xml)<br>[Tepper’s Appaloosa −5%](https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/xslForm13F_X02/Form13FInfoTable.xml)<br>[Druckenmiller’s Duquesne −94%](https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/xslForm13F_X02/form13f_20260930.xml)<br>[Wood’s ARK · Dec 24](https://arketftracker.com/etfs/combined/stocks/tsm) |
+| [Kratos Defense (KTOS)](https://www.kratosdefense.com/newsroom/kratos-reports-third-quarter-2026-financial-results) | Defense systems and drones | 110.9% | 92.9% | $120<br>3.57× | 7% | Q3 orders were 2.2× sales. Funded deliveries must translate into cash without heavy share issuance. | [Wood’s ARKX · Dec 22](https://stockanalysis.com/etf/arkx/holdings/) |
+| [First Solar (FSLR)](https://investor.firstsolar.com/financials/quarterly-results/default.aspx) | Solar modules | 59.9% | 80.0% | $307–$315<br>2.05–2.10× | 7% | Domestic production and contracted sales help. Test project cancellations and profits without tax credits. |  |
+| [Cameco (CCJ)](https://www.cameco.com/media/news/cameco-reports-2026-third-quarter-results) | Uranium and nuclear services | 67.8% | 95.5% | $130.73–$166.93<br>1.93–2.47× | 7% | Uranium contracts and Westinghouse provide 2 ways to earn. Mine delays and expensive replacement fuel can erode earnings. | [Wood’s ARKQ · Dec 11](https://arketftracker.com/etfs/combined/stocks/ccj) |
+| [ASML (ASML)](theses/asml.md) | Chipmaking equipment · AI infrastructure | 46.6% | 84.4% | $2,679.51–$2,859<br>1.99–2.13× | 3.5% | Few can replicate its advanced lithography tools. Export restrictions and customer spending cuts can delay orders. | [Tepper’s Appaloosa +30%](https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/xslForm13F_X02/Form13FInfoTable.xml) |
+| [Vista Energy (VIST)](theses/vist.md) | Oil production | 76.5% | 100.0% | $106–$125.96<br>2.04–2.43× | 6% | Oil production adds a different source of profit. Require cash after drilling at lower oil prices and manageable debt. |  |
+| [Vertiv (VRT)](theses/vrt.md) | Data center cooling and power · AI infrastructure | 65.4% | 84.2% | $376–$416<br>2.03–2.24× | 2% | High-density servers require cooling and reliable power. Check whether orders turn into cash if AI investment slows. |  |
+| [Tesla (TSLA)](https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf#page=7) | EVs, batteries, robotaxis and robotics | 3.5% | 45.5% | $550–$600<br>1.40–1.52× | 5% | Musk scaled EVs and grid batteries. Paid driverless trips could add profit. Q3 operating margin was only 2.6%. | [Elon Musk](https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/tm267596-1_def14a.htm)<br>[Gerstner’s Altimeter new](https://www.sec.gov/Archives/edgar/data/1541617/000154161726000010/xslForm13F_X02/q3202613f.xml)<br>[Wood’s ARK · Dec 24](https://arketftracker.com/etfs/combined/stocks/tsla) |
+| **Total (12)** | | | | | **68%** | | |
 
 - [Tesla](theses/tsla.md) is a conditional regular target based on vehicles and storage. Its [Q3 results](https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf#page=7) show why driverless operations need to prove themselves. The $160 business limit is stricter than either analyst cutoff. No waiver applies.
 - [Alphabet](theses/googl.md) is the sole proposed high-target exception. Its own chips, distribution and outside customers could reinforce one another. Withdraw the exception if Google Cloud operating margin stays below 20% for 2 consecutive quarters or outside TPU adoption can no longer be verified. Without it, the review price is $200.
-- [Uber](theses/uber.md) would clear the arithmetic at $59 with a $150 high. Pershing’s reported position is dated evidence. No current holding or new purchase is inferred. [MercadoLibre](theses/meli.md) needs $1,080 with a $2,700 high. [TSMC](theses/tsm.md) would clear both high estimates at $230.
+- [Uber](theses/uber.md) would clear the arithmetic at $59 with a $150 high. Pershing’s reported position is dated evidence. No current holding or new purchase is inferred. [MercadoLibre](theses/meli.md) needs $1,080 with a $2,700 high. [TSMC](theses/tsm.md) would clear all 3 high estimates at $230.
 - Kratos, Cameco and First Solar account for 21% of capital. Their individual reports and business valuations remain open. Keep those targets in cash until complete.
 
 ## Next Wave breakouts
 
 The case must depend on a breakthrough. Analyst figures here are context only. Use the [odds and dilution test](stock-buy-checklist.md#early-next-wave-stocks). The performance baseline starts at purchase. A proposal has no realized return.
 
-| Stock | Industry | Upside | Buy ratings | Allocation | Investment case and risk | Review price |
-|---|---|---:|---:|---:|---|---:|
-| [SpaceX (SPCX)](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm) | Launch, Starlink and AI rentals · AI infrastructure | 63.8% | 79.2% | 2.5% | Reusable rockets and Starlink give Musk a head start. Test Starship reuse and whether AI rentals pay for equipment after cancellations. | $124 |
-| [CRISPR Therapeutics (CRSP)](https://ir.crisprtx.com/news-releases/news-release-details/crispr-therapeutics-provides-business-update-and-reports-third-7) | Gene editing | 112.7% | 54.2% | 1.5% | An approved therapy gives a commercial foothold. Paid treatments must generate profit after the partner split and future funding. | Open |
-| **Total (2)** | | | | **4%** | | |
+| Stock | Industry | Upside | Buy ratings | High target | Allocation | Notes | Verified holders |
+|---|---|---:|---:|---:|---:|---|---|
+| [CRISPR Therapeutics (CRSP)](https://ir.crisprtx.com/news-releases/news-release-details/crispr-therapeutics-provides-business-update-and-reports-third-7) | Gene editing | 112.7% | 54.2% | $110–$291<br>2.74–7.24× | 3.5% | Casgevy sales reached $99M in Q3. Test patient uptake and how much profit CRISPR keeps after sharing with Vertex. | [Wood’s ARK · Dec 24](https://arketftracker.com/etfs/combined/stocks/crsp) |
+| [Beam Therapeutics (BEAM)](https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-reports-updated-data-beacon-phase-12-trial-0/) | Gene editing for blood disorders | 90.3% | 86.7% | $80<br>3.07× | 2% | A different way to edit DNA. Look for regulatory progress and an advantage over Casgevy. Both rely on patients gaining access. | [Druckenmiller’s Duquesne +356%](https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/xslForm13F_X02/form13f_20260930.xml)<br>[Wood’s ARK · Dec 24](https://arketftracker.com/etfs/combined/stocks/beam) |
+| [IonQ (IONQ)](https://investors.ionq.com/financials/quarterly-results/) | Quantum computing | 72.3% | 83.3% | $70<br>2.26× | 2% | Look for customers who pay again for faster or cheaper results. Separate quantum sales from acquired manufacturing revenue. |  |
+| [Oklo (OKLO)](https://oklo.com/newsroom/oklo-centrus-secure-fuel-supply-for-aurora-powerhouse-deployment-in-ohio) | Advanced nuclear power · AI infrastructure | 125.8% | 56.0% | $90–$100<br>4.34–4.83× | 1.5% | Fuel supply contracts help. Prove the reactors can be licensed, financed and deliver power at a competitive price. | [Wood’s ARKQ · Dec 24](https://arketftracker.com/insights/how-much-oklo-stock-does-ark-own) |
+| [Serve Robotics (SERV)](https://investors.serverobotics.com/static-files/5bfb0ac0-5c72-4f87-bc7b-77f148c8ab15#page=4) | Delivery robots | 263.6% | 55.6% | $13.60<br>6.04× | 1% | Sidewalk robots could make local delivery cheaper. Count human supervision and maintenance. A funding round could dilute owners. |  |
+| **Total (5)** | | | | | **10%** | | |
 
-[SpaceX](theses/spcx.md) represents 62.5% of this budget. Its 2029 modeled success case is $459, with $19 in the severe failure case. The $124 review price alone cannot establish a favorable payoff. [CRISPR Therapeutics](theses/crsp.md) represents 37.5%. Verify patient demand and the profit retained after partner payments. These targets can lose their full allocation. Track the next release of flight, rental and treatment data and rerun the assessment after each material update.
+Biotech gets 55% of this research budget. Beam and CRISPR compete for some of the same patients. IonQ needs repeat sales with a measured advantage over existing computers. Oklo needs approvals and first power. Serve needs profit per delivery after human support. All 5 need independent valuations, funding and realistic odds of success after new shares. None is approved.
 
 ## Buy now and watchlist
 
-No new purchase is cleared in this example. Regular targets use 65.5%, Next Wave 4%, ETFs 0%, dip reserve 15% and unassigned cash 15.5%, totaling 100%. Hold every unfilled amount in cash. Removing the illustrative ETF allocations increases dependence on individual outcomes. Review [fund alternatives](theses/next-wave-sleeve.md#comparing-25-next-wave-funds) before adding risk.
+No new purchase is cleared. The illustrative budget is 68% regular targets, 10% earmarked for Next Wave, 15% dip reserve, 7% unassigned and 0% funds, totaling 100%. Keep any unused amount in cash. [Compare funds](theses/next-wave-sleeve.md#comparing-25-next-wave-funds) for diversification.
 
-Watch Beam for regulatory progress, IonQ for paying repeat customers, and XBI, QTUM, BOTZ and XAR for diversification. The 4 earlier experiments stay outside the target counts. Keep their prices and exposure current.
+The 10% is a proposed cash allocation for future investments. The [5% speculative limit](stock-buy-checklist.md#5-how-much-can-you-afford-to-be-wrong-about) applies across groups, including earlier experiments. With 2.5% earmarked for SpaceX, set aside at most 2% for initial Next Wave exposure subject to actual headroom. The other 8% stays in cash unless risk falls or the limit is expressly changed. No relabeling frees up risk capacity.
+
+[SpaceX](theses/spcx.md) belongs in regular research because satellite internet earns substantial operating profit today. Apply both regular price checks. Retain the speculative risk tag until equipment spending pays off. The $124 review price requires fresh evidence on contract renewals and cash flow. Its modeled 2029 success price of $459 is separate from the analyst high.
 
 ## Sector and industry weights
 
@@ -52,59 +60,63 @@ AI infrastructure is a shared risk inside several sectors. Columns below use the
 
 | Sector | Businesses | Regular weight | Of which AI infrastructure | AI names |
 |---|---|---:|---:|---|
-| Industrials | Rides and delivery, drones, data center cooling | 27.48% | 3.05% | VRT |
-| Technology | Chip production, chip tools and solar | 23.66% | 12.98% | TSM, ASML |
-| Consumer Discretionary | Latin American retail, EVs and batteries | 21.37% | 0.00% | None |
-| Energy | Uranium and oil production | 19.85% | 0.00% | None |
-| Communication Services | Search, ads, cloud, AI chips and media | 7.63% | 7.63% | GOOGL |
+| Industrials | Rides, defense drones, data center cooling, launch and Starlink | 30.15% | 6.62% | SPCX, VRT |
+| Technology | Chip production, chip tools and solar | 22.79% | 12.50% | TSM, ASML |
+| Consumer Discretionary | Latin American retail, EVs and batteries | 20.59% | 0.00% | None |
+| Energy | Uranium and oil production | 19.12% | 0.00% | None |
+| Communication Services | Search, ads, cloud, AI chips and media | 7.35% | 7.35% | GOOGL |
 | Healthcare | Gene editing in Next Wave only | 0.00% | 0.00% | None |
 | Financials | Prior experiment only | 0.00% | 0.00% | None |
 | Materials | No target | 0.00% | 0.00% | None |
 | Real Estate | No target | 0.00% | 0.00% | None |
 | Utilities | No target | 0.00% | 0.00% | None |
 | Consumer Staples | No target | 0.00% | 0.00% | None |
-| **Total** | | **100%** | **23.66%** | |
+| **Total** | | **100%** | **26.47%** | |
 
 ### AI exposure across groups
 
-Regular stocks contribute 15.5% of new capital. SpaceX adds 2.5% and funds add zero. Together this is 18% of capital, or 25.90% of the 69.5% invested. In the combined illustration, including earlier Nvidia and CoreWeave exposure and the other 2 experimental stocks in the denominator, AI reaches 28.04% of invested money and 19.70% of capital. Apply the 30% cap to invested money after each proposed purchase. Keep actual account values private.
+SpaceX, Alphabet, TSM, ASML and Vertiv total 18% of new capital, or 26.47% of regular targets. Count Oklo conservatively for data center power. IonQ sells quantum systems and services, so track it separately unless sales depend on data center spending. If all targets eventually qualify, AI infrastructure would be 19.5% of new capital and 25% of the 78% invested. The fully invested illustration exceeds the current speculative limit. Recheck the 30% AI cap after each lot with actual holdings and no credit for future buys.
 
 Tesla and Uber share a driverless-transport risk. They can move in opposite directions if fleets bypass ride apps. They do not supply AI infrastructure in this example. Track the common leadership exposure to Tesla and SpaceX separately. It amounts to 7.5% of planned capital. Energy sensitivity across uranium, oil and solar represents 20% of capital. Test the effect of AI-related power demand weakening before adding those names.
 
 ## Forecasts and peak areas
 
-Each ticker links to its independent forecast. The peak area is the highest average of 20 consecutive trading closes in 2026. Peak dates are month-day. Robinhood highs without confirmed horizons are comparisons only. Forecasts and prices are in US dollars.
+Tickers link to S&P Global forecasts. TipRanks links open the third source. Prices reflect the Dec 24 close, with forecasts checked Dec 25, 2026. The peak area is the highest average of 20 consecutive trading closes in 2026. Peak dates are month-day. Robinhood highs without confirmed horizons are comparisons only. Forecasts and prices are in US dollars.
 
-| Stock | Close | Mean | Robinhood high | S&P high | S&P high at review | Peak area | Dates | Below peak |
+| Stock | Close | Mean | High target | Review price | High at review | Peak area | Dates | Below peak |
 |---|---:|---:|---:|---:|---:|---:|---|---:|
-| [UBER](https://stockanalysis.com/stocks/uber/forecast/) | $61.67 | $94.67 | $150 (2.43×) | $150 (2.43×) | 2.54× | $83.50 | 01-02 to 01-30 | 26.1% |
-| [MELI](https://stockanalysis.com/stocks/meli/forecast/) | $1,529.80 | $2,130 | $2,700 (1.76×) | $2,700 (1.76×) | 2.50× | $2,151.44 | 01-05 to 02-02 | 28.9% |
-| [GOOGL](https://stockanalysis.com/stocks/googl/forecast/) | $292.91 | $391.76 | $500 (1.71×) | $500 (1.71×) | 1.89× | $391.37 | 04-30 to 05-28 | 25.2% |
-| [TSM](https://stockanalysis.com/stocks/tsm/forecast/) | $348.11 | $592.09 | $700 (2.01×) | $1,000 (2.87×) | 4.35× | $453.97 | 09-17 to 10-14 | 23.3% |
-| [KTOS](https://stockanalysis.com/stocks/ktos/forecast/) | $33.605 | $70.88 | $120 (3.57×) | $120 (3.57×) | Open | $112.09 | 01-06 to 02-03 | 70.0% |
-| [FSLR](https://stockanalysis.com/stocks/fslr/forecast/) | $149.78 | $239.57 | $315 (2.10×) | $307 (2.05×) | Open | $278.83 | 05-22 to 06-22 | 46.3% |
-| [CCJ](https://stockanalysis.com/stocks/ccj/forecast/) | $67.65 | $113.50 | $136.12 (2.01×) | $166.93 (2.47×) | Open | $120.51 | 01-16 to 02-13 | 43.9% |
-| [ASML](https://stockanalysis.com/stocks/asml/forecast/) | $1,344.54 | $1,971 | $2,859 (2.13×) | $2,815 (2.09×) | 3.09× | $1,839.54 | 06-11 to 07-10 | 26.9% |
-| [VIST](https://stockanalysis.com/stocks/vist/forecast/) | $51.90 | $91.60 | $125 (2.41×) | $125.96 (2.43×) | 4.02× | $74.74 | 05-15 to 06-12 | 30.6% |
-| [VRT](https://stockanalysis.com/stocks/vrt/forecast/) | $185.55 | $306.89 | $416 (2.24×) | $416 (2.24×) | 2.91× | $340.33 | 04-30 to 05-28 | 45.5% |
-| [TSLA](https://stockanalysis.com/stocks/tsla/forecast/) | $393.52 | $407.37 | $600 (1.52×) | $600 (1.52×) | 3.75× | $437.00 | 01-02 to 01-30 | 9.9% |
-| [SPCX](https://stockanalysis.com/stocks/spcx/forecast/) | $155.15 | $254.10 | $800 (5.16×) | $800 (5.16×) | 6.45× | $162.65 | 06-12 to 07-13 | 4.6% |
-| [CRSP](https://stockanalysis.com/stocks/crsp/forecast/) | $40.21 | $85.53 | $291 (7.24×) | $291 (7.24×) | Open | $56.62 | 08-11 to 09-08 | 29.0% |
+| [UBER](https://stockanalysis.com/stocks/uber/forecast/) · [TipRanks](https://www.tipranks.com/stocks/uber/forecast) | $61.67 | $94.67 | $119–$150<br>1.93–2.43× | $59 | 2.02–2.54× | $83.50 | 01-02 to 01-30 | 26.1% |
+| [MELI](https://stockanalysis.com/stocks/meli/forecast/) · [TipRanks](https://www.tipranks.com/stocks/meli/forecast) | $1,529.80 | $2,130 | $2,500–$2,700<br>1.63–1.76× | $1,080 | 2.31–2.50× | $2,151.44 | 01-05 to 02-02 | 28.9% |
+| [SPCX](https://stockanalysis.com/stocks/spcx/forecast/) · [TipRanks](https://www.tipranks.com/stocks/spcx/forecast) | $155.15 | $254.10 | $800<br>5.16× | $124 | 6.45× | $162.65 | 06-12 to 07-13 | 4.6% |
+| [GOOGL](https://stockanalysis.com/stocks/googl/forecast/) · [TipRanks](https://www.tipranks.com/stocks/googl/forecast) | $292.91 | $391.76 | $490–$500<br>1.67–1.71× | $264 | 1.86–1.89× | $391.37 | 04-30 to 05-28 | 25.2% |
+| [TSM](https://stockanalysis.com/stocks/tsm/forecast/) · [TipRanks](https://www.tipranks.com/stocks/tsm/forecast) | $348.11 | $592.09 | $670–$1,000<br>1.92–2.87× | $230 | 2.91–4.35× | $453.97 | 09-17 to 10-14 | 23.3% |
+| [KTOS](https://stockanalysis.com/stocks/ktos/forecast/) · [TipRanks](https://www.tipranks.com/stocks/ktos/forecast) | $33.605 | $70.88 | $120<br>3.57× | Open | Open | $112.09 | 01-06 to 02-03 | 70.0% |
+| [FSLR](https://stockanalysis.com/stocks/fslr/forecast/) · [TipRanks](https://www.tipranks.com/stocks/fslr/forecast) | $149.78 | $239.57 | $307–$315<br>2.05–2.10× | Open | Open | $278.83 | 05-22 to 06-22 | 46.3% |
+| [CCJ](https://stockanalysis.com/stocks/ccj/forecast/) · [TipRanks](https://www.tipranks.com/stocks/ccj/forecast) | $67.65 | $113.50 | $130.73–$166.93<br>1.93–2.47× | Open | Open | $120.51 | 01-16 to 02-13 | 43.9% |
+| [ASML](https://stockanalysis.com/stocks/asml/forecast/) · [TipRanks](https://www.tipranks.com/stocks/asml/forecast) | $1,344.54 | $1,971 | $2,679.51–$2,859<br>1.99–2.13× | $910 | 2.94–3.14× | $1,839.54 | 06-11 to 07-10 | 26.9% |
+| [VIST](https://stockanalysis.com/stocks/vist/forecast/) · [TipRanks](https://www.tipranks.com/stocks/vist/forecast) | $51.90 | $91.60 | $106–$125.96<br>2.04–2.43× | $31.32 | 3.38–4.02× | $74.74 | 05-15 to 06-12 | 30.6% |
+| [VRT](https://stockanalysis.com/stocks/vrt/forecast/) · [TipRanks](https://www.tipranks.com/stocks/vrt/forecast) | $185.55 | $306.89 | $376–$416<br>2.03–2.24× | $143 | 2.63–2.91× | $340.33 | 04-30 to 05-28 | 45.5% |
+| [TSLA](https://stockanalysis.com/stocks/tsla/forecast/) · [TipRanks](https://www.tipranks.com/stocks/tsla/forecast) | $393.52 | $407.37 | $550–$600<br>1.40–1.52× | $160 | 3.44–3.75× | $437.00 | 01-02 to 01-30 | 9.9% |
+| [CRSP](https://stockanalysis.com/stocks/crsp/forecast/) · [TipRanks](https://www.tipranks.com/stocks/crsp/forecast) | $40.21 | $85.53 | $110–$291<br>2.74–7.24× | Open | Open | $56.62 | 08-11 to 09-08 | 29.0% |
+| [BEAM](https://stockanalysis.com/stocks/beam/forecast/) · [TipRanks](https://www.tipranks.com/stocks/beam/forecast) | $26.08 | $49.62 | $80<br>3.07× | Open | Open | $33.91 | 06-15 to 07-14 | 23.1% |
+| [IONQ](https://stockanalysis.com/stocks/ionq/forecast/) · [TipRanks](https://www.tipranks.com/stocks/ionq/forecast) | $31.02 | $53.46 | $70<br>2.26× | Open | Open | $62.28 | 05-21 to 06-18 | 50.2% |
+| [OKLO](https://stockanalysis.com/stocks/oklo/forecast/) · [TipRanks](https://www.tipranks.com/stocks/oklo/forecast) | $20.72 | $46.78 | $90–$100<br>4.34–4.83× | Open | Open | $91.61 | 01-02 to 01-30 | 77.4% |
+| [SERV](https://stockanalysis.com/stocks/serv/forecast/) · [TipRanks](https://www.tipranks.com/stocks/serv/forecast) | $2.25 | $8.18 | $13.60<br>6.04× | Open | Open | $13.28 | 01-02 to 01-30 | 83.1% |
 
 ## How execution affects research priority
 
-For this example, add 10% of the gap between the high and mean, measured in percentage points of the close. Use 20% for the stronger execution case. Count at most 100 gap points. Use the S&P Global high, lowered to Robinhood’s if lower. This score ranks research questions. It never sets a purchase price or predicts a return.
+For this example, add 10% of the gap between the high used for this ranking and the mean, measured in percentage points of the close. Use 20% for the stronger execution case. Count at most 100 gap points. Use the S&P Global high, lowered to Robinhood’s if lower. This score ranks research questions. It never sets a purchase price or predicts a return.
 
-| Stock | Industry | Upside | Buy ratings | Close | Mean | High used | Gap points | Weight | Bonus | Score |
-|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| [SpaceX (SPCX)](https://stockanalysis.com/stocks/spcx/forecast/) | Space and computing | 63.8% | 79.2% / 79.1% | $155.15 | $254.10 | $800 | 351.9 | 20% | 20.0 | 83.8 |
-| [Nvidia (NVDA)](https://stockanalysis.com/stocks/nvda/forecast/) | Accelerated computing | 64.6% | 77.8% / 78.5% | $141.83 | $233.39 | $360 | 89.3 | 20% | 17.9 | 82.4 |
-| [Taiwan Semiconductor (TSM)](https://stockanalysis.com/stocks/tsm/forecast/) | Chips | 70.1% | 95.5% / 95.2% | $348.11 | $592.09 | $700 | 31.0 | 20% | 6.2 | 76.3 |
-| [Tesla (TSLA)](https://stockanalysis.com/stocks/tsla/forecast/) | Vehicles and robots | 3.5% | 45.5% / 44.7% | $393.52 | $407.37 | $600 | 49.0 | 20% | 9.8 | 13.3 |
+| Stock | Industry | Upside | Buy ratings | High target | Close | Mean | High used | Gap points | Weight | Bonus | Score |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| [SpaceX (SPCX)](https://stockanalysis.com/stocks/spcx/forecast/) | Space and computing | 63.8% | 79.2% / 79.1% | $800<br>5.16× | $155.15 | $254.10 | $800 | 351.9 | 20% | 20.0 | 83.8 |
+| [Nvidia (NVDA)](https://stockanalysis.com/stocks/nvda/forecast/) | Accelerated computing | 64.6% | 77.8% / 78.5% | $350–$360<br>2.47–2.54× | $141.83 | $233.39 | $360 | 89.3 | 20% | 17.9 | 82.4 |
+| [Taiwan Semiconductor (TSM)](https://stockanalysis.com/stocks/tsm/forecast/) | Chips | 70.1% | 95.5% / 95.2% | $670–$1,000<br>1.92–2.87× | $348.11 | $592.09 | $700 | 31.0 | 20% | 6.2 | 76.3 |
+| [Tesla (TSLA)](https://stockanalysis.com/stocks/tsla/forecast/) | Vehicles and robots | 3.5% | 45.5% / 44.7% | $550–$600<br>1.40–1.52× | $393.52 | $407.37 | $600 | 49.0 | 20% | 9.8 | 13.3 |
 
 SpaceX and Nvidia move ahead of TSMC for investigation. [Reusable boosters and Starlink](theses/spcx.md) combine launch capacity with distribution. [TSMC](https://investor.tsmc.com/static/annualReports/2025/english/index.html) scaled 3 nm and 2 nm production with hard-to-copy manufacturing expertise. [Tesla](theses/tsla.md) scaled electric cars and grid batteries and built a charging network. Its delivery delays still matter. The [Raymond James $800 target](https://price-target.com/2026/11/16/178767/) was reported Nov 16. The original authors and issue dates of the other panel highs are unconfirmed here. Treat these comparisons as sensitivity tests.
 
-[Nvidia](theses/nvda.md) scaled programmable graphics computing and high-speed AI networking. Its installed software ecosystem makes switching costly. Both highs were $360 (2.54×). The reporting block overrides the ranking. After remediation and permission to revisit the experimental holding, compare it with TSM under the after-tax swap test below, within the same AI limit. No automatic substitution.
+[Nvidia](theses/nvda.md) scaled programmable graphics computing and high-speed AI networking. Its installed software ecosystem makes switching costly. The [three-source range](https://www.tipranks.com/stocks/nvda/forecast) is $350–$360 (2.47–2.54×). The reporting block overrides the ranking. After remediation and permission to revisit the experimental holding, compare it with TSM under the after-tax swap test below, within the same AI limit. No automatic substitution.
 
 ## What could remove the advantage?
 
@@ -125,7 +137,7 @@ Dec 25 screen. No new purchase clears all tests. The final 4 positions count onl
 
 ## Entry, swaps and gains in this example
 
-- Divide each eligible budget into 4 equal lots. Review Jan 5 and 19, Feb 2 and 16, 2027. A 10% drop since the last purchase may move the next lot forward after a fresh check. Never double up. Keep skipped lots in cash. New deposits fill eligible shortfalls first.
+- Start with the strongest qualifying business and follow the [entry rules](CLAUDE.md#two-separate-strategies). A small daily purchase can spread price risk. A pending clinical, contract or funding decision can justify waiting. Keep skipped amounts in cash.
 - Recalculate limits after every proposed lot. A position can meet a price gate while the portfolio cannot accommodate it. Use protected prices for individual stocks. Wait if fractional orders cannot enforce the limit.
 - Act on a broken thesis or a cap breach promptly. Otherwise require a replacement at similar risk to improve the annualized 5-year case by 3 percentage points after tax and trading costs, at 2 reviews at least 2 weeks apart. If the list is full, name the outgoing holding first.
 - Correct a hard breach immediately. At the updated central exit value or after a size breach, sell excess above target in 3 stages if still justified. Review in August and mid-December to rebuild the reserve ahead of September–October and year-end. Use deposits first, then trim overweight winners furthest above their central cases. No calendar-only sale.

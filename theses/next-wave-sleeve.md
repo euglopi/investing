@@ -4,7 +4,7 @@ Last updated: 2026-12-25. Prices are Dec 24, 2026 closes. Not personal financial
 
 ## Bottom line
 
-The [portfolio example](../portfolio-example.md#next-wave-breakouts) tracks 2 unproven profit opportunities. For SpaceX, existing launches and Starlink support a bet on much cheaper reusable flights and profitable AI rentals. For CRISPR Therapeutics, approval of 1 treatment still leaves large-scale profit unproven. Neither has cleared the purchase tests. Track XBI, QTUM, BOTZ and XAR as separate comparisons.
+The [portfolio example](../portfolio-example.md#next-wave-breakouts) compares 5 breakout candidates in gene editing, quantum computing, nuclear power and robotics. No purchase is cleared. [SpaceX](spcx.md) is a regular research target because of its launch and satellite businesses. Its cash needs still count toward the speculative risk limit. Compare XBI, QTUM, BOTZ and XAR separately.
 
 ## Company review
 
