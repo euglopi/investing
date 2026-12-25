@@ -54,7 +54,7 @@ Comparable net cash / trailing free cash flow, USD at the Dec 24 snapshot. [DYN]
 
 251 sessions. Highest 20-close average and gap in 2026 $26.08 (08-04 to 08-31), -29.9%. From year-end 2025 ($19.56) -6.5%. The available 2026 low and high were $14.00 and $27.30. Largest daily moves in the sample were -16.4% and +19.0%.
 
-**Forecast evidence, 2026.** [Jefferies, Andrew Tsai, Sep 8 and Piper, Edward Tenthoff, Sep 29](https://www.tipranks.com/stocks/dyn/forecast) match $50 and $47. [H.C. Wainwright, Ananda Ghosh](https://stockanalysis.com/stocks/dyn/forecast/) separately cut $50 to $32 on Dec 4. The older highs lack fresh confirmation. Do not count the cut forecast as an endorsement of $50. Panels can share analysts. A dated forecast alone cannot justify an entry.
+**Forecast evidence, 2026.** [Jefferies, Andrew Tsai, Sep 8 and Piper, Edward Tenthoff, Sep 29](https://www.tipranks.com/stocks/dyn/forecast) match $50 and $47. [H.C. Wainwright, Ananda Ghosh](https://stockanalysis.com/stocks/dyn/forecast/) separately cut $50 to $32 on Dec 4. At the Dec 24 close of $18.28, the 2.5× threshold is $45.70. The TipRanks high of $47 (2.57×) clears it by $1.30. S&P Global reports $50 (2.74×), but the September Jefferies quote does not establish the basis for a current $50 forecast. Give that upper figure no weight. The panels can share analysts. The $47 figure clears only the numerical screen. The business case for that price remains unproven.
 
 **December 2031 illustrations.** The commercial scenario assumes 6,000 patient years at $300,000 retained per year across successful indications. At 25% net margin and 20× earnings, a delay leaves a quarter of commercial sales, half the margin and three quarters of the multiple. The other sales cases are sensitivities. No terminal cash credit. Profits must cover ongoing financing and development.
 
@@ -100,6 +100,7 @@ No exception. The information above cannot clear the full purchase test.
 
 | Date | Finding |
 |---|---|
+| 2026-12-25 | Separated the reported highs from the evidence for a 2.5× return. |
 | 2026-12-25 | Checked the dates and support for the analyst highs. Recalculated the sales needed after potential dilution. |
 | 2026-12-25 | Tested the 2027 milestone, financing through a delay and sales needed per share. |
 

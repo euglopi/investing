@@ -6,7 +6,7 @@ Last updated: 2026-12-25
 
 **What matters.** The drug is designed to activate near tumors. Earlier fatal toxicity makes safety critical.
 
-**Catalysts.** Jan 23 ASCO GI oral session from 11:30 a.m. to 12:15 p.m. Central, abstract 22. Watch for earlier publication. Reassess registration plans in H1.
+**Catalysts.** [Jan 23, 2027 ASCO GI oral session](https://ir.cytomx.com/news-releases/news-release-details/cytomx-therapeutics-present-interim-phase-1-data-varsetatug/) from 11:30 a.m. to 12:15 p.m. Central, abstract 22. Watch for earlier publication. Reassess registration plans in H1.
 
 **Market (Dec 24 close):** [US 10-year Treasury](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv) 5.04% on Dec 24. S&P 500 forward P/E 16.9× on [Dec 18](https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826A.pdf#page=1). [SPY](https://robinhood.com/us/en/stocks/SPY/) trailing P/E 22.96× on Dec 24.
 
@@ -102,6 +102,7 @@ No exception. The information above cannot clear the full purchase test.
 
 | Date | Finding |
 |---|---|
+| 2026-12-25 | Linked the presentation date to the conference notice for abstract 22. |
 | 2026-12-25 | Checked the dates and support for the analyst highs. |
 | 2026-12-25 | Tested the 2027 milestone, financing through a delay and sales needed per share. |
 
