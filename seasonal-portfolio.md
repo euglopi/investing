@@ -94,15 +94,19 @@ Budget for a possible full loss on speculative positions including SpaceX. The m
 
 ## Weekly plan
 
-**Execution check.** These are dollar budgets. Robinhood Trading MCP accepts whole shares for limit orders. Its dollar and fractional orders require market pricing, which this plan excludes. A budget smaller than one share cannot fund a limit order through this route. Never raise the amount or remove a limit to make it fit. Check the broker again before use. Prices, business tests, funded risk and the actual authorized quantity all apply.
+**Monday, Dec 28, 2026 is on hold.** No orders may be placed or scheduled without fresh approval. The existing limit-order rule stays in force. Robinhood Trading MCP requires whole shares for limit orders, so it cannot submit these exact $100 purchases with price caps.
+
+| Rule | Change | Why | Cost |
+|---|---|---|---|
+| Dec 28 only · proposal awaiting approval | Around 9:35 a.m. ET (8:35 a.m. CT), check the live asking price immediately before each of the 4 buys below. Only if it is at or below the listed price, consider a $100 dollar-based market order during regular hours. Skip the stock for the week if the price is higher or a live quote is unavailable. No substitutions. | Keeps each purchase at $100 and allows fractional shares. | A [market order](https://robinhood.com/us/en/support/articles/market-order-update/) can fill above the checked price. The quote check provides no hard price cap. |
 
 These are planning amounts only. The first 4 weeks budget $1,825, or $1,900 with the larger additions. Carry unused cash forward. A $100 first lot requires more than $2,000 funded and cannot exceed a quarter of the target. Each $125 alternative requires a prior fill and more than $2,500 funded.
 
 When a name is skipped, check the highest-ranked eligible name for a later addition. Require fresh evidence and room under the funded risk limit, weekly budget and remaining target. Count redirected dollars once. Do not leave old orders open. No other order or change to amount, price or order type without separate approval.
 
-| Week starting | Proposed dollars per stock at the limits above | Maximum from starting amount | What to check |
+| Week starting | Planned amounts and price checks | Maximum from starting amount | What to check |
 |---|---|---:|---|
-| Dec 28 | MU $100 at $760.19, TSM $100 at $348.11, UBER $100 at $61.67, VRT $100 at $185.55 | $400 (4%) | All 4 require fractional day limits, unavailable via Robinhood Trading MCP. Skip SPCX and ALNY. No substitute orders. |
+| Dec 28 | MU $100 at $760.19, TSM $100 at $348.11, UBER $100 at $61.67, VRT $100 at $185.55 | $400 (4%) | **On hold.** The 4 prices are quote thresholds under the pending proposal. Skip SPCX and ALNY. No other orders. |
 | Jan 4 | Review SPCX, ALNY, ASML, KTOS and SE at $100 each | $500 (5%) | Recheck higher-ranked missed names first. ALNY waits for $171.76 or less. |
 | Jan 11 | MU, TSM, UBER and ALNY $100 each, VRT $50 | $450 (4.5%) | TSMC reports Jan 14. If eligible, MU and UBER can rise to $125 each. |
 | Jan 19 | SPCX, ASML, KTOS and SE $100 each, CCJ $75 | $475 (4.75%) | CCJ is a first lot if still unowned. Check TSMC’s outlook before ASML. If eligible, SPCX can rise to $125. |
