@@ -27,6 +27,7 @@ Last updated: 2026-12-25
 - Filings are a source of ideas, not buy signals. Every idea goes through the checklist or the playbook.
 - Check every claim in a stock pitch (social posts, newsletters) against the filings and current data. Say what's wrong or missing.
 - Purchase prices are rarely disclosed. A 13F shows only quarter-end value. 13Ds and Form 4s show exact trade prices. Label any price worked out from other data as an estimate and show how it was worked out.
+- A saved collection of posts (for example an Instagram collection) is checked in 1 run and reported in 1 message, never in batches with stops between them: for each post the link, who posted it, and a Claim | Check table (true / false / misleading / opinion) with dated numbers and sources; then the stocks worth running through the checklist and a 1-line recommendation. Transcripts and captions stay outside the repo.
 - Pershing Square is tracked with a weekly filings digest (Saturday mornings) and real-time EDGAR feed alerts. See [Tracking Investor Trades](tracking-investor-trades.md).
 
 ## Report standard
