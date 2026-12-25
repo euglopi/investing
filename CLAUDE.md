@@ -56,7 +56,7 @@ Last updated: 2026-12-25
 - Selling is checked as rigorously as buying. After every earnings release or regulatory filing of a stock Eugene holds, re-read the report's step 6 and add 1 line to its Changes table: "Step 6 check: triggered" or "not triggered", with the date and the trigger. A triggered rule is decided on as written; a rule that proves wrong is rewritten for the next stock, never for the case in front of us.
 - Recent events go in section 0's evidence. Changes: one short line per update.
 - Watchlist and Pass reports replace sell triggers with "Revisit if" triggers in step 6.
-- Answers in chat follow the same order. Whenever a report is updated, show the full updated report in chat.
+- Answers in chat follow the same order. Always give the full investment report in chat, even after a formatting change. Include every regular, Next Wave and watchlist row, all columns, ranges, sources in the headings, allocations, exposure and the buying and selling plan. Do not create or link a separate report unless Eugene asks.
 
 ### Debt (section 3), how it's figured (not written in reports)
 
