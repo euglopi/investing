@@ -34,7 +34,9 @@ The proposed deal includes about $718M cash and 65.85M new common shares plus po
 | Net cash per share, December 2023, 2024, 2025 and September 2026, data provider basis | 1.19 / 0.69 / 0.87 / 0.80 USD |
 | Free cash flow per share, fiscal 2023, 2024 and 2025 | -0.38 / -0.43 / -0.63 USD |
 | Reported common share count change in 12 months to Dec 24 | +14.90% |
-| Cash left using 1.5× trailing annual free cash burn for 18 months | $603.2M before the acquisition. Paying $718M from that balance would leave a $115M shortfall without new cash, excluding acquired assets |
+| Through Dec 2027 with a 6-month delay | $72.7M shortfall at 1.5× $28.07M quarterly use |
+
+Stress from September to Jun 2027 plus 6 months using the higher average quarterly free cash use across the last 3 and 4 quarters. This excludes new financing, principal repayments and changes in costs. Assume the [proposed VAC cash payment](https://investors.energyfuels.com/2026-06-23-Energy-Fuels-Announces-Definitive-Agreement-to-Acquire-VAC-for-1-9-Billion-Equity-Value) is made and give no credit for financing or acquired cash.
 
 Comparable net cash / trailing free cash flow in USD at the Dec 24 data snapshot, using the provider’s standard balance sheet treatment. [UUUU](https://stockanalysis.com/stocks/uuuu/statistics/) 197.89M / -112.29M · [MP](https://stockanalysis.com/stocks/mp/statistics/) 354.29M / -537.27M · [CCJ](https://stockanalysis.com/stocks/ccj/statistics/) -105.11M / 250.14M. These are risk comparisons. Negative operating cash generation makes earnings-based borrowing limits unreliable.
 
@@ -94,6 +96,7 @@ Use the [breakthrough test](../stock-buy-checklist.md#early-next-wave-stocks). N
 
 | Date | Change |
 |---|---|
+| 2026-12-25 | Checked recent spending against a 6-month milestone delay. |
 | 2026-12-25 | Opened the 2027 case and tested the business needed for a large per-share return. |
 
 ## Sources

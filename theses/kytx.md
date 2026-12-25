@@ -1,0 +1,109 @@
+# Kyverna Therapeutics (KYTX)
+
+Last updated: 2026-12-25
+
+**Watchlist · Unicorn Hunt.** Funding under stress falls short. Confidence in a large return is low.
+
+**What matters.** 26 patients with no control group. A decision alone cannot prove broad demand.
+
+**Catalysts.** June 15 FDA target for miv-cel in stiff person syndrome. Check updated loan eligibility and center readiness before the decision.
+
+**Market (Dec 24 close):** [US 10-year Treasury](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv) 5.04% on Dec 24. S&P 500 forward P/E 16.9× on [Dec 18](https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826A.pdf#page=1). [SPY](https://robinhood.com/us/en/stocks/SPY/) trailing P/E 22.96× on Dec 24.
+
+## 0. A specific opportunity with more risk than XBI
+
+26 people without a concurrent control group showed a median 49% improvement on a timed walk at a year. Benefit in this indication does not establish a wider autoimmune franchise.
+
+Over 20 sessions through Dec 24 the stock moved +12.3%, versus +0.3% for [XBI](https://robinhood.com/us/en/stocks/XBI/) and +3.3% for SPY. The fund spreads the cost of one failure. No specialist ownership premium is assumed.
+
+## 1. Market size and trading risk
+
+Dec 24 market value $334.44M. 488,410 shares traded in the short session, 0.76× the prior 20-session median after scaling for hours. The daily move was +2.3%. Reported short interest as a share of float was 26.97% at the data snapshot. Neither measure proves investor intent.
+
+## 2. The advantage depends on execution
+
+A one-time immune reset could displace repeated immune therapy. Specialist centers need safe delivery, patient referrals and reimbursement. The initial pool of eligible patients can shrink faster than new cases arrive.
+
+## 3. Can the company afford a 6-month delay?
+
+Operations used $117.27M in 9 months. Cash alone gives about 13 months from September at that pace. The [Oxford amendment](https://www.sec.gov/Archives/edgar/data/1994702/000119312526298979/kytx-20260708.htm) ties expanded borrowing terms to drawing a further $15M by Dec 31, 2026. Verify that draw. Of the $150M facility, $25M had been drawn at September, leaving at most $125M before conditions, fees and interest. The last $50M needs lender consent. A delayed clinical result could also delay borrowing. Even without higher spending, $39.2M a quarter for 5 quarters exceeds September liquidity by roughly $25M. Even drawing $75M more would leave about $49M to cover in this stress case. Exclude undrawn funds. Management reported earlier weaknesses fixed by Dec 2025.
+
+The September filing reported effective disclosure controls. This alone cannot clear subsequent events, auditor changes, restatements, disputes or new financing.
+
+| September 2026 quarter, USD | Result |
+|---|---:|
+| Sales and year-over-year change | no reported sales / - |
+| Operating income and margin | −$42.9M / not meaningful |
+| Free cash flow / stock compensation | −$35.54M / $3.62M |
+| Cash and investments used / reported debt including leases | $170.57M / 32.45M USD |
+| Net cash per share, FY23 / FY24 / FY25 / latest | 71.95 / 7.25 / 5.65 / 2.40 |
+| Free cash flow per share, FY23 / FY24 / FY25 / trailing year | -78.72 / -3.04 / -3.47 / -2.63 |
+| Year-over-year change in common shares | +33.17% |
+| Quarterly cash use before stress | $39.25M |
+| Cash after stress through Dec 2027 | $123.8M shortfall |
+
+Start with September liquidity. Use 1.5× the higher quarterly cash use over the last 3 or 4 quarters, with a floor of zero and the stated adjustment where applicable. The review month is Jun 2027. This sensitivity excludes new loans, financing, new deals, debt payments and cost changes. A positive balance cannot establish funding certainty. A dash indicates an unavailable comparison.
+
+Comparable net cash / trailing free cash flow, USD at the Dec 24 snapshot. [KYTX](https://stockanalysis.com/stocks/kytx/statistics/) 138.12M / -151.26M · [CABA](https://stockanalysis.com/stocks/caba/statistics/) 276.21M / -162.51M · [AUTL](https://stockanalysis.com/stocks/autl/statistics/) -192.80M / -180.20M. Earnings-based debt comparisons are less useful when cash flow varies sharply.
+
+## 4. A large return needs a larger business
+
+| Dec 24 close | Buy ratings RH / S&P / TipRanks (counts) | 12-month average upside S&P / TipRanks | 12-month high S&P / TipRanks | Versus trailing low / average / high |
+|---|---|---|---|---|
+| $5.29 | 85.7–100.0% (7/6/6) | 504.9–523.8% | 7.75× | +36.3%/-30.8%/-54.5% |
+
+251 sessions. Highest 20-close average and gap in 2026 $9.57 (04-17 to 05-14), -44.7%. From year-end 2025 ($9.40) -43.7%. The available 2026 low and high were $3.88 and $11.62. Largest daily moves in the sample were -13.7% and +26.6%.
+
+Wells Fargo, Derek Archila, Dec 8. The high predates Dec 15 acceptance. Widening to other diseases needs its own evidence. Ratings overlap. No management premium or entry follows from this target.
+
+**December 2031 illustrations.** The commercial scenario assumes 1,500 one-time treatments each year at an assumed $300,000 retained per patient. At 25% net margin and 20× earnings, a delay leaves a quarter of commercial sales, half the margin and three quarters of the multiple. The other sales cases are sensitivities. No terminal cash credit. Profits must cover ongoing financing and development.
+
+Start with 63.220M modeled shares. Stress 96.647M, up 52.9%, allowing for future equity needs. At a 30% discount the incremental shares would raise $123.8M if all sold for cash. Awards and conversions can dilute without producing this cash. Actual awards, warrants and debt conversions can change the final count.
+
+| Outcome | Annual sales | Net income | Share value | Multiple |
+|---|---:|---:|---:|---:|
+| Failure | $0.0M | $0.0M | $0.00 | 0.00× |
+| Two-year delay | $112.5M | $14.1M | $2.18 | 0.41× |
+| Commercial success | $450.0M | $112.5M | $23.28 | 4.40× |
+| Exceptional | $1,200.0M | $300.0M | $62.08 | 11.74× |
+
+| Required return at the close | Equity value | Net income | Annual sales |
+|---|---:|---:|---:|
+| 2.5× | $1,278M | $64M | $256M |
+| 3× | $1,534M | $77M | $307M |
+| 5× | $2,556M | $128M | $511M |
+| 10× | $5,113M | $256M | $1,023M |
+
+The [BIO study](https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf#page=6) reports eventual approval after submission in 90.6% of 1,453 decisions including repeat submissions. That tells us little about first-cycle labels or adoption. If other outcomes return zero, the exceptional case must occur at least 21.2% of the time to earn 20% annually. A 5× outcome needs 49.8% under the same zero-recovery assumption. No defensible joint probability for clinical benefit, approval, paid use and funding supports a purchase. No entry price is proposed.
+
+## 5. No new allocation
+
+$0 of the Hunt budget. Assume full loss if this is later funded. Treat shared drug-development risk separately from the potential payoff.
+
+## 6. What would change the call
+
+Require a usable label, funded manufacturing and evidence of enough eligible new patients. A request for a new controlled study or a severe safety restriction breaks the near-term case.
+
+## 7. No order
+
+Require a fresh quote, current financial and funding review, and explicit approval before any transaction.
+
+## Short-term view
+
+No event trade. The measured daily extremes above are historical context. No matched sample of comparable announcements supports a reliable event-day jump or drop. Separate the 2027 announcement from the long-term payoff.
+
+## Checklist review
+
+No exception. The information above cannot clear the full purchase test.
+
+## Changes
+
+| Date | Finding |
+|---|---|
+| 2026-12-25 | Tested the 2027 milestone, financing through a delay and sales needed per share. |
+
+## Sources
+
+[Quarterly filing](https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/kytx-20260930.htm) · [Business update](https://ir.kyvernatx.com/node/8546/html) · [Further evidence 1](https://ir.kyvernatx.com/news-releases/news-release-details/kyverna-therapeutics-presents-full-one-year-registrational-data) · [Further evidence 2](https://ir.kyvernatx.com/node/8516/ixbrl-viewer)
+
+[Financial history](https://stockanalysis.com/stocks/kytx/financials/) · [Balance sheet](https://stockanalysis.com/stocks/kytx/financials/balance-sheet/) · [Cash flow](https://stockanalysis.com/stocks/kytx/financials/cash-flow-statement/) · [S&P forecasts](https://stockanalysis.com/stocks/kytx/forecast/) · [TipRanks](https://www.tipranks.com/stocks/kytx/forecast) · [Robinhood](https://robinhood.com/us/en/stocks/KYTX/)

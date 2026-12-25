@@ -34,7 +34,9 @@ The company expects funding into the second half of 2028. The November filing li
 | Net cash per share, December 2023, 2024, 2025 and September 2026, data provider basis | 7.27 / 8.91 / 8.50 / 4.90 USD |
 | Free cash flow per share, fiscal 2023, 2024 and 2025 | -2.01 / -2.56 / -1.89 USD |
 | Reported common share count change in 12 months to Dec 24 | +22.87% |
-| Cash left using 1.5× trailing annual free cash burn for 18 months | $0.8M before new deals, funding, maturities and launch costs |
+| Through Jun 2028 with a 6-month delay | $307.3M shortfall at 1.5× $64.98M quarterly use |
+
+Stress from September to Dec 2027 plus 6 months using the higher average quarterly free cash use across the last 3 and 4 quarters. This excludes new financing, principal repayments and changes in costs. Q2 data could arrive before the financing pressure. The later readout creates the greater risk. The 3 most recent quarters used about $195M in total. The positive $28.62M in Q4 2025 lowers the annual average. At the stressed pace, September cash covers about 11.5 months. That reaches June 2027 but may miss the second study even before a delay. Confirm the 2027 cost reduction or partner funding that would bridge this gap.
 
 Comparable net cash / trailing free cash flow in USD at the Dec 24 data snapshot, using the provider’s standard balance sheet treatment. [FDMT](https://stockanalysis.com/stocks/fdmt/statistics/) 336.62M / -166.32M · [RGNX](https://stockanalysis.com/stocks/rgnx/statistics/) -1.25M / -154.80M · [RCKT](https://stockanalysis.com/stocks/rckt/statistics/) 214.47M / -159.23M. These are risk comparisons. Negative operating cash generation makes earnings-based borrowing limits unreliable.
 
@@ -94,6 +96,7 @@ Use the [breakthrough test](../stock-buy-checklist.md#early-next-wave-stocks). N
 
 | Date | Change |
 |---|---|
+| 2026-12-25 | Checked recent spending against a 6-month milestone delay. |
 | 2026-12-25 | Opened the 2027 case and tested the business needed for a large per-share return. |
 
 ## Sources

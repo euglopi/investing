@@ -34,7 +34,9 @@ Management expects funds into mid-2028. Scale-up can outspend the historical rat
 | Net cash per share, December 2023, 2024, 2025 and September 2026, data provider basis | 1.01 / 0.59 / 3.01 / 5.74 USD |
 | Free cash flow per share, fiscal 2023, 2024 and 2025 | -0.66 / -0.56 / -0.75 USD |
 | Reported common share count change in 12 months to Dec 24 | +92.78% |
-| Cash left using 1.5× trailing annual free cash burn for 18 months | $239.1M before new deals, funding, maturities and launch costs |
+| Through Dec 2027 with a 6-month delay | $255.8M left at 1.5× $11.35M quarterly use |
+
+Stress from September to Jun 2027 plus 6 months using the higher average quarterly free cash use across the last 3 and 4 quarters. This excludes new financing, principal repayments and changes in costs. A later application still needs manufacturing funds and a review period after filing.
 
 Comparable net cash / trailing free cash flow in USD at the Dec 24 data snapshot, using the provider’s standard balance sheet treatment. [IMMX](https://stockanalysis.com/stocks/immx/statistics/) 335.34M / -45.24M · [CRSP](https://stockanalysis.com/stocks/crsp/statistics/) 1.50B / -376.72M · [KYMR](https://stockanalysis.com/stocks/kymr/statistics/) 1.57B / -288.89M. These are risk comparisons. Negative operating cash generation makes earnings-based borrowing limits unreliable.
 
@@ -94,6 +96,7 @@ Use the [breakthrough test](../stock-buy-checklist.md#early-next-wave-stocks). N
 
 | Date | Change |
 |---|---|
+| 2026-12-25 | Checked recent spending against a 6-month milestone delay. |
 | 2026-12-25 | Opened the 2027 case and tested the business needed for a large per-share return. |
 
 ## Sources
