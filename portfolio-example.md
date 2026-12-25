@@ -38,7 +38,7 @@ Autodesk meets the price condition alone. Renewals, cash after stock pay, litiga
 | Cash subtotal | 18.5% |
 | Total including stocks | 100% |
 
-Use the [next-wave sleeve review](theses/next-wave-sleeve.md) for look-through and overlap. The 3 funds sit outside the stock count. Lilly and Intuitive are established businesses inside it. The example has up to 20.5% of capital, or about 25.2% of invested equity, in direct AI infrastructure and the 2 overlapping funds before counting other holdings.
+Use the [next-wave sleeve review](theses/next-wave-sleeve.md) for look-through and overlap. The 3 funds sit outside the stock count. Lilly and Intuitive are established businesses inside it. The example has up to 20.5% of capital, or about 25.2% of invested equity, in direct AI infrastructure and the 2 overlapping funds before counting other holdings. Including 4 experimental stocks in this example raises exposure to about 27.0% of invested equity, or 22.1% of total capital. For every 100 units of new capital, assume 2.2 units of existing AI stocks and 0.4 of other stocks. Divide 22.7 by 84.1 for invested equity or by 102.6 for total capital. Recalculate both figures with current values before every purchase.
 
 ## Entry, swaps and gains in this example
 
