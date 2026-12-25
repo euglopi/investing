@@ -3,7 +3,7 @@
 Read the [shared investing rules](CLAUDE.md) first. The [agent entry point](AGENTS.md) points to the same rules.
 
 **Seasonal investing**
-- [January to June 2027 portfolio proposal](seasonal-portfolio.md) · 10 ranked main candidates, 50% average upside goal and documented exceptions, 7 separate Unicorn Hunt ideas, seasonal limits, weekly budgets and broker constraints.
+- [January to June 2027 portfolio proposal](seasonal-portfolio.md) · 10 ranked main candidates, 50% average upside goal and documented exceptions, 7 separate Unicorn Hunt ideas, seasonal limits, weekly budgets and broker constraints. [Dec 28 orders on hold pending approval](seasonal-portfolio.md#weekly-plan).
 
 **Long-term investing**
 - [Portfolio example](portfolio-example.md) · Regular stocks and Next Wave with dollar allocations, budget percentages, [12-month forecast ranges, Buy ratings and trailing comparisons](portfolio-example.md#regular-stock-targets), [sector and AI exposure](portfolio-example.md#sector-and-industry-weights), price checks and exits.
