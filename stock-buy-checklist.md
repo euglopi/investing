@@ -36,6 +36,10 @@ Example: a $16 billion company with $9 million of quarterly sales and an $851 mi
 
 Explain in 2 sentences how the company earns money, why customers choose it and what could make them leave. Name the strongest rival, the largest dependence on a customer or supplier, and the numbers that show whether its advantage is improving. Distinguish signed sales, cancelable orders, forecasts and promotion.
 
+For every stock, test whether AI or another technology can copy the product, replace the need for it or remove the advantage itself. If entry is easy, require evidence of an unusually strong position that survives that test. Otherwise, keep it on watch.
+
+Name the strongest substitute, including a customer doing the work in-house. Estimate the time and cost to copy the product, win customers and replace it at scale. Test lower prices, lost volume and margins in the downside case. For software, check paid seats, renewals, pricing and profit per customer. Name the evidence that would change the verdict.
+
 Never underestimate Elon Musk: he is the Michael Jordan of turning a startup vision into a working business. Every review of a company he runs (Tesla, SpaceX and any later one) gives that ability a serious upside case, never a dismissal on today's profit alone. Compare past promises with actual results and timing. Show the milestones, cost, value per share and how much success today’s price already assumes. Keep the same buy and risk rules.
 
 Example: Micron sells memory chips; customers choose it for high-bandwidth memory supply from outside Korea and China, and leave when SK hynix or Samsung undercut it. Numbers that show the edge: share of the high-bandwidth memory market and gross margin against those 2 rivals, each quarter.
@@ -103,13 +107,31 @@ Example: a central case of $100 a share in 5 years, with no dividends, is worth 
 
 Use the official regular close and date. Compare Robinhood with at least 1 independent compilation when available. Record the provider, update date or retrieval date, forecast horizon, Buy, Hold and Sell counts, Buy share, average target, median and range where available. Show the target count separately if known. Combine Strong Buy with Buy and Strong Sell with Sell. Explain providers’ other definitions. Never add overlapping panels together. Keep a target with an unknown horizon separate from confirmed 12-month estimates.
 
-- Require at least 30% upside to the mean 12-month target at both the latest regular close and the proposed purchase price. Check before each new purchase or addition. Use unrounded figures. Without a reliable mean, leave the idea off the buy list. The lower of the business ceiling and the mean divided by 1.30 sets the price limit. Keep every other check. Falling below 30% alone does not trigger a sale.
+For [early next-wave stocks](#early-next-wave-stocks), analyst targets and ratings are context only. Use the breakthrough test below instead of both analyst cutoffs. For all other investments, apply these rules.
+
+- Require at least 30% upside to the mean 12-month target at both the latest regular close and the proposed purchase price. Check before each new purchase or addition. Use unrounded figures. Without a reliable mean, leave the idea off the buy list. Falling below 30% alone does not trigger a sale.
+- For stocks, require a credible 12-month high target of at least 2.5× the share price. Show the multiple at the latest close and planned entry. Below 2.5×, document an unusual advantage, exceptional value or strategic fit and what would disprove it. Only this test can be waived.
+- Use the lowest applicable ceiling (business value, mean ÷ 1.30, high ÷ 2.5). Round down to cents. An unsupported high cannot qualify a stock.
 - Use S&P Global on Stock Analysis for stocks and the TipRanks holdings-based estimate for thematic ETFs. Link the exact forecasts, give dates and check coverage. At the first screen, show Robinhood and independent highs as prices and multiples of the close. Flag 3×, 4× and 5× cases. Check who issued the high, when, the time frame, assumptions and downside. Mark missing evidence.
 - Give credible highs extra weight in research rankings. Give more weight when a leader or company has delivered 2 relevant breakthroughs and has a durable advantage rivals struggle to copy. Show the evidence, weight and effect on rank. Give unreliable highs no weight. Keep the mean, downside and buy limits separate.
 - Upside to target = (target ÷ price − 1) × 100%. Discount to target = (1 − price ÷ target) × 100%. A $75 price and $100 target give 33.3% upside and a 25% discount.
 - Report the year-to-date price change from the previous year-end close, the year’s high and low with dates, and the drop from the high. Define the prior high area as the highest mean of 20 consecutive trading closes entirely within the year. Give the dates and the gap to it. Use prices adjusted for splits and the same listing and currency. Show unavailable for an incomplete window. Negative discounts mean the price is above the reference.
 - Check rating changes, cuts to estimates, how old the targets are, disagreement, coverage and material news since the estimates. Keep ratings separate from payoff. Screen for both broad support and potential upside, then check the downside independently. A former high or a price target does not protect against loss.
 - For widely followed investors, use [Tracking Investor Trades](tracking-investor-trades.md). Compare entry prices where supported and ask what changed since the trade. Do not count publicity as a second source of evidence.
+
+### Early next-wave stocks
+
+Classify before checking targets. Use this test only when most of a company’s value depends on an unproven breakthrough. Established companies with side bets and ETFs keep their usual tests.
+
+1. Define success in numbers. State the problem, buyer, best alternative, measurable gain and who keeps the profit after rivals, partners and costs. Show why the advantage can last. Set a dated independent test and a result that would disprove the case.
+2. Separate the event from the business. Estimate the immediate jump or drop from comparable surprises, prior price moves and trading volume. State what is already priced in. Mark unknowns. Keep that move separate from future value. Confirm specialist investors’ actual stakes and exits before giving them weight.
+3. Model failure, delay, commercial success and exceptional success to a common date. Estimate reachable customers, adoption, selling price, profit, cash, debt and new shares including options and convertible debt. Stress a delayed milestone and a discounted funding round. Show the sales and profit needed for 2.5×, 5× and 10× per share at the close and proposed entry.
+4. Estimate odds as ranges from comparable attempts including failures. Account separately for technical success, approval, adoption and funding. Compare the odds needed at the modeled payoff with the payoff needed at those odds. Use the existing required return, charge each risk once and test the low end. No credible odds or funding through a delay means Watch before the event.
+5. Require the higher of 2.5× and the payoff needed to earn the required return after allowing for failure. Only the 2.5× floor can receive a documented exception. Rank by credible upside per share, evidence and loss if wrong. Compare with the sector fund. Use long-term money only, assume the stake can go to zero and count fund exposure under step 5. Recheck before adding, after every milestone and after a price surge. Trim excess on valuation or size and exit a broken case under step 6.
+
+For 2 outcomes at the same date, let H be (1 + annual required return) raised to the number of years. Let S and F be ending share values divided by entry price on success and failure. With success probability p, the minimum S is (H − (1 − p) × F) ÷ p. Required p is (H − F) ÷ (S − F) when S exceeds F. For more outcomes, compare the sum of probability times payoff across all outcomes with H. Price alone cannot supply the odds.
+
+Example with hypothetical odds. Over 4 years at 20% a year, H is 2.0736. With 25% success and zero on failure, success must pay 8.2944×. A 5× payoff would need 41.47% success. A 0.30× fallback lowers the required payoff at 25% odds to 7.3944×. These are sensitivity tests, not measured odds or a proven forecasting method.
 
 ## 5. How much can you afford to be wrong about?
 
@@ -124,6 +146,8 @@ Keep new individual-stock positions below 5% and total exposure to 1 company at 
 | Companies that depend on AI infrastructure spending | 30% |
 | Short-term trading account | 10% |
 | Speculative businesses (step 3 early-stage row) | 5% |
+
+With every set of picks, show sector and industry weights as shares of invested money and total capital, including experimental holdings. Count funds by holding where known, flag gaps and show shared risks separately.
 
 Limits overlap. Companies that sell AI hardware, memory, networking, power and cooling, and the cloud companies that buy it, all count as AI-dependent: a spending slowdown lowers the buyers' stock prices along with the sellers', so the buyers are no hedge. Report shared exposure 2 ways, as a share of invested stocks and as a share of total investment capital, because cash on the side hides concentration; the cap applies to the invested-stocks figure. Compute both before and after every proposed purchase. Apply the same 2-way check to other shared risks when they appear: interest rates, consumer spending, oil, cryptocurrency.
 
@@ -154,6 +178,8 @@ Compare account growth with net deposits. For a period, investment profit in dol
 For each unusual business or strategy, name the test that misleads, the risk it was meant to catch, a better measure and a case where the replacement would still reject a bad purchase. Test the proposed rule on a comparable company and a counterexample. Record the reason and decision date in the research. Apply an existing sector rule immediately. Keep new policy proposals separate until agreed. Save approved changes here and update affected templates, guides and conclusions together. Never change a rule solely to get a desired stock through.
 
 ## Evidence
+
+- [NYU on young companies, survival, growth and reinvestment](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/littlebook/younggrowthvaluedrivers.htm)
 
 - [SEC on interpreting research opinions](https://www.sec.gov/investor/pubs/analysts.htm)
 - [Robinhood rating definitions](https://robinhood.com/us/en/support/articles/stock-screeners/)

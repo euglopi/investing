@@ -2,8 +2,8 @@
 
 Last updated: 2026-12-25
 
-**Status:** Starter, at $450 or less
-**Verdict:** A top-quality business at a fair price with little room for error: buy a small first position at $450 or less, in stages. Codex's challenge (Dec 25) cut it to Watchlist at $400; the lead set $450, see Checklist review.
+**Status:** Watchlist. The $870 high sets a $348 review level.
+**Verdict:** The $450 business limit is too high for the current analyst screen. Verify whether AI usage offsets lost seats and cloud investment.
 **Key unknown:** How much of its cloud growth and signed backlog depends on OpenAI, and whether OpenAI can keep paying.
 **Confidence:** Medium.
 **Market (Dec 24, 2026):** 10-year Treasury 5.04%; S&P 500 P/E 16.9 on next year's expected earnings (FactSet, Dec 18), about 24 on past earnings.
@@ -120,7 +120,7 @@ The 13F shows only the share cut: it has no option row or note, and privately ar
 
 - **Revisions, disagreement, missing data and what could break the estimates:** Citi cut its target from $680 to $650 and kept Buy, citing a risk to Microsoft 365 growth (Dec 18). Analysts expect earnings of $20.08 a share for the year to June 2027 and $24.28 for 2028. Microsoft has not said what share of the $677B backlog is OpenAI; it was about 45% of the backlog at Dec 31, 2025.
 
-## 5. Position size — Starter: under 5%
+## 5. Position size if eligible
 
 - **Loss budget, exposure through funds and shared risks:** the downside case loses about $22 per $100 put in, and a price fall along the way can be larger. S&P 500 funds already hold 5.4% Microsoft (Dec 23); count that toward the 10% limit.
 - **AI-dependent?** Yes, as a cloud company buying AI hardware. It counts toward the 30% cap with chip, memory, networking and power names.
@@ -137,7 +137,7 @@ Review date: the day after the next earnings report.
 
 ## 7. Mechanics and purchase conditions
 
-At or below $450, require room under the shared AI cap and higher free cash flow after finance-lease payments per share year over year in the next release. Avoid subtracting lease payments twice. Follow the [portfolio example](../portfolio-example.md) for sizing and timing. No order is implied.
+At or below the lower of the business and [analyst limits](../stock-buy-checklist.md#analyst-and-price-checks), require room under the shared AI cap and higher free cash flow after finance-lease payments per share year over year in the next release. Avoid subtracting lease payments twice. Follow the [portfolio example](../portfolio-example.md) for sizing and timing. No order is implied.
 
 ## Catalysts
 
@@ -163,6 +163,7 @@ The stock has already bounced 11% from its Dec 16 close of $422, and the next co
 | 2026-12-06 | Created. |
 | 2026-12-25 | Starter candidate → Starter, maximum $480. Price $467 (from $450); added OpenAI's share of sales, 3-year cases, Pershing's holding and the latest filings. |
 | 2026-12-25 | Codex's challenge: Watchlist at $400. Lead: Starter at $450. Fixed the Azure-margin wording and the forward P/E. |
+| 2026-12-25 | The $348 analyst test overrides the $450 business limit. Watchlist. |
 
 ## Sources
 

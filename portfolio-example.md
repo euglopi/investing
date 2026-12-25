@@ -4,29 +4,34 @@ Last updated: 2026-12-25
 
 This is a research example, not a record of holdings or trade instructions. The [shared rules](CLAUDE.md) and [stock checklist](stock-buy-checklist.md) govern every purchase. Experimental holdings use no slots and remain in exposure checks.
 
-## 6 conditional stock budgets
+## 3 conditional stock budgets
 
-No stock clears every check at the Dec 24, 2026 close. The [analyst and price checks](stock-buy-checklist.md#analyst-and-price-checks) apply to each new purchase. Recheck the target and the price before each installment. A high estimate can help prioritize research. It does not establish a likely result.
+3 of 10 to 15 slots are conditional. No stock clears every check at the Dec 24, 2026 close. The [analyst and price checks](stock-buy-checklist.md#analyst-and-price-checks) apply to each new purchase. Recheck the target and the price before each installment. A high estimate can help prioritize research. It does not establish a likely result.
 
 The first 4 columns show company, industry, upside to the S&P Global 12-month mean and positive ratings from Robinhood then S&P Global. Each high shows a US dollar price and a multiple of the close. Robinhood's horizon is unconfirmed where unspecified. The sources can include the same analysts. Forecasts were checked Dec 25. The peak is the highest 20-session average close in 2026.
 
-| Stock | Industry | Upside | Buy ratings | Robinhood high | S&P Global high | Close | Mean | Peak and dates | Below peak | Mean ÷ 1.30 | Business ceiling | Final limit | Budget |
-|---|---|---:|---:|---:|---:|---:|---:|---|---:|---:|---:|---:|---:|
-| [Uber Technologies (UBER)](theses/uber.md) | Ride sharing and delivery | 53.5% | 78.8% / 80.4% | [$150.00](https://robinhood.com/us/en/stocks/UBER/) (2.43×) | $150.00 (2.43×) | $61.67 | [$94.67](https://stockanalysis.com/stocks/uber/forecast/) | $83.50 · 01-02 to 01-30 | 26.1% | $72.82 | $59 | $59 | 9% |
-| [Autodesk (ADSK)](theses/adsk.md) | Design software | 40.4% | 83.8% / 86.1% | [$370.00](https://robinhood.com/us/en/stocks/ADSK/) (1.69×) | $370.00 (1.69×) | $218.67 | [$306.95](https://stockanalysis.com/stocks/adsk/forecast/) | $271.05 · 01-02 to 01-30 | 19.3% | $236.11 | $236 | $236 | 7% |
-| [MercadoLibre (MELI)](theses/meli.md) | E-commerce and credit | 39.2% | 82.1% / 84.0% | [$2,700.00](https://robinhood.com/us/en/stocks/MELI/) (1.76×) | $2,700.00 (1.76×) | $1,529.80 | [$2,130.00](https://stockanalysis.com/stocks/meli/forecast/) | $2,151.44 · 01-05 to 02-02 | 28.9% | $1,638.46 | $1,335 | $1,335 | 7% |
-| [Microsoft (MSFT)](theses/msft.md) | Cloud and software | 36.2% | 95.2% / 94.8% | [$870.00](https://robinhood.com/us/en/stocks/MSFT/) (1.86×) | $870.00 (1.86×) | $466.63 | [$635.32](https://stockanalysis.com/stocks/msft/forecast/) | $531.63 · 10-09 to 11-05 | 12.2% | $488.70 | $450 | $450 | 3% |
-| [Alphabet (GOOGL)](theses/googl.md) | Search and cloud | 33.7% | 86.1% / 88.5% | [$500.00](https://robinhood.com/us/en/stocks/GOOGL/) (1.71×) | $500.00 (1.71×) | $292.91 | [$391.76](https://stockanalysis.com/stocks/googl/forecast/) | $391.37 · 04-30 to 05-28 | 25.2% | $301.35 | $264 | $264 | 2.25% |
-| [Taiwan Semiconductor Manufacturing (TSM)](theses/tsm.md) | Chip manufacturing | 70.1% | 95.5% / 95.2% | [$700.00](https://robinhood.com/us/en/stocks/TSM/) (2.01×) | $1,000.00 (2.87×) | $348.11 | [$592.09](https://stockanalysis.com/stocks/tsm/forecast/) | $453.97 · 09-17 to 10-14 | 23.3% | $455.45 | $230 | $230 | 1.75% |
-| Stock subtotal | | | | | | | | | | | | | 30% |
+This example reads potential as the 12-month analyst high divided by price, separate from the multi-year business case. A 2.5× high means a possible 150% gain. None of these highs has a verified original analyst rationale here. These are conditional research budgets only. Keep each unfilled amount in cash.
 
-Uber has the strongest mix of modeled cash growth and manageable downside here. Autodesk meets the price test but still needs renewal, stock pay, funding and legal checks. MercadoLibre requires an operating margin of at least 7% and loan losses growing no faster than loans. The other 3 share AI spending risk. Wait for enough unrelated holdings before adding any of them.
+| Stock | Industry | Upside | Buy ratings | Robinhood high | S&P Global high | Close | Mean | Peak and dates | Below peak | Mean ÷ 1.30 | Business ceiling | High at entry | Review price | Budget |
+|---|---|---:|---:|---:|---:|---:|---:|---|---:|---:|---:| ---: | ---: | ---: |
+| [Uber Technologies (UBER)](theses/uber.md) | Ride sharing and delivery | 53.5% | 78.8% / 80.4% | [$150.00](https://robinhood.com/us/en/stocks/UBER/) (2.43×) | $150.00 (2.43×) | $61.67 | [$94.67](https://stockanalysis.com/stocks/uber/forecast/) | $83.50 · 01-02 to 01-30 | 26.1% | $72.82 | $59 | 2.54× | $59 | 9% |
+| [Alphabet (GOOGL)](theses/googl.md) | Search, ads, YouTube, Android, Cloud, Gemini, AI chips and Waymo | 33.7% | 86.1% / 88.5% | [$500.00](https://robinhood.com/us/en/stocks/GOOGL/) (1.71×) | $500.00 (1.71×) | $292.91 | [$391.76](https://stockanalysis.com/stocks/googl/forecast/) | $391.37 · 04-30 to 05-28 | 25.2% | $301.35 | $264 | 1.89× | $264 | 1% |
+| [Taiwan Semiconductor Manufacturing (TSM)](theses/tsm.md) | Chip manufacturing | 70.1% | 95.5% / 95.2% | [$700.00](https://robinhood.com/us/en/stocks/TSM/) (2.01×) | $1,000.00 (2.87×) | $348.11 | [$592.09](https://stockanalysis.com/stocks/tsm/forecast/) | $453.97 · 09-17 to 10-14 | 23.3% | $455.45 | $230 | 3.04× / 4.35× | $230 | 0.75% |
+| Stock subtotal | | | | | | | | | | | |  |  | 10.75% |
 
-The target cutoffs are rounded down to cents. Both business and forecast ceilings apply. Source dates reflect retrieval unless a forecast date is given.
+- Uber would pass the arithmetic at $59 if $150 holds. Verify the forecast and test whether driverless rides hurt profits. Its full budget would be 61.0% of this small invested portfolio. For this illustration, defer lots 3 and 4 if Uber would exceed 25% of invested money after purchase, including experiments. This is a proposed safeguard, not a standing cap.
+- Alphabet is the sole proposed exception. [Google designs its own AI chips](https://cloud.google.com/blog/topics/ai-infrastructure/tpu-8tx-and-tpu-8i-max?hl=en) to run Gemini and serve customers through Cloud. [Outside customers and system sales](https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx) give it another way to earn on that work. Withdraw the exception if Google Cloud operating margin stays below 20% for 2 consecutive quarters or outside TPU adoption can no longer be verified. Without the exception, $500 implies a $200 limit.
+- TSMC only reaches the threshold on the higher of the 2 estimates today. At $230, both would clear it. Verify the assumptions behind the forecasts. Keep the AI spending cap.
+
+The target cutoffs are rounded down to cents. Source dates reflect retrieval unless a forecast date is given.
 
 ## Outside the portfolio
 
-Intercontinental Exchange (11.0%), Visa (3.4%), Intuitive Surgical (11.5%), Eli Lilly (13.4%) and S&P Global (13.4%) receive zero. With the same $201.87 mean, ICE would need a close at or below $155.28 to return to consideration. Its separate $178 business ceiling cannot clear this test.
+[Autodesk](theses/adsk.md) (1.69×), [MercadoLibre](theses/meli.md) (1.76×) and [Microsoft](theses/msft.md) (1.86×) lose their budgets. The same highs of $370, $2,700 and $870 would need prices at or below $148, $1,080 and $348 respectively. These are review levels only.
+
+[Amazon](theses/amzn.md) has 19.3% mean upside and a 1.48× high. Its cloud spending needs to pay off. [Meta](theses/meta.md) has 14.1% and a 1.42× high. Spending threatens cash flow. Neither clears the mean even with an exception.
+
+Intercontinental Exchange (11.0%), Visa (3.4%), Intuitive Surgical (11.5%), Eli Lilly (13.4%) and S&P Global (13.4%) receive zero. With the same $201.87 mean, ICE would need a close at or below $155.28 just to pass the mean test. Its separate $178 business ceiling cannot clear this test.
 
 [SpaceX](theses/spcx.md) at $155.15 has 63.8% upside to the [$254.10 mean](https://stockanalysis.com/stocks/spcx/forecast/). Both highs are $800 (5.16×). Check AI contracts, spending and cash after equipment purchases. Its $124 review level and exposure limits still apply. [Tesla](theses/tsla.md) at $393.52 has 3.5% to the [$407.37 mean](https://stockanalysis.com/stocks/tsla/forecast/). Both highs are $600 (1.52×). Track profitable driverless trips and robot deliveries. Both stocks receive zero.
 
@@ -49,19 +54,87 @@ SpaceX and Nvidia move ahead of TSMC for investigation. [Reusable boosters and S
 
 | Use | Weight |
 |---|---:|
-| Stocks if eligible | 30% |
+| Stocks if eligible | 10.75% |
 | XBI, biotech | 3% |
 | QTUM, quantum and AI | 1% |
 | BOTZ, robotics | 0% |
 | Fund subtotal | 4% |
 | Planned dip reserve | 15.5% |
-| Unallocated while seeking qualifying stocks | 50.5% |
-| Cash subtotal | 66% |
+| Unallocated while seeking qualifying stocks | 69.75% |
+| Cash subtotal | 85.25% |
 | Total including stocks | 100% |
 
 The [next-wave sleeve](theses/next-wave-sleeve.md) remains separate. Using Dec 24 closes and the 12-month holdings estimates checked Dec 25, [XBI](https://www.tipranks.com/etf/xbi/forecast) has 63.9% upside ($257.50 on $157.14), [QTUM](https://www.tipranks.com/etf/qtum/forecast) 48.8% ($191.42 on $128.68) and [BOTZ](https://www.tipranks.com/etf/botz/forecast) 27.3% ($40.60 on $31.89). Coverage is partial. Recheck holdings and exposure before investing. The cash balance is temporary. Seek qualifying businesses with different risks before increasing shared exposure. Being underinvested can cost returns in a rising market.
 
-Counting QTUM in full gives 8% of plan capital and 23.5% of planned invested equity tied to AI. Including experimental positions in the illustrative mix gives approximately 10% of capital and 27.9% of invested equity. Recalculate both using actual holdings after every proposed purchase. At lower funding, the same percentage budgets can exceed the cap.
+## Sector and industry weights
+
+**3 conditional names toward 10 to 15. None cleared today.** That leaves 7 to 12 open slots. The 3 names use 10.75% of total capital. Their weights below show the risk if these were the only budgets filled. Do not build this as a finished portfolio.
+
+| Stock sector | Industry | Share of stocks | Capital |
+|---|---|---:|---:|
+| Industrials | Uber, rides and delivery | 83.72% | 9.00% |
+| Communication services | Alphabet, ads, AI and cloud | 9.30% | 1.00% |
+| Information technology | TSMC, chipmaking | 6.98% | 0.75% |
+| Consumer discretionary, consumer staples, energy, financials, health care, materials, real estate, utilities | Each of 8 sectors | 0% | 0% |
+| Total stocks | | 100% | 10.75% |
+
+[State Street’s industrials fund](https://www.ssga.com/library-content/products/factsheets/etfs/emea/factsheet-emea-en_gb-xli.pdf#page=2) includes Uber. [Stock Analysis](https://stockanalysis.com/stocks/uber/) puts it in software. The latter would make technology 90.70% of stocks and hide the main risk of driverless fleets bypassing Uber.
+
+### Stocks and funds together
+
+Conditional illustration before experiments. The other classifications follow Stock Analysis. [XBI](https://www.ssga.com/us/en/individual/etfs/library-content/products/fund-data/etfs/us/holdings-daily-us-en-xbi.xlsx) uses Dec 23 holdings and [QTUM](https://etfexplorer.com/etf/QTUM?holdings=all) the Dec 24 snapshot. The residual covers rounding and amounts outside the identified stocks. Totals use unrounded values.
+
+| Sector | Industry | Invested | Capital |
+|---|---|---:|---:|
+| Industrials | Ground transportation | 61.017% | 9.000% |
+| Industrials | Aerospace & Defense | 0.384% | 0.057% |
+| Industrials | Electrical Equipment & Parts | 0.157% | 0.023% |
+| Industrials | Conglomerates | 0.079% | 0.012% |
+| **Industrials subtotal** | | **61.637%** | **9.091%** |
+| Healthcare | Biotechnology | 17.101% | 2.522% |
+| Healthcare | Drug Manufacturers - General | 1.131% | 0.167% |
+| Healthcare | Drug Manufacturers - Specialty & Generic | 1.076% | 0.159% |
+| Healthcare | Diagnostics & Research | 1.047% | 0.154% |
+| Healthcare | Medical Devices | 0.023% | 0.003% |
+| **Healthcare subtotal** | | **20.378%** | **3.006%** |
+| Technology | Semiconductors | 7.217% | 1.065% |
+| Technology | Software - Infrastructure | 1.194% | 0.176% |
+| Technology | Computer Hardware | 0.651% | 0.096% |
+| Technology | Semiconductor Equipment & Materials | 0.508% | 0.075% |
+| Technology | Information Technology Services | 0.376% | 0.056% |
+| Technology | Software - Application | 0.304% | 0.045% |
+| Technology | Communication Equipment | 0.243% | 0.036% |
+| Technology | Scientific & Technical Instruments | 0.151% | 0.022% |
+| Technology | Electronic Components | 0.079% | 0.012% |
+| Technology | Consumer Electronics | 0.073% | 0.011% |
+| **Technology subtotal** | | **10.795%** | **1.592%** |
+| Communication Services | Internet Content & Information | 7.004% | 1.033% |
+| **Communication Services subtotal** | | **7.004%** | **1.033%** |
+| Consumer Discretionary | Internet Retail | 0.153% | 0.023% |
+| **Consumer Discretionary subtotal** | | **0.153%** | **0.023%** |
+| Fund residual | Other / rounding | 0.032% | 0.005% |
+| All investments | | 100% | 14.75% |
+| Cash | | | 85.25% |
+| Total | | | 100% |
+
+Counting all of QTUM toward the shared AI risk gives 18.6% of invested money and 2.75% of capital. Including experiments in the example gives 28.6% and 4.83% respectively. Combined industry details stay private. Recheck after each lot. Skip purchases that breach the cap, especially at lower funding.
+
+## What could remove the advantage?
+
+Dec 25 screen. No new purchase clears all tests. The final 4 positions count only for risk.
+
+| Company | What still matters if copying gets cheap | What would weaken the case |
+|---|---|---|
+| Uber | Local rider demand and short pickup times | Fleets win direct bookings, trips or profit per ride fall |
+| Alphabet | Distribution, custom chips, models and data centers | AI answers replace profitable clicks faster than new products earn |
+| TSMC | Reliable yields at volume, capital and customer qualification | Rivals match cost and yields while customers move orders |
+| Autodesk | File compatibility, training and project coordination | Fewer paid users despite projects growing |
+| MercadoLibre | Local delivery, payments and credit data | Rivals match shipping cheaply or loan losses absorb profit |
+| Microsoft | Business integration, security and distribution | AI agents replace paid seats without enough new revenue |
+| Nvidia | Developer tools and high-speed networking | Custom chips win on full cost and software switching gets easier |
+| CoreWeave | Power access and deployment speed | Cheaper competing capacity undercuts rental prices |
+| Netflix | Audience reach and exclusive viewing rights | Lower-cost content wins viewing hours and raises cancellations |
+| Robinhood | Customer assets, trust and operating licenses | Rivals copy tools and customers move deposits |
 
 ## Entry, swaps and gains in this example
 
