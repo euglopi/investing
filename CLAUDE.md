@@ -11,6 +11,7 @@ Last updated: 2026-12-25
 - **Stock research:** one file per stock in `theses/` (for example `theses/nvda.md`), following the report standard below.
 - Keep them apart. A long-term holding doesn't get a trading stop, and a losing trade doesn't become a long-term holding. A short-term buy gets its [Trade Log](trade-log.md) row the day it is bought, so a trade can't quietly turn into a holding.
 - Every stock held has a report in `theses/`. A holding without one is flagged in every "p" summary until its report exists.
+- **Portfolio shape:** 10 to 15 stocks at most, each understood deeply enough to explain in 2 sentences and to defend against its bear case. Money moves between those stocks, and into a new one only when it displaces a current holding, so the list stays within the cap. A stock without a current report in `theses/` is never added. Every ranked buy plan names the full 10 to 15, the order to buy them, the dollars for each over the stated period, and which existing holding each new name displaces if the list is full.
 - Positions bought before December 25, 2026 (NVDA, CRWV, HOOD, NFLX) are experimental: hold them, add nothing, sell nothing until Eugene says otherwise. They stay out of new-buy rankings but count in every exposure figure (step 5 caps, the "p" AI-dependent line). Their step 6 checks still run after each filing; a triggered rule is recorded, and the decision waits for Eugene.
 
 ## Who does what
