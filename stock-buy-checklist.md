@@ -141,15 +141,21 @@ Example with hypothetical odds. Over 4 years at 20% a year, H is 2.0736. With 25
 
 Set a dollar loss budget. Divide it by the assumed fraction lost in a credible bad case to find the largest purchase before concentration limits. For example, a $50 loss budget and 50% downside allow $100. A stock can fall further. Use a complete loss for a speculative business.
 
-Keep new individual-stock positions below 5% and total exposure to 1 company at or below 10%, counting shares held through funds across the relevant accounts. Count bonds and cash held for investment. Exclude emergency cash and money committed to bills or withdrawals from the portfolio total. Separately add up companies that depend on the same customers or spending cycle. Check the effect of a shared setback. For a broad fund, apply company limits to the stocks inside it. A government bill fund used to hold reserves does not count as an individual company.
+Use the current value of investments and investment cash across accounts. Include bonds and shares held through funds. Exclude future deposits, emergency cash and money committed to bills or withdrawals.
+
+Use 10% of total investment capital as the usual limit per company. Allow up to 15% for a proven business with an advantage rivals struggle to copy. Above 15%, raise the limit one step at a time only when fresh business results strengthen the case. Record the evidence, current and proposed weights and possible dollar loss before each increase. Keep the next step within the loss budget. A price rise alone is insufficient. Recheck the entry price before adding. All other risk limits still apply.
+
+If gains push a holding past its current limit, review it before trimming. Without a supported increase, trim in stages toward its target. Existing price-based and stricter risk rules still apply.
+
+Separately add up companies that depend on the same customers or spending cycle. Check the effect of a shared setback. For a broad fund, apply company limits to the stocks inside it. A government bill fund used to hold reserves does not count as an individual company.
 
 | Exposure | Limit |
 |---|---:|
 | 1 stock, first purchase | Under 5% |
-| 1 stock, total | 10% |
+| 1 company, total | Use the staged limits above |
 | Companies that depend on AI infrastructure spending | 30% |
 | Short-term trading account | 10% |
-| Speculative businesses (step 3 early-stage row), counting Next Wave holdings, any regular stock carrying a speculative tag and earlier experiments | 10% |
+| Speculative businesses (step 3 early-stage row), including all Unicorn Hunt bets, speculative Next Wave and other main picks, and speculative earlier experiments | 10% |
 | 1 speculative stock | 3.5% |
 
 With every set of picks, show sector and industry weights as shares of invested money and total capital, including experimental holdings. Count funds by holding where known and flag gaps. Label the businesses in each sector and show its AI infrastructure amount. Reconcile AI exposure across regular stocks, Next Wave, funds and earlier experiments. Count each dollar once. Show other shared risks separately.
@@ -172,7 +178,7 @@ Example: a limit order at or below the step 4 maximum entry price, and the same 
 
 ## Investing in stages and taking gains
 
-Review profitable sectors that grow above their target weights during rallies. Trim excess in stages, respecting hard limits immediately. For small pullbacks, reuse only net proceeds from prior trims within available room after fresh checks. Protect the separate major-decline reserve. Never count the same cash or purchase twice.
+Review profitable sectors that grow above their target weights during rallies. Trim excess in stages, respecting hard limits immediately. Fund opportunities with available cash, new deposits or net proceeds from justified trims and swaps. Recheck the price and limits first. Leave money unspent until a purchase qualifies. Never count the same cash or purchase twice.
 
 Set an allocation for the whole portfolio and a range around it. Check weights before a purchase or withdrawal. Use deposits to fill the underweight side and withdrawals to reduce the overweight side first. If the mix moves outside the range, restore the target without touching protected spending money. A calendar date alone is a poor reason to sell. Set aside known withdrawals before risking the rest, even if the market is up.
 

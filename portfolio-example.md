@@ -2,7 +2,7 @@
 
 Last updated: 2026-12-25
 
-12 regular targets and 5 separate breakout opportunities. This example uses a hypothetical $1,000 budget including cash, with no assumption that every target qualifies. It is not a record of holdings or trade instructions. The [shared rules](CLAUDE.md) and [checklist](stock-buy-checklist.md) apply throughout.
+**Historical example only.** For current portfolio counts, budgets and funding, follow the [portfolio rules](CLAUDE.md). This example used 12 regular targets and 5 separate breakout opportunities. This example uses a hypothetical $1,000 budget including cash, with no assumption that every target qualifies. It is not a record of holdings or trade instructions.
 
 ## Regular stock targets
 
@@ -144,8 +144,8 @@ Dec 25 screen. No new purchase clears all tests. The final 4 positions count onl
 - Start with the strongest qualifying business and follow the [entry rules](CLAUDE.md#two-separate-strategies). A small daily purchase can spread price risk. A pending clinical, contract or funding decision can justify waiting. Keep skipped amounts in cash.
 - Recalculate limits after every proposed lot. A position can meet a price gate while the portfolio cannot accommodate it. Use protected prices for individual stocks. Wait if fractional orders cannot enforce the limit.
 - Act on a broken thesis or a cap breach promptly. Otherwise require a replacement at similar risk to improve the annualized 5-year case by 3 percentage points after tax and trading costs, at 2 reviews at least 2 weeks apart. If the list is full, name the outgoing holding first.
-- Correct a hard breach immediately. At the updated central exit value or after a size breach, sell excess above target in 3 stages if still justified. Review in August and mid-December to rebuild the reserve ahead of September–October and year-end. Use deposits first, then trim overweight winners furthest above their central cases. No calendar-only sale.
-- Keep a 10% reserve floor. On S&P 500 closing declines of 10%, 15% and 20% from the previous high, make at most 1 eligible purchase per level for 1.5%, 1.5% and 2% of capital. Recheck between purchases. No borrowing and no forced buying. Keep unallocated cash separate.
+- Apply the [position review](stock-buy-checklist.md#5-how-much-can-you-afford-to-be-wrong-about) before size-based trims. Respect hard limits immediately. No calendar-only sale.
+- Follow the [funding rules](stock-buy-checklist.md#investing-in-stages-and-taking-gains). On S&P 500 closing declines of 10%, 15% and 20% from the previous high, make at most 1 eligible purchase per level for 1.5%, 1.5% and 2% of capital. Recheck between purchases. No borrowing and no forced buying. Keep unallocated cash separate.
 
 For smaller dips, track the same sector basket at fixed weights through a cycle. Scale its planned value to current capital. Above 110% of that value during a rally, consider trimming one third of profitable excess at each 2-week review. Stop at target. Enforce hard limits first. At 5% and 8% declines from the highest sector close since trimming, allow at most half of the original net trim proceeds per level. Buy only to fill an underweight position after repeating the checklist. Use each level once. Reset only after recovery and a new trim. Never stack this with a scheduled purchase or broad-market dip purchase on the same move. Keep taxes and costs out of deployable proceeds.
 
