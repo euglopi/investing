@@ -2,8 +2,8 @@
 
 Last updated: 2026-12-25
 
-**Status:** Starter
-**Verdict:** A top-quality business at a fair price with little room for error: buy a small first position at $480 or less, in stages.
+**Status:** Starter, at $450 or less
+**Verdict:** A top-quality business at a fair price with little room for error: buy a small first position at $450 or less, in stages. Codex's challenge (Dec 25) cut it to Watchlist at $400; the lead set $450, see Checklist review.
 **Key unknown:** How much of its cloud growth and signed backlog depends on OpenAI, and whether OpenAI can keep paying.
 **Confidence:** Medium.
 **Market (Dec 24, 2026):** 10-year Treasury 5.04%; S&P 500 P/E 16.9 on next year's expected earnings (FactSet, Dec 18), about 24 on past earnings.
@@ -11,7 +11,7 @@ Last updated: 2026-12-25
 ## 0. Why not an index fund? — Pass, narrowly
 
 - **Market's view:** AI spending is outrunning the returns, and too much of it rides on OpenAI.
-- **Underrated fact:** Azure (its cloud) growth sped up to 48% with operating margin still about 50%, and management says demand exceeds supply (Oct 28).
+- **Underrated fact:** Azure (its cloud) growth sped up to 48% while the company's operating margin held at about 50% (Azure's own margin is not disclosed), and management says demand exceeds supply (Oct 28).
 - **What settles it:** the next 2 quarters of Azure growth, cash left after spending and any new OpenAI disclosure.
 - **Evidence for:**
   - Signed commercial contracts not yet billed: $677B, +73%; about 30% turns into sales within 12 months (Sep 30).
@@ -79,11 +79,11 @@ Cash per share is falling because of building. Payback so far holds: yearly oper
 
 ## 4. Valuation — Pass, fair
 
-- **Holding period, required return, case assumptions and maximum entry price:** 3 years, 10% a year, dividends about $13 a share over the period. **Maximum entry price: $480.**
+- **Holding period, required return, case assumptions and maximum entry price:** 3 years, 10% a year, dividends about $13 a share over the period. **Maximum entry price: $450** (the report's own $480 rests on a 21x central multiple; Codex argues 18x, worth $400; $450 is the 19.5x midpoint).
 
 | Case | Valuation multiple | Price (end 2029) | vs. today |
 |---|---|---|---|
-| **Today (Dec 24, 2026)** | **24.4x trailing / 19.5–22.5x forward** | **$467** | — |
+| **Today (Dec 24, 2026)** | **24.4x trailing / 23.3x on the $20.08 forecast for the year to June 2027, 19.2x on $24.28 for 2028** | **$467** | — |
 | Downside: OpenAI falters and AI spending does not pay; earnings 20% under forecast for year to June 2028, then +8% a year to $22.65 | 16x | $362 | -22% |
 | Central: earnings 5% under forecast, then +14% a year to $29.98 (year to June 2030) | 21x | $630 | +35% |
 | Upside: forecast met, then +19% a year to $34.40 | 26x | $894 | +91% |
@@ -137,9 +137,9 @@ Review date: the day after the next earnings report.
 
 ## 7. Mechanics — Limit orders only
 
-- At $480 or less, in 3 or more equal lots over 1 to 2 months: every 2 weeks, or sooner on a 10% drop from the last lot.
+- At $450 or less, in 3 or more equal lots over 1 to 2 months: every 2 weeks, or sooner on a 10% drop from the last lot.
 - Keep at least 1 lot for after the Jan 27 report.
-- Codex challenges this verdict before any order.
+- Codex's challenge is done (Dec 25); Eugene makes the final call.
 
 ## Catalysts
 
@@ -154,12 +154,17 @@ Review date: the day after the next earnings report.
 
 The stock has already bounced 11% from its Dec 16 close of $422, and the next company event is a month away.
 
+## Checklist review
+
+**Codex's challenge (Dec 25, 2026):** cut to Watchlist, maximum $400 (18x central earnings plus dividends at 10% for 3 years). Its 3 points: OpenAI could hit sales, backlog, the investment and equipment use at once; cash after equipment purchases fell 19% per share since 2024, a 1.7% cash yield at $467; the ceiling swings $45 on a 2-point change in the exit multiple. It also caught 2 errors, now fixed above: the 50% margin is company-wide, not Azure's, and $467 is 23.3x the forecast for the year to June 2027, not 19.5 to 22.5x. **Lead's resolution:** keep Starter at $450, the midpoint of the 18x and 21x multiples, because the AAA balance sheet, 48% Azure growth and 24x trailing against a 33x 5-year median justify a multiple above 18x; the disagreement is the exit multiple alone. Eugene decides.
+
 ## Changes
 
 | Date | Change |
 |---|---|
 | 2026-12-06 | Created. |
 | 2026-12-25 | Starter candidate → Starter, maximum $480. Price $467 (from $450); added OpenAI's share of sales, 3-year cases, Pershing's holding and the latest filings. |
+| 2026-12-25 | Codex's challenge: Watchlist at $400. Lead: Starter at $450. Fixed the Azure-margin wording and the forward P/E. |
 
 ## Sources
 

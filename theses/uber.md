@@ -2,8 +2,8 @@
 
 Last updated: 2026-12-25
 
-**Status:** Starter
-**Verdict:** A small first buy at $63 or less: profit and cash are growing fast and the price already assumes robotaxis hurt, but the margin of safety is thin.
+**Status:** Starter, at $59 or less
+**Verdict:** Codex's challenge (Dec 25) cut it to Watchlist at $49; the lead set Starter at $59, see Checklist review. A small first buy at $59 or less: profit and cash are growing fast and the price already assumes robotaxis hurt, but the margin of safety is thin.
 **Key unknown:** Whether Waymo and Tesla run their robotaxis through Uber's app or take riders away from it.
 **Confidence:** Low.
 **Market (Dec 24, 2026):** 10-year Treasury 5.04%; S&P 500 P/E 16.9 forward, about 24 trailing (Dec 18).
@@ -47,7 +47,7 @@ $126B market cap (Dec 24, 2026).
 
 - **Business type and applicable tests:** profitable and fast-growing; judged on profit and cash per share and on debt.
 - **3–5 year cash per share, dilution and payback:** free cash flow per share was $1.61 (2023), $3.21 (2024), $4.61 (2025) and about $5 (12 months to Sep 30, 2026). Share count with stock awards fell from 2.15B (2024) to 2.05B (Q3 2026) as buybacks of $6.5B in 2025 outran $1.8B of stock pay. Part of the cash is insurance money held for future claims: $1.3B of $7.6B in the first 9 months of 2026.
-- **Funding needs in a downturn and next large maturity:** $10.1B of cash and short-term investments and an unused $7.7B credit line (Sep 30). Buying Delivery Hero, a German delivery company, costs $14.8B in cash for all of it, paid partly with new debt; Uber has secured about 87% of its shares and expects to close in the second half of 2027. Even if the whole price were borrowed, net debt would be about 2.4 times EBITDA, under the 3 warning level, before counting Delivery Hero's own debt and earnings. Next large debt due: about $2.9B in 2028.
+- **Funding needs in a downturn and next large maturity:** $10.1B of cash and short-term investments and an unused $7.7B credit line (Sep 30). Buying Delivery Hero, a German delivery company, costs $14.8B in cash for all of it, paid partly with new debt; Uber has secured about 87% of its shares and expects to close in the second half of 2027. If the whole price were borrowed, net debt would be about 3 times EBITDA (Codex's recomputation from the Sep 30 ratios, which imply EBITDA of about $5.7B; the first draft said 2.4), at the warning level, before counting Delivery Hero's own debt and earnings. Next large debt due: about $2.9B in 2028.
 - **Reliable accounts:** filings on time; controls effective (Sep 30); no restatement found. A new chief financial officer, promoted from inside, took over in February 2026. Open government matters include a Federal Trade Commission and 21-state lawsuit over Uber One billing, driver-status cases and tax disputes; none is about the accounts. Q3 included a $484M legal and regulatory charge.
 
 | Item | Latest quarter (Q3 2026, ended Sep 30) |
@@ -67,7 +67,7 @@ $126B market cap (Dec 24, 2026).
 
 ## 4. Valuation — Pass, narrowly
 
-- **Holding period, required return, case assumptions and maximum entry price:** 3 years (to end-2029), 15% a year, no dividend. Profit means adjusted profit per share: Uber's measure that leaves out investment gains and losses, legal charges and restructuring but still counts stock pay. Analysts expect $3.38 for 2026 and $4.39 for 2027. **Maximum entry price: $63.** The ceiling depends on the central multiple: at 15x instead of 16x it is $59.
+- **Holding period, required return, case assumptions and maximum entry price:** 3 years (to end-2029), 15% a year, no dividend. Profit means adjusted profit per share: Uber's measure that leaves out investment gains and losses, legal charges and restructuring but still counts stock pay. Analysts expect $3.38 for 2026 and $4.39 for 2027. **Maximum entry price: $59** (15x the central $6 of 2029 profit, discounted 15% a year; at 16x it would be $63, which the first draft used). Codex would set $49, using $5 of 2029 profit.
   - **Downside:** Waymo and Tesla take U.S. riders after 2027, Uber cuts its fees, bookings growth drops to single digits and 2029 profit is about $3.50.
   - **Central:** bookings grow by low to mid teens, most robotaxi owners keep using Uber for at least part of their rides, Delivery Hero adds sales outside the U.S., buybacks hold shares near 2B or fewer, debt stays under 3 times EBITDA, and 2029 profit is about $6 (17% a year after 2027).
   - **Upside:** Uber becomes the main app for robotaxi fleets and profit grows 30% a year, to about $7.40.
@@ -115,7 +115,7 @@ Review after Q4 results.
 
 ## 7. Mechanics — Limit orders only
 
-Three equal lots at $63 or less, two weeks apart, or sooner on a 10% drop from the last lot.
+Three equal lots at $59 or less, two weeks apart, or sooner on a 10% drop from the last lot. Codex's challenge is done (Dec 25); Eugene makes the final call.
 
 ## Catalysts
 
@@ -131,11 +131,16 @@ Three equal lots at $63 or less, two weeks apart, or sooner on a 10% drop from t
 
 No near-term event to trade around.
 
+## Checklist review
+
+**Codex's challenge (Dec 25, 2026):** cut to Watchlist, maximum $49 ($5 of 2029 profit, 15x, 15% a year). Its 3 points: rivals' robotaxis could cut what Uber earns per ride even as bookings grow (ride revenue -2% in Q3 while ride bookings +18%); the $14.8B Delivery Hero purchase exceeds $10.1B of cash and investments and pushes net debt to about 3x EBITDA; insurance reserves supplied $1.3B (17%) of 9-month free cash flow, so spendable cash grew about 8.5% per share, not the headline. It also corrected the net-debt arithmetic (now fixed in section 3). **Lead's resolution:** Starter at $59 (15x), not $49. Codex's $5 of 2029 profit is 7% a year from the 2027 estimate of $4.39, below Uber's record and the central case's 17%; the debt and insurance points are real and already in the exit rules. Eugene decides.
+
 ## Changes
 
 | Date | Change |
 |---|---|
 | 2026-12-25 | Created. Starter at $63 or less; needs the other assistant's challenge before any buy. |
+| 2026-12-25 | Codex's challenge: Watchlist at $49. Lead: Starter at $59 (15x). Net debt after Delivery Hero corrected to about 3x. |
 
 ## Sources
 

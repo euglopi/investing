@@ -2,8 +2,8 @@
 
 Last updated: 2026-12-25
 
-**Status:** Starter, at $1,525 or less
-**Verdict:** Latin America's leading online store and payments app at a fair price, but profit margins have fallen for a year and it lends its own money, so start small.
+**Status:** Watchlist, revisit at $1,335 or after the Feb 23, 2027 results
+**Verdict:** Latin America's leading online store and payments app at a fair price, but profit margins have fallen for a year and it lends its own money; Codex's challenge (Dec 25) cut the first draft's Starter, see Checklist review.
 **Key unknown:** Whether operating margin recovers from 6.3% in 2027.
 **Confidence:** Low.
 **Market (Dec 24, 2026):** 10-year Treasury 5.04%; S&P 500 P/E 16.9 forward (Dec 18), about 24 trailing.
@@ -80,7 +80,7 @@ $78B market cap (Dec 24, 2026).
 
 | Debt (latest quarter) | MercadoLibre | Amazon | Sea | General retail industry (Jan 2026) |
 |---|---|---|---|---|
-| Cash ÷ debt | 0.46 | 0.37 | 2.39 | Not published |
+| Cash ÷ debt | 0.46 (Codex reads the Sep 30 figures as 0.56; not reconciled) | 0.37 | 2.39 | Not published |
 | Net debt ÷ EBITDA | About 2 | 1.04 | Below zero (net cash) | Not published |
 | Debt ÷ EBITDA | 3.54 | 1.50 | 0.99 | 1.58 |
 | Interest coverage | 12x | 23x | 228x | 18x |
@@ -90,7 +90,7 @@ EBITDA is earnings before interest, taxes and wear on equipment.
 
 ## 4. Valuation — Pass only at $1,525 or less
 
-- **Holding period, required return, case assumptions and maximum entry price:** 5 years (to end-2031), 15% a year, 50.7 million shares, from 2026 sales of $41.8B (analyst estimate). The maximum entry price is the central case in today's money, less 15% because margins are falling and estimates are being cut: **$1,525**.
+- **Holding period, required return, case assumptions and maximum entry price:** 5 years (to end-2031), 15% a year, 50.7 million shares, from 2026 sales of $41.8B (analyst estimate). The first draft's maximum entry price was the central case in today's money, less 15% because margins are falling and estimates are being cut: $1,525. After Codex's challenge the watch price is **$1,335**: the same arithmetic at a 7% net margin (1,795 × 7 ÷ 8 × 0.85), between the draft's 8% and Codex's 6%.
 
 | Case | P/E | Price today's case supports | vs. today |
 |---|---|---|---|
@@ -129,7 +129,7 @@ EBITDA is earnings before interest, taxes and wear on equipment.
 
 - **Revisions, disagreement, missing data and what could break the estimates:** targets have been cut since Q3 (Cantor $2,200 to $2,000 in November); earnings missed estimates in 3 of the last 4 quarters. Estimates break if Brazil shipping spending stays high, loan losses rise or the peso or real falls sharply.
 
-## 5. Position size — Starter: under 5%
+## 5. Position size — Watchlist; a first position would be under 5%
 
 - **Loss budget, exposure through funds and shared risks:** assume half the money can be lost in a bad case. One share costs $1,531, so a small position means a fraction of a share. Nasdaq-100 funds also hold it. Shared risk: Latin American shoppers, borrowers and currencies (with Nubank or Sea if held).
 - **AI-dependent?** No.
@@ -144,7 +144,7 @@ Review with each earnings report. Add only if margin is rising year over year.
 
 ## 7. Mechanics — Limit orders only
 
-Limit orders at $1,525 or less, in 3 or more equal lots over 1 to 2 months (a lot every 2 weeks, or sooner on a 10% drop from the last lot), under 5% of capital in total, after confirming the app accepts a limit order on a fraction of a share. Codex challenges this verdict before any order.
+No order now. If the price reaches $1,335, or the Feb 23, 2027 results show operating margin recovering toward 8%: limit orders in 3 or more equal lots over 1 to 2 months (a lot every 2 weeks, or sooner on a 10% drop from the last lot), under 5% of capital in total, after confirming the app accepts a limit order on a fraction of a share. Codex's challenge is done (Dec 25); Eugene makes the final call.
 
 ## Catalysts
 
@@ -157,11 +157,16 @@ Limit orders at $1,525 or less, in 3 or more equal lots over 1 to 2 months (a lo
 
 The stock rose 6 days in a row to Dec 23 on light volume, and nothing is due before February results.
 
+## Checklist review
+
+**Codex's challenge (Dec 25, 2026):** cut to Watchlist, maximum $1,140 (the same cases at a 6% net margin). Its 3 points: Q3 sales +45% but operating profit -6%, and management gave no margin target; loan losses +65% on a loan book +62%, so the $1.1B extra-loss scenario is 38% of operating profit; adjusted free cash flow of $24 a share is a 1.6% yield at $1,531, with 41% of profit after direct costs from Argentina. It also flagged cash ÷ debt (0.56 by its reading, 0.46 in the draft; left unreconciled above). **Lead's resolution:** Watchlist at $1,335 (7% margin), not Starter and not $1,140. The margin recovery is the report's own key unknown with Low confidence, so a Starter was premature; a 6% margin assumes no recovery at all, which the 2024 9.2% record argues against. Eugene decides.
+
 ## Changes
 
 | Date | Change |
 |---|---|
-| 2026-12-25 | Created. |
+| 2026-12-25 | Created as Starter at $1,525. |
+| 2026-12-25 | Codex's challenge: Watchlist at $1,140. Lead: Watchlist at $1,335, revisit after Feb 23 results. |
 
 ## Sources
 
