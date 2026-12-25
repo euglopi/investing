@@ -9,11 +9,11 @@ Notes and tools for buying stocks, kept as two separate strategies.
 
 This list is the only watchlist. These are dated research notes. Check the date inside each note before using its conclusion. New and refreshed reports follow the [template](theses/_template.md), including analyst comparisons and the highest 20-session average.
 
-- Starters (small first buy, in lots, after Codex's challenge):
-  - [Microsoft (MSFT)](theses/msft.md): starter at $480 or less. Top quality near a 5-year-low valuation; OpenAI is 11% of sales.
-  - [Uber (UBER)](theses/uber.md): starter at $63 or less. Record free cash flow, 14 to 15x forward earnings; robotaxi risk.
-  - [MercadoLibre (MELI)](theses/meli.md): starter at $1,525 or less. Latin America's leading online store and payments app; margins falling.
+- Starters (small first buy, in lots; Codex's challenge done Dec 25, Eugene decides):
+  - [Microsoft (MSFT)](theses/msft.md): starter at $450 or less (Codex: watchlist at $400). Top quality near a 5-year-low valuation; OpenAI is 11% of sales.
+  - [Uber (UBER)](theses/uber.md): starter at $59 or less (Codex: watchlist at $49). Record free cash flow, 14 to 15x forward earnings; robotaxi risk.
 - Watchlist, with the price that reopens the case:
+  - [MercadoLibre (MELI)](theses/meli.md): watchlist at $1,335 or after the Feb 23 results (Codex: $1,140). Latin America's leading online store and payments app; margins falling.
   - [Netflix (NFLX)](theses/nflx.md): watchlist for new money at $69 after the Jan 21 report; held shares are hold-only.
   - [ICE (ICE)](theses/ice.md): watchlist at $178. Exchange owner, Pershing Square's newest position; debt 3.3x cash earnings.
   - [Alphabet (GOOGL)](theses/googl.md): watchlist at $264. Cloud doubling, net cash, but free cash flow below zero.
