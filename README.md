@@ -25,7 +25,7 @@ This list is the only watchlist. These are dated research notes. Check the date 
 
 **Shared**
 - [Tracking Investor Trades](tracking-investor-trades.md): how to check purchases, reductions, exits and prices against the latest disclosures.
-- [Repo Rules and Agreements](CLAUDE.md): how to report stock comparisons and maintain this repo.
+- [Repo Rules and Agreements](CLAUDE.md): how to include new Instagram and Telegram posts, compare stocks and maintain this repo.
 
 Last updated: 2026-12-25
 
