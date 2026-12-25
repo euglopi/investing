@@ -1,7 +1,7 @@
 # Nvidia (NVDA)
 
 **Status:** Experimental position (bought before December 25, 2026): hold, don't add; step 6 sell trigger met December 9, 2026, decision parked with Eugene
-**Verdict:** Exceptional business at a low price, with accounts the company itself says cannot be relied on.
+**Verdict:** Strong profits and an unresolved reporting risk. Nvidia withdrew earlier conclusions on controls. Management reported no resulting misstatement of the financial statements.
 **Key unknown:** When the control weaknesses are fixed and tested, and what the investigations find.
 **Confidence:** Low near term; high on the business.
 
@@ -26,7 +26,7 @@ $3.41T market cap (Dec 4, 2026).
 - **Customers choose it because:** fastest chips plus the software everyone builds on.
 - **Could change:** custom chips (like Google's) win customers.
 
-## 3. Financial health — Pass
+## 3. Financial health and controls · Purchases blocked
 
 | Item | Q3 FY27 (ended Oct 25, 2026) |
 |---|---|
@@ -45,7 +45,21 @@ $3.41T market cap (Dec 4, 2026).
 
 - **Borrowing up in 2026:** long-term debt $8.5B (Jan 25) → $32.4B (Oct 25).
 
-## 4. Valuation — Pass, very cheap
+## 4. Valuation · No new money
+
+Dec 24 close $141.83. [Robinhood](https://robinhood.com/us/en/stocks/NVDA/) showed 77.8% positive ratings. [S&P Global](https://stockanalysis.com/stocks/nvda/forecast/) had 78.5%, mean $233.39 (+64.56%), median $230 and range $135 to $360 over 12 months. Both highs were $360. The $179.53 analyst limit alone cannot authorize entry. The Dec 4 comparison below predates the control findings and rental announcement.
+
+### Rental economics
+
+[Reported Q3 results](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx) include $115.8 billion in revenue and $65.3 billion in net income. [Reuters, Dec 11](https://www.marketscreener.com/news/nvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware-ce7850d9d889f425) describes retained ownership for regional cloud customers abroad. Do not apply that change to every product or customer.
+
+The [SpaceXAI deployment](https://investor.nvidia.com/news/press-release-details/2026/SpaceXAI-Adopts-NVIDIA-Vera-CPU-to-Accelerate-Agentic-AI-at-Massive-Scale/default.aspx) supports demand for processors, networking and software. In the [Dec 1 SpaceX lease](https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm), an Apollo affiliate manages the lessor buying up to $51.3 billion of equipment. Do not count that total as Nvidia rental revenue.
+
+Ownership could bring recurring income and more control over chip location. It can also tie up cash, leave older equipment idle and increase default and resale risk. Compare cash collected after operating costs, replacements and financing with a sale. For example, to match $100 received today with 3 equal year-end net payments at 15% and no resale proceeds, Nvidia would need $43.80 a year. At 80% paid utilization that means $54.75 of annual capacity before idle time, assuming cash varies with usage. Actual contracts can guarantee minimums. This example assumes identical build costs and does not estimate reported margins.
+
+Check rental share, duration, utilization, asset life, write-downs, customer concentration, competing custom chips and cash after investment. Do not raise the valuation on contract headlines. Require resolved reporting investigations, tested controls and a new valuation before reconsidering.
+
+### Historical comparison
 
 | Case | P/E | Price | vs. today |
 |---|---|---|---|
@@ -69,7 +83,7 @@ $3.41T market cap (Dec 4, 2026).
 
 S&P 500 funds already hold about 6.4% Nvidia (Nov 23); count that toward the cap.
 
-## 6. Exit plan — Pass
+## 6. Exit plan · Control trigger met, decision pending
 
 Sell if:
 - 10-Q corrects past results, shows weak accounting checks, or reveals big legal risk.

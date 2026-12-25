@@ -103,6 +103,9 @@ Example: a central case of $100 a share in 5 years, with no dividends, is worth 
 
 Use the official regular close and date. Compare Robinhood with at least 1 independent compilation when available. Record the provider, update date or retrieval date, forecast horizon, Buy, Hold and Sell counts, Buy share, average target, median and range where available. Show the target count separately if known. Combine Strong Buy with Buy and Strong Sell with Sell. Explain providers’ other definitions. Never add overlapping panels together. Keep a target with an unknown horizon separate from confirmed 12-month estimates.
 
+- Require at least 30% upside to the mean 12-month target at both the latest regular close and the proposed purchase price. Check before each new purchase or addition. Use unrounded figures. Without a reliable mean, leave the idea off the buy list. The lower of the business ceiling and the mean divided by 1.30 sets the price limit. Keep every other check. Falling below 30% alone does not trigger a sale.
+- Use S&P Global on Stock Analysis for stocks and the TipRanks holdings-based estimate for thematic ETFs. Link the exact forecasts, give dates and check coverage. At the first screen, show Robinhood and independent highs as prices and multiples of the close. Flag 3×, 4× and 5× cases. Check who issued the high, when, the time frame, assumptions and downside. Mark missing evidence.
+- Give credible highs extra weight in research rankings. Give more weight when a leader or company has delivered 2 relevant breakthroughs and has a durable advantage rivals struggle to copy. Show the evidence, weight and effect on rank. Give unreliable highs no weight. Keep the mean, downside and buy limits separate.
 - Upside to target = (target ÷ price − 1) × 100%. Discount to target = (1 − price ÷ target) × 100%. A $75 price and $100 target give 33.3% upside and a 25% discount.
 - Report the year-to-date price change from the previous year-end close, the year’s high and low with dates, and the drop from the high. Define the prior high area as the highest mean of 20 consecutive trading closes entirely within the year. Give the dates and the gap to it. Use prices adjusted for splits and the same listing and currency. Show unavailable for an incomplete window. Negative discounts mean the price is above the reference.
 - Check rating changes, cuts to estimates, how old the targets are, disagreement, coverage and material news since the estimates. Keep ratings separate from payoff. Screen for both broad support and potential upside, then check the downside independently. A former high or a price target does not protect against loss.
@@ -139,6 +142,8 @@ Check settled cash, account and tax treatment, fees, bid and ask, order type, pr
 Example: a limit order at or below the step 4 maximum entry price, and the same day a Changes line in the report with reason, size, price, review date and the step 6 triggers.
 
 ## Investing in stages and taking gains
+
+Review profitable sectors that grow above their target weights during rallies. Trim excess in stages, respecting hard limits immediately. For small pullbacks, reuse only net proceeds from prior trims within available room after fresh checks. Protect the separate major-decline reserve. Never count the same cash or purchase twice.
 
 Set an allocation for the whole portfolio and a range around it. Check weights before a purchase or withdrawal. Use deposits to fill the underweight side and withdrawals to reduce the overweight side first. If the mix moves outside the range, restore the target without touching protected spending money. A calendar date alone is a poor reason to sell. Set aside known withdrawals before risking the rest, even if the market is up.
 

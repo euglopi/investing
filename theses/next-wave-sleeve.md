@@ -4,7 +4,15 @@ Last updated: 2026-12-25. Prices are Dec 24, 2026 closes. Not personal financial
 
 ## Bottom line
 
-The [dated portfolio example](../portfolio-example.md) sets the weights. Biotech comes first, then quantum and robotics. Funds spread the risk of backing the wrong company. They can still fall together. Only XBI is a candidate before there is room for AI holdings. No single early-stage stock qualifies.
+The [dated portfolio example](../portfolio-example.md) sets the weights. Biotech comes first, then quantum and robotics. Funds spread the risk of backing the wrong company. They can still fall together. XBI is the first fund to assess. QTUM needs AI room. BOTZ and XAR have no allocation. No single early-stage stock qualifies.
+
+## Company review
+
+Screen every company held directly or inside every held or tracked next-wave ETF. Refresh dated holdings, count companies once and retain each fund weight. For each company, check news, competitive changes, price moves versus its fund and changes in the mean analyst target since the last review. Record the first observation as a baseline. Report coverage, new leads and gaps. Missing data stays open.
+
+Review the full case for each new holding, flagged company, requested name and unresolved case, and for every company once each quarter. Explain what the price may miss, what would disprove it and whether the stock checklist passes. Save dated comparisons privately. A review runs when requested. No paid schedule is implied.
+
+On Dec 25 the active review list covered 355 distinct companies across XBI, QTUM, BOTZ and XAR. Update that count every time. Use the same holdings for concentration checks. Replace conservative exposure estimates only after classifying all underlying risks.
 
 ## 1) Posts arguing for a wave
 
@@ -101,6 +109,14 @@ Posted dates for the "Collection" rows are worked out from the post's web addres
 | MP Materials (MP) | $41.56 | $7.4B | Sales $148M, loss $21M | Magnets |
 | Chips inside robots | NVDA $141.83, QCOM $164.86 | | Both profitable | NVDA already held |
 
+### Defense and autonomy
+
+Track drones, counter-drone systems, sensing and autonomous aircraft separately from broad aerospace. Compare funded orders, deliveries, margins and cash received. Include recurring software and spare parts. A contract ceiling or demonstration alone earns no purchase.
+
+[State Street XAR](https://www.ssga.com/us/en/individual/etfs/state-street-spdr-sp-aerospace-defense-etf-xar) spreads exposure more evenly than [ITA](https://stockanalysis.com/etf/ita/holdings/). In the Dec 23 file, Kratos was 2.93% and AeroVironment 1.83%. [Kratos](https://www.kratosdefense.com/newsroom/kratos-reports-third-quarter-2026-financial-results) reported a $4.9 million quarterly operating loss. [AeroVironment](https://investor.avinc.com/news-releases/news-release-details/aerovironment-announces-fiscal-2027-second-quarter-results) reported $2 billion of funded orders. [Leonardo DRS](https://www.leonardodrs.com/news/press-releases/leonardo-drs-announces-financial-results-for-third-quarter-2026/) reported $5.6 billion of funded orders. Check how much turns into cash after production costs.
+
+[TipRanks XAR](https://www.tipranks.com/etf/xar/forecast) showed a $315.04 holdings-based mean against the [Dec 24 close](https://stockanalysis.com/etf/xar/holdings/) of $241.07. The 30.7% upside leaves a price limit of $242.33 before any tighter valuation check. Watch only. Comparable upside was 17.0% for [ITA](https://www.tipranks.com/etf/ita/forecast) and 12.8% for [SHLD](https://www.tipranks.com/etf/shld/forecast). Those 2 are benchmarks only.
+
 ### Other waves
 
 Space, nuclear and power each have posts. Nuclear and power are mostly today's AI build-out, and space is heavily SpaceX. Neither gets sleeve money now.
@@ -146,7 +162,7 @@ Fund sources: [stockanalysis.com](https://stockanalysis.com/etf/xbi/holdings/) f
 | Name | Verdict | Reason |
 | --- | --- | --- |
 | XBI | **Default for biotech** | Cheapest biotech fund, spread in near-equal slices across the young drug makers |
-| BOTZ | **Default for robotics** | Mostly profitable leaders; down 12.6% this year, so less chasing |
+| BOTZ | Robotics watch only | Mostly profitable leaders; down 12.6% this year, so less chasing |
 | QTUM | **Default for quantum, small** | Owns every quantum name in small slices beside profitable chip firms |
 | [CRSP](crsp.md) | Watchlist | Has an approved product and $2.28B cash against a $3.9B value |
 | [LLY](lly.md) | Core watchlist | Profitable and already doing AI drug discovery and gene editing |
@@ -176,4 +192,4 @@ Treat the entire proposed amount in these funds as speculative until each holdin
 - [Global X BOTZ](https://www.globalxetfs.com/funds/botz) · Intuitive Surgical about 10.31% and Nvidia 5.53% in the Dec 24 snapshot.
 - [iShares IBB](https://www.ishares.com/us/products/239699/ishares-biotechnology-etf) · 250 holdings on Dec 24. A larger stock count can still mean more weight in a few large companies.
 
-Open items include unchecked claims marked above, full fund weights and classifications, and a reliable closing price for Insilico. Review each fund before assuming it diversifies an existing position.
+The Dec 25 screen used [XBI](https://www.ssga.com/us/en/individual/etfs/library-content/products/fund-data/etfs/us/holdings-daily-us-en-xbi.xlsx) and [XAR](https://www.ssga.com/us/en/individual/etfs/library-content/products/fund-data/etfs/us/holdings-daily-us-en-xar.xlsx) files dated Dec 23, [BOTZ](https://companiesmarketcap.com/global-x-robotics-artificial-intelligence-etf/holdings/) on Dec 23 and [QTUM](https://etfexplorer.com/etf/QTUM?holdings=all) retrieved Dec 24. The QTUM sponsor page displayed a later date, so confirm its weights before purchase. Open items include unchecked claims marked above, full risk classifications and a reliable closing price for Insilico. Review each fund before assuming it diversifies an existing position.

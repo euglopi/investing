@@ -30,6 +30,8 @@ Trace each investor’s position from entry through the latest public evidence. 
 4. After adjusting for splits and currency, report (current price ÷ reference price − 1) × 100%. Keep ranges as ranges. Compare subsequent changes in holdings, profit expectations and risks. Check whether the same terms are available now.
 5. Test a manager’s calls against all identifiable comparable calls from public release dates, including misses. Use a fixed horizon and benchmark. Keep the track record unverified if the record is selective. A nearby entry price can prioritize research. It cannot clear a purchase.
 
+Give recent purchases near our price by investors with a verified, relevant record of beating their benchmark priority among otherwise similar ideas. Show what they said, how much they actually committed, whether they still hold it and whether we can get comparable terms. A quarterly trading range cannot prove their cost. Use this evidence to break ties only after every purchase check passes.
+
 ## How to follow each one
 
 ### Real-time alerts (fastest)
