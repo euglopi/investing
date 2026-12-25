@@ -22,9 +22,11 @@ There is no legal way to see a hedge fund's trades the moment they happen. The f
 
 ## Comparing entry prices
 
+Trace each investor’s position from entry through the latest public evidence. Show the date and size of each known addition, cut, exit or re-entry. Check buy and sell prices under the rules below, with trade and disclosure dates. State the last confirmed position, any gaps and what changed for the investment case. A missing entry alone does not prove a sale. A full exit ends that stake’s support until a confirmed repurchase.
+
 1. Confirm manager, fund, share class and instrument. Check the latest filing and amendments. Keep the trade date, reporting date and public release date separate.
 2. Check the transaction code and notes. Distinguish an open-market purchase from a grant, option exercise, conversion, private placement or shares with special rights. A Form 4 code P can cover an open-market **or private** purchase.
-3. Label a disclosed execution price, weighted average, range or stated fund cost precisely. A block price does not establish the cost of all shares. If estimating an average, show the arithmetic, date, rounding and assumptions. Without enough evidence, say the price is undisclosed. Never use a 13F value divided by shares as entry cost.
+3. Label a disclosed execution price, weighted average, range or stated fund cost precisely. A block price does not establish the cost of all shares. If estimating an average, show the arithmetic, date, rounding and assumptions. Without enough evidence, say the price is undisclosed. Never use a 13F value divided by shares as a buy or sell price.
 4. After adjusting for splits and currency, report (current price ÷ reference price − 1) × 100%. Keep ranges as ranges. Compare subsequent changes in holdings, profit expectations and risks. Check whether the same terms are available now.
 5. Test a manager’s calls against all identifiable comparable calls from public release dates, including misses. Use a fixed horizon and benchmark. Keep the track record unverified if the record is selective. A nearby entry price can prioritize research. It cannot clear a purchase.
 

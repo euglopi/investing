@@ -69,7 +69,7 @@ Market cap (date).
 
 - **Leader?** Premium or discount, and what the price implies.
 - **Year to date:** Prior close, current return, high and low with dates, drop from high, peak 20-session average with dates and discount.
-- **Known investor purchases:** Source, fund, dates, terms, confirmed or estimated price, difference from today, subsequent changes.
+- **[Investor purchases and sales](../tracking-investor-trades.md#comparing-entry-prices):** Source, fund, dates, terms, entry and exit prices, gap to today, last confirmed stake and effect on the case.
 
 | Source and date | Horizon | Buy / Hold / Sell | Buy % | Target count | Mean / median | Low to high | Upside | Discount |
 |---|---|---|---|---|---|---|---|---|

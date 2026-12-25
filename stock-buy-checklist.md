@@ -36,6 +36,8 @@ Example: a $16 billion company with $9 million of quarterly sales and an $851 mi
 
 Explain in 2 sentences how the company earns money, why customers choose it and what could make them leave. Name the strongest rival, the largest dependence on a customer or supplier, and the numbers that show whether its advantage is improving. Distinguish signed sales, cancelable orders, forecasts and promotion.
 
+Never underestimate Elon Musk. Give his ability to turn a vision into a working business a serious upside case. Compare past promises with actual results and timing. Show the milestones, cost, value per share and how much success today’s price already assumes. Keep the same buy and risk rules.
+
 Example: Micron sells memory chips; customers choose it for high-bandwidth memory supply from outside Korea and China, and leave when SK hynix or Samsung undercut it. Numbers that show the edge: share of the high-bandwidth memory market and gross margin against those 2 rivals, each quarter.
 
 ## 3. Financial health
