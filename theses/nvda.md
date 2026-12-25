@@ -1,8 +1,8 @@
 # Nvidia (NVDA)
 
-**Status:** Hold, don't add
-**Verdict:** Exceptional business at a low price.
-**Key unknown:** What the 10-Q (quarterly report to regulators) and the investigation reveal.
+**Status:** Hold, don't add; step 6 sell trigger met December 9, 2026, decision pending
+**Verdict:** Exceptional business at a low price, with accounts the company itself says cannot be relied on.
+**Key unknown:** When the control weaknesses are fixed and tested, and what the investigations find.
 **Confidence:** Low near term; high on the business.
 
 ## 0. Why not an index fund? — Open
@@ -13,7 +13,7 @@
   - CEO Huang resigned Nov 12 (reported personal-conduct issues, alleged foreign intelligence investigation) and returned Nov 23.
   - Board investigation opened Nov 8, led by ex-federal prosecutor Joon Kim; reported SEC civil probe into whether Nvidia's disclosures misled investors (WSJ, Nov 17).
   - Huang testified to Congress Dec 1 (House, closed) and Dec 3 (Senate, public), admitting for the first time that Nvidia chips were smuggled into China.
-  - No 10-Q or late-filing notice on SEC record by the Dec 4 deadline; no company comment.
+  - Late-filing notice Dec 4; [10-Q filed Dec 9](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm): disclosure controls ineffective, material weaknesses, earlier control conclusions withdrawn, federal and state investigations into reporting and disclosures; management says extra checks support the figures themselves; no date for a fix.
   - OpenAI, a big customer, behind its sales goals (WSJ, Dec 3); stock -7.8% Dec 4.
 
 ## 1. Size — Pass
@@ -99,6 +99,7 @@ The 10-Q could send the stock sharply up or down; no trade size makes that a goo
 | Date | Change |
 |---|---|
 | 2026-12-05 | Created; revised to the report standard. |
+| 2026-12-25 | Step 6 check: triggered. The Dec 9 10-Q shows weak accounting checks (sell rule 1). Decision pending with Eugene. Status and section 0 updated. |
 | 2026-12-05 | Corrected 10-Q status (no extension filed); added investigation details, testimony, S&P weight, catalyst dates. |
 | 2026-12-06 | Added debt table vs. peers and industry, with credit ratings. |
 
@@ -131,6 +132,6 @@ The 10-Q could send the stock sharply up or down; no trade size makes that a goo
 - Ratings: [Broadcom S&P A- (S&P via KuCoin)](https://www.kucoin.com/news/flash/s-p-global-ratings-flags-broadcom-s-ai-tranche-as-credit-negative), [Broadcom Moody's A3](https://ng.investing.com/news/stock-market-news/moodys-upgrades-broadcoms-senior-unsecured-rating-to-a3-93CH-2113805), [AMD S&P A](https://www.insidermonkey.com/blog/sp-global-upgrades-advanced-micro-devices-inc-amd-to-a-rating-ai-growth-and-strong-market-share-propel-outlook-1421521/), [AMD Moody's A1](https://ng.investing.com/news/stock-market-news/amds-rating-upgraded-to-a1-by-moodys-on-openai-partnership-93CH-2140547)
 - Trailing P/E and analyst ratings: Robinhood
 
-Last updated: 2026-12-06
+Last updated: 2026-12-25
 
 _Not personal financial advice._

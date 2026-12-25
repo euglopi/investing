@@ -8,6 +8,7 @@ Last updated: 2026-12-25
 **Verdict:** One sentence.
 **Key unknown:** The one thing that would change the call.
 **Confidence:** Low / Medium / High.
+**Market (date):** 10-year Treasury __%; S&P 500 P/E __.
 
 ## 0. Why not an index fund? — Result
 
@@ -30,6 +31,7 @@ Market cap (date).
 - **Business type and applicable tests:**
 - **3–5 year cash per share, dilution and payback:**
 - **Funding needs in a downturn and next large maturity:**
+- **Reliable accounts:** filings on time, controls, restatements, investigations, auditor and CEO/CFO changes (see the checklist's reliable-accounts table).
 
 | Item | Latest quarter (date) |
 |---|---|
@@ -79,6 +81,7 @@ Market cap (date).
 ## 5. Position size — Result
 
 - **Loss budget, exposure through funds and shared risks:** Keep personal figures private.
+- **AI-dependent?** Yes / No, and which shared risk group.
 
 ## 6. Exit plan — Result
 
@@ -106,6 +109,8 @@ List an unusual case, replacement test, counterexample and approval status only 
 | Date | Change |
 |---|---|
 | | |
+
+After each earnings release or filing of a held stock, add "Step 6 check: triggered" or "not triggered" with the date.
 
 ## Sources
 

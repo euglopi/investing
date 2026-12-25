@@ -9,17 +9,20 @@ Last updated: 2026-12-25
 - **Long-term investing:** [Stock Buy Checklist](stock-buy-checklist.md). Hold for years and sell when the reason for owning breaks. Position caps: under 5% starting out, never over 10%.
 - **Short-term trading:** [Trading Playbook](trading-playbook.md) and [Trade Log](trade-log.md). Hold days to weeks, with risk-based sizing and stops.
 - **Stock research:** one file per stock in `theses/` (for example `theses/nvda.md`), following the report standard below.
-- Keep them apart. A long-term holding doesn't get a trading stop, and a losing trade doesn't become a long-term holding.
+- Keep them apart. A long-term holding doesn't get a trading stop, and a losing trade doesn't become a long-term holding. A short-term buy gets its [Trade Log](trade-log.md) row the day it is bought, so a trade can't quietly turn into a holding.
+- Every stock held has a report in `theses/`. A holding without one is flagged in every "p" summary until its report exists.
 
 ## Who does what
 
 - Run every applicable checklist or playbook step, including step 0. Give evidence for and against. Label preliminary comparisons as screens. A screen alone never clears a buy. Eugene makes the final call.
-- Save every correction Eugene makes and agreed refinements on GitHub in the same change. Keep research policy in its owning checklist or playbook and shared working rules here. Follow [Refining the checklist](stock-buy-checklist.md#refining-the-checklist).
+- Save every correction Eugene makes and agreed refinements on GitHub in the same change. One owner per rule: research method lives in the checklist or playbook, working rules live here, and any other file links to the owner instead of restating it. Follow [Refining the checklist](stock-buy-checklist.md#refining-the-checklist).
+- A change to the checklist, playbook or this file gets the other assistant's read (Claude reviews Codex, Codex reviews Claude) before it is saved. A Buy or Starter verdict gets the other assistant's challenge before Eugene acts on it. Watchlist, Hold and Pass reports need no review.
+- Rule proposals, from either assistant, come as 1 table with the columns Rule | Change | Why | Cost, never as an essay. Discussion stays under the table.
 - Change only what Eugene asks for. Propose any other changes and wait for a yes.
 
 ## Shorthand
 
-- **"p" = position summary.** One section per Robinhood account, each with: a positions table (shares, average cost, price, invested, value, gain $ and %) ending in a total row; cash and how much of it open orders hold; open orders, each with the stock's current price. Totals are computed in code. Exclude USDC everywhere (holdings, deposits and cash figures): it pays contractors and isn't an investment. Leave it out silently; don't mention it unless asked. Shown in chat only, never saved to the repo.
+- **"p" = position summary.** One section per Robinhood account, each with: a positions table (shares, average cost, price, invested, value, gain $ and %) ending in a total row; cash and how much of it open orders hold; open orders, each with the stock's current price. Totals are computed in code. Then 2 lines across accounts: "Holdings without a report: …" (or "none"), and "AI-dependent: X% of invested stocks, Y% of total investment capital", counting stocks held inside funds, against the 30% cap in [step 5](stock-buy-checklist.md#5-how-much-can-you-afford-to-be-wrong-about). Exclude USDC everywhere (holdings, deposits and cash figures): it pays contractors and isn't an investment. Leave it out silently; don't mention it unless asked. Shown in chat only, never saved to the repo.
 - A shorthand defined here overrides the usual meaning of that single letter.
 
 ## Following big investors
@@ -42,6 +45,7 @@ Last updated: 2026-12-25
 - When comparing with a rival, say who it is in the same line (for example, "CXMT, China's state-backed memory maker").
 - Customer or supply contracts: give their length, end year and share of sales covered. Keep one-year commitments separate from multi-year contracts.
 - Every number carries a date. Personal positions (cost, gain/loss) go in chat only, never the repo.
+- Selling is checked as rigorously as buying. After every earnings release or regulatory filing of a stock Eugene holds, re-read the report's step 6 and add 1 line to its Changes table: "Step 6 check: triggered" or "not triggered", with the date and the trigger. A triggered rule is decided on as written; a rule that proves wrong is rewritten for the next stock, never for the case in front of us.
 - Recent events go in section 0's evidence. Changes: one short line per update.
 - Watchlist and Pass reports replace sell triggers with "Revisit if" triggers in step 6.
 - Answers in chat follow the same order. Whenever a report is updated, show the full updated report in chat.
@@ -68,7 +72,8 @@ Last updated: 2026-12-25
 
 ## Repo upkeep
 
-- Whenever something is added, update the README index and the GitHub repo description ("About" box) in the same change.
+- Whenever something is added, update the README index and the GitHub repo description ("About" box) in the same change. The README is the only watchlist; there is no spreadsheet copy.
 - Each doc carries a "Last updated" date.
 - The repo is public: no account numbers, emails, logins or other personal details.
 - Write in plain language a 10th grader can follow.
+- Commits: author `euglopi <246502058+euglopi@users.noreply.github.com>`, with a `Co-Authored-By` line naming the assistant that wrote the change (for example `Claude Fable 5.1 <noreply@anthropic.com>` or `Codex <noreply@openai.com>`), never a line crediting an assistant that didn't.

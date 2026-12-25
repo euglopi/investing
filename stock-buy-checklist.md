@@ -24,13 +24,19 @@ A broad index fund can serve as the default stock holding. Check the benchmark, 
 
 Write the strongest case for the market being right, the fact you think it underestimates and what evidence could settle the difference. Identify how that could raise profit or cash per share. Without a specific advantage at the current price, use the diversified alternative.
 
+Example: Netflix at $65 (December 24, 2026). Market's view: price rises and ads are already counted. Underrated fact: cancellations fell while the ad-free price rose to $20. What settles it: the next 2 quarters of subscriber counts.
+
 ## 1. Size and ability to buy or sell
 
 Keep $10 billion as a quick starting filter. A smaller company may qualify with reliable filings, enough cash or committed funding through a downturn, a narrow gap between buying and selling prices, and enough daily trading for an orderly exit. State what compensates for the added risk. Size alone earns no pass.
 
+Example: a $16 billion company with $9 million of quarterly sales and an $851 million loss over 9 months passes the size filter and fails the cash test, so it stops here.
+
 ## 2. Business and competitors
 
 Explain in 2 sentences how the company earns money, why customers choose it and what could make them leave. Name the strongest rival, the largest dependence on a customer or supplier, and the numbers that show whether its advantage is improving. Distinguish signed sales, cancelable orders, forecasts and promotion.
+
+Example: Micron sells memory chips; customers choose it for high-bandwidth memory supply from outside Korea and China, and leave when SK hynix or Samsung undercut it. Numbers that show the edge: share of the high-bandwidth memory market and gross margin against those 2 rivals, each quarter.
 
 ## 3. Financial health
 
@@ -50,13 +56,46 @@ For a typical profitable company, keep net debt below 3 times earnings before in
 
 Low cash flow during expansion can pass only with evidence of adequate funding and returns on earlier spending above the cost of financing. When maintenance and growth spending are hard to separate, show both a conservative and a favorable estimate. Do not simply add back all investment.
 
+Example: $20 billion of debt, $5 billion of cash and $6 billion of EBITDA give net debt ÷ EBITDA of 2.5, under the 3 warning level on that test alone.
+
+### Cyclical businesses
+
+Today's sales and today's margins can both be at a peak at once, so neither is used as the central case. Central case: mid-cycle sales (the average over the last full boom and slump, adjusted for unit growth and for the trend in price per unit, since more units at falling prices can mean flat sales) times the average margin over that same cycle. Downside: the last downturn's sales and margin together. Upside only may assume a lasting improvement, such as AI memory demand, until it has shown up in a full cycle. For a business recently split from a parent, use the parent's segment figures for the earlier years, adjusted for the costs of standing alone.
+
+### Reliable accounts
+
+No price makes up for accounts that cannot be trusted. Mark the step unresolved, which blocks a purchase, on any of the first 4 findings; investigate the others before passing.
+
+| Finding | Decision |
+|---|---|
+| Required financial filing overdue | Block purchases until filed |
+| Unresolved material weakness in financial controls | Block purchases |
+| Financial statements declared unreliable or restated | Block purchases |
+| Serious doubt about staying in business | Block purchases |
+| Government investigation into financial reporting or disclosures | Block purchases |
+| Government investigation into anything else | Assess relevance and the possible financial damage |
+| Auditor resignation or dismissal | Investigate the circumstances |
+| CEO or CFO departure | Investigate the circumstances |
+
+The block lifts when the company's own filing says the weakness is fixed and tested, not when the stock recovers.
+
 ## 4. What is the most you would pay?
 
 Compare the company with 2–3 close rivals, its industry, its own history and the broad index on the same dates and accounting basis where possible. Label differences. Use growth in earnings per share, never sales growth, for the price-to-earnings-to-growth ratio (PEG). No fixed PEG cutoff decides a purchase. A market leader still needs to earn its premium.
 
 Write a downside, central and upside case over the same holding period. Specify sales, margins, reinvestment, debt and likely shares outstanding. Remove unusual gains and costs consistently. Use an appropriate measure from step 3. Explain the final price multiple for each case. Do not automatically assign the index average or the company’s old high.
 
-Set a required annual return against the diversified alternative before judging the price. Discount the central case’s ending share value and interim cash distributions back to today at that rate. That is the maximum entry price before any extra discount for uncertainty. Require a larger discount for less reliable estimates. Record the dollar downside at the proposed size. If only the optimistic case works, wait.
+Set a required annual return against the diversified alternative before judging the price:
+
+| Business | Required annual return |
+|---|---:|
+| Established, profitable | 10% |
+| Cyclical, or fast-growing and profitable | 15% |
+| Unprofitable or early-stage | 20% |
+
+These are standards for risking money, not predicted returns. Review them each December and whenever the 10-year Treasury yield moves more than 1 point (5.02% on December 22, 2026). Discount the central case’s ending share value and interim cash distributions back to today at that rate. That is the maximum entry price before any extra discount for uncertainty. Require a larger discount only for less reliable estimates; never charge the same risk twice through both a higher rate and an extra discount. Record the dollar downside at the proposed size. If only the optimistic case works, wait.
+
+Example: a central case of $100 a share in 5 years, with no dividends, is worth $62 today at 10%, $50 at 15% and $40 at 20%.
 
 ### Analyst and price checks
 
@@ -73,13 +112,29 @@ Set a dollar loss budget. Divide it by the assumed fraction lost in a credible b
 
 Keep new individual-stock positions below 5% and total exposure to 1 company at or below 10%, counting shares held through funds across the relevant accounts. Count bonds and cash held for investment. Exclude emergency cash and money committed to bills or withdrawals from the portfolio total. Separately add up companies that depend on the same customers or spending cycle. Check the effect of a shared setback. For a broad fund, apply company limits to the stocks inside it. A government bill fund used to hold reserves does not count as an individual company.
 
+| Exposure | Limit |
+|---|---:|
+| 1 stock, first purchase | Under 5% |
+| 1 stock, total | 10% |
+| Companies that depend on AI infrastructure spending | 30% |
+| Short-term trading account | 10% |
+| Speculative businesses (step 3 early-stage row) | 5% |
+
+Limits overlap. Companies that sell AI hardware, memory, networking, power and cooling, and the cloud companies that buy it, all count as AI-dependent: a spending slowdown lowers the buyers' stock prices along with the sellers', so the buyers are no hedge. Report shared exposure 2 ways, as a share of invested stocks and as a share of total investment capital, because cash on the side hides concentration; the cap applies to the invested-stocks figure. Compute both before and after every proposed purchase. Apply the same 2-way check to other shared risks when they appear: interest rates, consumer spending, oil, cryptocurrency.
+
+Example: $3,000 of AI-dependent stocks in $10,000 of invested stocks is 30%, at the cap; in $40,000 of total investment capital it is 7.5%. Both are shown; the first decides.
+
 ## 6. What would change your mind?
 
 Record 2 measurable reasons to sell or reduce, a date to review and the next filing or event. Revisit after each earnings release. Pause additions if the thesis weakens, reporting becomes unreliable or the position is too large. Review a breached cap promptly, including the tax cost of trimming. A price drop alone is no reason to add.
 
+Example: a report says sell if a quarterly filing shows weak accounting checks. The filing does. The Changes table records "Step 6 check: triggered" with the date, and the decision is made on the rule as written, not re-argued because the business still looks good.
+
 ## 7. Purchase and record
 
 Check settled cash, account and tax treatment, fees, bid and ask, order type, price ceiling, position size and planned dates. Use a limit order for individual shares. For a diversified liquid fund, a scheduled dollar purchase can be acceptable if the broker’s execution method and lack of a price ceiling are understood. Never substitute borrowed money. Log the reason, size, date, price, review date and exit conditions. Record deposits separately from performance.
+
+Example: a limit order at or below the step 4 maximum entry price, and the same day a Changes line in the report with reason, size, price, review date and the step 6 triggers.
 
 ## Investing in stages and taking gains
 

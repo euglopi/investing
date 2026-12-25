@@ -9,7 +9,8 @@ Last updated: 2026-12-25
 - **Separate money.** Trade from a fixed trading account, kept apart from long-term holdings. A sensible cap is 10% of your investable money (a judgment call, not a sourced rule).
 - **Risk 1% per trade.** Size for a planned loss of 1% of the trading account at the stop. A price gap or poor fill can cost more.
 - **Write the plan first.** Entry, stop, target and what would prove the trade wrong are set before you buy, while you are thinking clearly and before money and emotion get involved.
-- **Log every trade** in the [trade log](trade-log.md).
+- **Log every trade** in the [trade log](trade-log.md), on the day of the entry.
+- **Paper first.** The first 20 trades under these rules are paper trades (planned, logged and closed as if real, with no money). Real money follows only if, after 20, the log shows: average win ÷ average loss, share of winning trades, largest run of losses, result against holding SPY over the same days, and whether every entry and exit followed the rules. 20 trades show whether the rules can be followed, not that the edge is real; keep measuring after real money starts.
 
 ## Where ideas come from
 
