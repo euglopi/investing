@@ -36,7 +36,7 @@ Last updated: 2026-12-25
 
 ## Report standard
 
-- In strongest-candidate tables, show the company name and ticker in Stock, then Industry. Show the dated close, the peak area in dollars with its dates, and how far the close is below it. Explain the [20-day average](stock-buy-checklist.md#analyst-and-price-checks) once.
+- In strongest-candidate tables, use Stock (company name and ticker), Industry and Upside (%) as the first 3 columns, in that order. Measure upside from the dated close to the average analyst target. Show the close, the peak area in dollars with its dates, and how far the close is below it. Explain the [20-day average](stock-buy-checklist.md#analyst-and-price-checks) once.
 
 - Every stock report follows [theses/_template.md](theses/_template.md): status, verdict, key unknown, confidence; sections 0–7 in checklist order, each headed with its result; catalysts; short-term call; changes; sources. No checklist table: pass criteria live only in the [Stock Buy Checklist](stock-buy-checklist.md).
 - Say everything once. No number, point or meaning appears twice in a report. Simple and concise wins: fewest words, tables over prose.
