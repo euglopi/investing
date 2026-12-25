@@ -2,8 +2,8 @@
 
 Last updated: 2026-12-25
 
-**Status:** Watchlist. The $870 high sets a $348 review level.
-**Verdict:** The $450 business limit is too high for the current analyst screen. Verify whether AI usage offsets lost seats and cloud investment.
+**Status:** Starter, at $450 or less (Codex: Watchlist at $400). The $870 high is shown for ranking only.
+**Verdict:** The $450 business limit is within the current analyst screen. Verify whether AI usage offsets lost seats and cloud investment.
 **Key unknown:** How much of its cloud growth and signed backlog depends on OpenAI, and whether OpenAI can keep paying.
 **Confidence:** Medium.
 **Market (Dec 24, 2026):** 10-year Treasury 5.04%; S&P 500 P/E 16.9 on next year's expected earnings (FactSet, Dec 18), about 24 on past earnings.
@@ -164,6 +164,7 @@ The stock has already bounced 11% from its Dec 16 close of $422, and the next co
 | 2026-12-25 | Starter candidate → Starter, maximum $480. Price $467 (from $450); added OpenAI's share of sales, 3-year cases, Pershing's holding and the latest filings. |
 | 2026-12-25 | Codex's challenge: Watchlist at $400. Lead: Starter at $450. Fixed the Azure-margin wording and the forward P/E. |
 | 2026-12-25 | The $348 analyst test overrides the $450 business limit. Watchlist. |
+| 2026-12-25 | The 2.5× analyst-high test no longer applies to established companies; back to the lead's Starter at $450. Not in the current 12-stock example. |
 
 ## Sources
 

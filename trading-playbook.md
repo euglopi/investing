@@ -10,7 +10,7 @@ Last updated: 2026-12-25
 - **Risk 1% per trade.** Size for a planned loss of 1% of the trading account at the stop. A price gap or poor fill can cost more.
 - **Write the plan first.** Entry, stop, target and what would prove the trade wrong are set before you buy, while you are thinking clearly and before money and emotion get involved.
 - **Log every trade** in the [trade log](trade-log.md), on the day of the entry.
-- **Paper first.** The first 20 trades under these rules are paper trades (planned, logged and closed as if real, with no money). Real money follows only if, after 20, the log shows: average win ÷ average loss, share of winning trades, largest run of losses, result against holding SPY over the same days, and whether every entry and exit followed the rules. 20 trades show whether the rules can be followed, not that the edge is real; keep measuring after real money starts.
+- **Event trades are real trades under these rules.** News- and calendar-driven trades (year-end tax-loss rebounds, conference headlines) use at most 3% of funded capital, inside the 10% trading cap and never added to it, with the 1% planned loss per trade and every rule below. Log each one the day it opens with its costs and the S&P 500 and sector over the same dates; names below the $10B size floor or thinly traded are observation only. After every 20 closed trades, read the log: average win ÷ average loss, share of winning trades, largest run of losses, result against holding SPY over the same days, and whether every entry and exit followed the rules.
 
 ## Where ideas come from
 

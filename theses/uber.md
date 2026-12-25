@@ -2,8 +2,8 @@
 
 Last updated: 2026-12-25
 
-**Status:** Starter, at $59 or less
-**Verdict:** Codex's challenge (Dec 25) cut it to Watchlist at $49; the lead set Starter at $59, see Checklist review. A small first buy at $59 or less: profit and cash are growing fast and the price already assumes robotaxis hurt, but the margin of safety is thin.
+**Status:** Starter. First lot (up to a quarter of the position) at $63 or less, the first-lot price; the rest at $59 or less
+**Verdict:** Codex's challenge (Dec 25) cut it to Watchlist at $49; the lead set Starter at $59, see Checklist review. A small first buy at $63 or less: profit and cash are growing fast and the price already assumes robotaxis hurt, but the margin of safety is thin.
 **Key unknown:** Whether Waymo and Tesla run their robotaxis through Uber's app or take riders away from it.
 **Confidence:** Low.
 **Market (Dec 24, 2026):** 10-year Treasury 5.04%; S&P 500 P/E 16.9 forward, about 24 trailing (Dec 18).
@@ -67,7 +67,7 @@ $126B market cap (Dec 24, 2026).
 
 ## 4. Valuation — Pass, narrowly
 
-- **Holding period, required return, case assumptions and maximum entry price:** 3 years (to end-2029), 15% a year, no dividend. Profit means adjusted profit per share: Uber's measure that leaves out investment gains and losses, legal charges and restructuring but still counts stock pay. Analysts expect $3.38 for 2026 and $4.39 for 2027. **Maximum entry price: $59** (15x the central $6 of 2029 profit, discounted 15% a year; at 16x it would be $63, which the first draft used). Codex would set $49, using $5 of 2029 profit.
+- **Holding period, required return, case assumptions and maximum entry price:** 3 years (to end-2029), 15% a year, no dividend. Profit means adjusted profit per share: Uber's measure that leaves out investment gains and losses, legal charges and restructuring but still counts stock pay. Analysts expect $3.38 for 2026 and $4.39 for 2027. **Maximum entry price: $59** (15x the central $6 of 2029 profit, discounted 15% a year). **First-lot price: $63** (the central case's own 16x, discounted 15% a year, no extra discount). Codex would set $49, using $5 of 2029 profit.
   - **Downside:** Waymo and Tesla take U.S. riders after 2027, Uber cuts its fees, bookings growth drops to single digits and 2029 profit is about $3.50.
   - **Central:** bookings grow by low to mid teens, most robotaxi owners keep using Uber for at least part of their rides, Delivery Hero adds sales outside the U.S., buybacks hold shares near 2B or fewer, debt stays under 3 times EBITDA, and 2029 profit is about $6 (17% a year after 2027).
   - **Upside:** Uber becomes the main app for robotaxi fleets and profit grows 30% a year, to about $7.40.
@@ -115,7 +115,7 @@ Review after Q4 results.
 
 ## 7. Mechanics and purchase conditions
 
-At or below $59, verify deal funding first. Hold lots 3 and 4 unless fourth-quarter free cash flow excluding the benefit from building insurance reserves rises year over year. If the comparison is unavailable, wait. Follow the [portfolio example](../portfolio-example.md) for sizing and timing. No order is implied.
+First lot at or below $63; later lots at or below $59. Verify deal funding first. Hold lots 3 and 4 unless fourth-quarter free cash flow excluding the benefit from building insurance reserves rises year over year. If the comparison is unavailable, wait. Follow the [portfolio example](../portfolio-example.md) for sizing and timing. No order is implied.
 
 ## Catalysts
 
@@ -141,6 +141,7 @@ No near-term event to trade around.
 |---|---|
 | 2026-12-25 | Created. Starter at $63 or less; needs the other assistant's challenge before any buy. |
 | 2026-12-25 | Codex's challenge: Watchlist at $49. Lead: Starter at $59 (15x). Net debt after Delivery Hero corrected to about 3x. |
+| 2026-12-25 | First-lot price $63 added under the first-lot rule; the Dec 24 close of $61.67 is below it. The 2.5× analyst-high test no longer applies to established companies. |
 
 ## Sources
 

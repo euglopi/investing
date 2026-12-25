@@ -169,7 +169,7 @@ S&P expects cash spending to exceed cash coming in until 2030 (Jun 2026).
 
 ## 5. Position size — Watchlist: none yet
 
-- **If bought:** speculative (losses), so it shares the 5% limit for all unprofitable stocks; size it for the 72% downside. Index funds that add it count toward that.
+- **If bought:** speculative (losses), so it shares the 10% combined speculative limit, with 3.5% maximum per company; size it for the 72% downside. Index funds that add it count toward that.
 - **AI-dependent?** Yes. About half of sales come from AI, including rented data center computing, so it counts toward the 30% cap with chip, memory, networking, power and cooling stocks.
 - **Control:** Musk held about 82% of the votes at the IPO, so other owners cannot outvote him. His largest stock awards depend on market value targets plus a Mars colony or computers in space.
 - **Shared risk:** Tesla deals and a shared chip-factory project tie it to Musk's other companies.

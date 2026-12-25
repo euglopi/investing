@@ -107,17 +107,21 @@ Example: a central case of $100 a share in 5 years, with no dividends, is worth 
 
 Use the official regular close and date. Compare Robinhood with at least 1 independent compilation when available. Record the provider, update date or retrieval date, forecast horizon, Buy, Hold and Sell counts, Buy share, average target, median and range where available. Show the target count separately if known. Combine Strong Buy with Buy and Strong Sell with Sell. Explain providers’ other definitions. Never add overlapping panels together. Keep a target with an unknown horizon separate from confirmed 12-month estimates.
 
-For [early next-wave stocks](#early-next-wave-stocks), analyst targets and ratings are context only. Use the breakthrough test below instead of both analyst cutoffs. For all other investments, apply these rules.
+For [early next-wave stocks](#early-next-wave-stocks), mean targets and ratings are context only. Use the breakthrough test below alongside the 2.5× analyst-high test. For all other investments, apply these rules.
 
 - Require at least 30% upside to the mean 12-month target at both the latest regular close and the proposed purchase price. Check before each new purchase or addition. Use unrounded figures. Without a reliable mean, leave the idea off the buy list. Falling below 30% alone does not trigger a sale.
-- For stocks, require a credible 12-month high target of at least 2.5× the share price. Show the multiple at the latest close and planned entry. Below 2.5×, document an unusual advantage, exceptional value or strategic fit and what would disprove it. Only this test can be waived.
-- Use the lowest applicable ceiling (business value, mean ÷ 1.30, high ÷ 2.5). Round down to cents. An unsupported high cannot qualify a stock.
+- The 2.5× credible-high test applies to [early next-wave stocks](#early-next-wave-stocks) only (their step 5). Established companies are judged on the 30% mean and the business value; their 12-month highs are shown at the latest close and planned entry for ranking, never as a gate.
+- The ceiling for a full position is the lower of the business value and mean ÷ 1.30 (early next-wave stocks instead use business value, high ÷ 2.5 and the breakthrough test). Round down to cents. An unsupported high cannot qualify a stock.
 - Use S&P Global on Stock Analysis for stocks and the TipRanks holdings-based estimate for thematic ETFs. Link the exact forecasts, give dates and check coverage. Use the [12-month column format](CLAUDE.md#report-standard) from the first screen. Flag 3×, 4× and 5× cases. Check who issued the high, when, the time frame, assumptions and downside. Mark missing evidence.
 - Give credible highs extra weight in research rankings. Give more weight when a leader or company has delivered 2 relevant breakthroughs and has a durable advantage rivals struggle to copy. Show the evidence, weight and effect on rank. Give unreliable highs no weight. Keep the mean, downside and buy limits separate.
 - Upside to target = (target ÷ price − 1) × 100%. Discount to target = (1 − price ÷ target) × 100%. A $75 price and $100 target give 33.3% upside and a 25% discount.
 - Report the year-to-date price change from the previous year-end close, the year’s high and low with dates, and the drop from the high. Define the prior high area as the highest mean of 20 consecutive trading closes entirely within the year. Give the dates and the gap to it. Use prices adjusted for splits and the same listing and currency. Show unavailable for an incomplete window. Negative discounts mean the price is above the reference.
 - Check rating changes, cuts to estimates, how old the targets are, disagreement, coverage and material news since the estimates. Keep ratings separate from payoff. Screen for both broad support and potential upside, then check the downside independently. A former high or a price target does not protect against loss.
 - For widely followed investors, use [Tracking Investor Trades](tracking-investor-trades.md). Compare entry prices where supported and ask what changed since the trade. Do not count publicity as a second source of evidence.
+
+### Sentiment and catalysts
+
+Every report and review carries a dated check beside the fundamentals: the event, its source and confirmed time, what the market expects, the stock's move against its sector and the market, volume against a baseline adjusted for short sessions, independent evidence, positioning when available, and what would refute the idea. Study year-end tax-loss rebounds and pre-conference surprises (for example CES, whose dates are confirmed on its site each year) this way. Price and volume cannot identify tax sellers; no seasonal edge, automatic entry or blanket exit date is assumed. Company event times are verified before any entry or exit.
 
 ### Early next-wave stocks
 
@@ -145,7 +149,8 @@ Keep new individual-stock positions below 5% and total exposure to 1 company at 
 | 1 stock, total | 10% |
 | Companies that depend on AI infrastructure spending | 30% |
 | Short-term trading account | 10% |
-| Speculative businesses (step 3 early-stage row) | 5% |
+| Speculative businesses (step 3 early-stage row), counting Next Wave holdings, any regular stock carrying a speculative tag and earlier experiments | 10% |
+| 1 speculative stock | 3.5% |
 
 With every set of picks, show sector and industry weights as shares of invested money and total capital, including experimental holdings. Count funds by holding where known and flag gaps. Label the businesses in each sector and show its AI infrastructure amount. Reconcile AI exposure across regular stocks, Next Wave, funds and earlier experiments. Count each dollar once. Show other shared risks separately.
 

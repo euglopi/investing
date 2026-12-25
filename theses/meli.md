@@ -2,7 +2,7 @@
 
 Last updated: 2026-12-25
 
-**Status:** Watchlist, revisit at $1,080 or after the Feb 23, 2027 results
+**Status:** Starter. First lot (up to a quarter of the position) at $1,795 or less, the first-lot price; the rest at $1,335 or less, and only after the Feb 23, 2027 results show at least a 7% operating margin with loan-loss charges growing no faster than the loan book
 **Verdict:** Latin America's leading online store and payments app at a fair price, but profit margins have fallen for a year and it lends its own money; Codex's challenge (Dec 25) cut the first draft's Starter, see Checklist review.
 **Key unknown:** Whether operating margin recovers from 6.3% in 2027.
 **Confidence:** Low.
@@ -88,9 +88,9 @@ $78B market cap (Dec 24, 2026).
 
 EBITDA is earnings before interest, taxes and wear on equipment.
 
-## 4. Valuation — Pass only at $1,525 or less
+## 4. Valuation — First-lot value $1,795; later-lot ceiling $1,335
 
-- **Holding period, required return, case assumptions and maximum entry price:** 5 years (to end-2031), 15% a year, 50.7 million shares, from 2026 sales of $41.8B (analyst estimate). The first draft's maximum entry price was the central case in today's money, less 15% because margins are falling and estimates are being cut: $1,525. After Codex's challenge the watch price is **$1,335**: the same arithmetic at a 7% net margin (1,795 × 7 ÷ 8 × 0.85), between the draft's 8% and Codex's 6%.
+- **Holding period, required return, case assumptions and maximum entry price:** 5 years (to end-2031), 15% a year, 50.7 million shares, from 2026 sales of $41.8B (analyst estimate). The first draft's maximum entry price was the central case in today's money, less 15% because margins are falling and estimates are being cut: $1,525. After Codex's challenge the maximum entry price is **$1,335**: the same arithmetic at a 7% net margin (1,795 × 7 ÷ 8 × 0.85), between the draft's 8% and Codex's 6%. **First-lot price: $1,795**, the central case at 15% with no haircut; the margin recovery it assumes is this report's key unknown, which is why only a first lot is allowed before the Feb 23 results.
 
 | Case | P/E | Price today's case supports | vs. today |
 |---|---|---|---|
@@ -144,7 +144,7 @@ Review with each earnings report. Add only if margin is rising year over year.
 
 ## 7. Mechanics and purchase conditions
 
-Both conditions must pass before buying. The price meets the [analyst limits](../stock-buy-checklist.md#analyst-and-price-checks) ($1,080 with the current $2,700 high), is at or below the $1,335 business ceiling and the next results show at least 7% operating margin with loan-loss charges growing no faster than the loan book. A reporting date alone only reopens the review. Follow the [portfolio example](../portfolio-example.md) for sizing and timing. No order is implied.
+A first lot must pass every applicable check, including the first-lot price and the 30% mean test (39% at the Dec 24 close). The current mean limits purchases to $1,638.46. Lots after the first need all of: the price at or below the $1,335 business ceiling and the [analyst mean limit](../stock-buy-checklist.md#analyst-and-price-checks), and the next results showing at least 7% operating margin with loan-loss charges growing no faster than the loan book. A reporting date alone only reopens the review. Follow the [portfolio example](../portfolio-example.md) for sizing and timing. No order is implied.
 
 ## Catalysts
 
@@ -168,6 +168,7 @@ The stock rose 6 days in a row to Dec 23 on light volume, and nothing is due bef
 | 2026-12-25 | Created as Starter at $1,525. |
 | 2026-12-25 | Codex's challenge: Watchlist at $1,140. Lead: Watchlist at $1,335, revisit after Feb 23 results. |
 | 2026-12-25 | The $1,080 analyst test overrides the $1,335 business limit. Watchlist. |
+| 2026-12-25 | The 2.5× analyst-high test no longer applies to established companies; first-lot price $1,795 added. Starter for a first lot; later lots wait for the Feb 23 results. |
 
 ## Sources
 

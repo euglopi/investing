@@ -10,7 +10,7 @@ Forward figures use S&P Global’s average 12-month price target and the range o
 
 Trailing values use Robinhood’s split-adjusted regular sessions over the 12 months ending Dec 24, 2026. Read each percentage as (latest close ÷ reference − 1) × 100. References are the lowest trade, mean daily close and highest trade across 251 sessions. SpaceX uses 136 sessions since its June 12 listing, excluding pre-listing placeholders.
 
-TipRanks uses 12-month targets issued within 3 months. Robinhood horizons and individual issue dates may be unknown. The 2.5× test needs a supported 12-month high. Neither endpoint automatically qualifies. Verified holders are dated disclosures checked for later sales through Dec 25, 2026. Unless marked otherwise, holdings are as of Sep 30 and changes compare June and September share counts. Reports can lag. Fund stakes belong to the fund. A blank means no confirmed match in the sources checked. Alphabet Class C (GOOG) is shown separately from Class A (GOOGL).
+TipRanks uses 12-month targets issued within 3 months. Robinhood horizons and individual issue dates may be unknown. The 2.5× test applies to early next-wave stocks; for established companies the high is shown for ranking only. Neither endpoint automatically qualifies. Verified holders are dated disclosures checked for later sales through Dec 25, 2026. Unless marked otherwise, holdings are as of Sep 30 and changes compare June and September share counts. Reports can lag. Fund stakes belong to the fund. A blank means no confirmed match in the sources checked. Alphabet Class C (GOOG) is shown separately from Class A (GOOGL).
 
 Quarterly changes use [Appaloosa’s June filing](https://www.sec.gov/Archives/edgar/data/1656456/000165645626000003/xslForm13F_X02/Form13FInfoTable.xml), [Altimeter’s June filing](https://www.sec.gov/Archives/edgar/data/1541617/000154161726000008/xslForm13F_X02/2026altimeterq2.xml) and [Duquesne’s June filing](https://www.sec.gov/Archives/edgar/data/1536411/000153641126000006/form13f_20260630.xml). A Musk trust reported a gift of SpaceX shares and retained a stake. Review prices reopen research. No entry is planned. See [forecasts and peak areas](#forecasts-and-peak-areas) for sources.
 
@@ -31,8 +31,8 @@ Quarterly changes use [Appaloosa’s June filing](https://www.sec.gov/Archives/e
 | **Total (12)** | | | | | | **68%** | | |
 
 - [Tesla](theses/tsla.md) is a conditional regular target based on vehicles and storage. Its [Q3 results](https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf#page=7) show why driverless operations need to prove themselves. The $160 business limit is stricter than either analyst cutoff. No waiver applies.
-- [Alphabet](theses/googl.md) is the sole proposed high-target exception. Its own chips, distribution and outside customers could reinforce one another. Withdraw the exception if Google Cloud operating margin stays below 20% for 2 consecutive quarters or outside TPU adoption can no longer be verified. Without it, the review price is $200.
-- [Uber](theses/uber.md) would clear the arithmetic at $59 with a 2.54× high at that price. Pershing’s reported position is dated evidence. No current holding or new purchase is inferred. [MercadoLibre](theses/meli.md) needs $1,080 with a 2.50× high at that price. [TSMC](theses/tsm.md) would clear all 3 high estimates at $230.
+- [Alphabet](theses/googl.md)'s business ceiling is $264. No analyst-high exception is needed.
+- [Uber](theses/uber.md) clears its first-lot price ($63) at the Dec 24 close of $61.67; the rest of the position needs $59. Pershing’s reported position is dated evidence. No current holding or new purchase is inferred. [MercadoLibre](theses/meli.md) clears its first-lot price ($1,795) at $1,529.80; later lots need $1,335 and the Feb 23 results. [TSMC](theses/tsm.md) needs $230, its business value.
 - Kratos, Cameco and First Solar account for 21% of capital. Their individual reports and business valuations remain open. Keep those targets in cash until complete.
 
 ## Next Wave breakouts
@@ -52,9 +52,9 @@ Biotech gets 55% of this research budget. Beam and CRISPR compete for some of th
 
 ## Buy now and watchlist
 
-No new purchase is cleared. The illustrative budget is 68% regular targets, 10% earmarked for Next Wave, 15% dip reserve, 7% unassigned and 0% funds, totaling 100%. Keep any unused amount in cash. [Compare funds](theses/next-wave-sleeve.md#comparing-25-next-wave-funds) for diversification.
+No new purchase is cleared. First lots are allowed where a report's first-lot price is at or above the close (see each report). The illustrative budget is 68% regular targets, 10% earmarked for Next Wave, 15% dip reserve, 7% unassigned and 0% funds, totaling 100%. Keep any unused amount in cash. [Compare funds](theses/next-wave-sleeve.md#comparing-25-next-wave-funds) for diversification.
 
-The 10% is a proposed cash allocation for future investments. The [5% speculative limit](stock-buy-checklist.md#5-how-much-can-you-afford-to-be-wrong-about) applies across groups, including earlier experiments. With 2.5% earmarked for SpaceX, set aside at most 2% for initial Next Wave exposure subject to actual headroom. The other 8% stays in cash unless risk falls or the limit is expressly changed. No relabeling frees up risk capacity.
+The 10% is a proposed cash allocation for future investments. The [10% speculative limit](stock-buy-checklist.md#5-how-much-can-you-afford-to-be-wrong-about) applies across groups, including earlier experiments, with 3.5% for any 1 speculative stock. With 2.5% earmarked for SpaceX and about 0.4% in CoreWeave, about 7.1% of total capital, or 71% of the Next Wave budget, can be deployed; the rest stays in cash unless risk falls or the limit is expressly changed. No relabeling frees up risk capacity.
 
 [SpaceX](theses/spcx.md) belongs in regular research because satellite internet earns substantial operating profit today. Apply both regular price checks. Retain the speculative risk tag until equipment spending pays off. The $124 review price requires fresh evidence on contract renewals and cash flow. Its modeled 2029 success case of 2.96× the close is separate from the analyst high.
 
@@ -79,7 +79,7 @@ AI infrastructure is a shared risk inside several sectors. Columns below use the
 
 ### AI exposure across groups
 
-SpaceX, Alphabet, TSM, ASML and Vertiv total 18% of new capital, or 26.47% of regular targets. Count Oklo conservatively for data center power. IonQ sells quantum systems and services, so track it separately unless sales depend on data center spending. If all targets eventually qualify, AI infrastructure would be 19.5% of new capital and 25% of the 78% invested. The fully invested illustration exceeds the current speculative limit. Recheck the 30% AI cap after each lot with actual holdings and no credit for future buys.
+SpaceX, Alphabet, TSM, ASML and Vertiv total 18% of new capital, or 26.47% of regular targets. Count Oklo conservatively for data center power. IonQ sells quantum systems and services, so track it separately unless sales depend on data center spending. If all targets eventually qualify, AI infrastructure would be 19.5% of new capital and 25% of the 78% invested. Under the 10% speculative limit about 2.9% of total capital stays in cash, so 75.1% rather than 78% is invested; recompute AI exposure from the chosen holdings and existing investments. Recheck the 30% AI cap after each lot with actual holdings and no credit for future buys.
 
 Tesla and Uber share a driverless-transport risk. They can move in opposite directions if fleets bypass ride apps. They do not supply AI infrastructure in this example. Track the common leadership exposure to Tesla and SpaceX separately. It amounts to 7.5% of planned capital. Energy sensitivity across uranium, oil and solar represents 20% of capital. Test the effect of AI-related power demand weakening before adding those names.
 
@@ -90,7 +90,7 @@ Tickers link to S&P Global forecasts. TipRanks links open the third source. Pric
 | Stock | Close | 12-month mean | 12-month high target | Vs. trailing 12-month low / avg. / high | Review price | 12-month high at review | Peak area | Dates | Below peak |
 |---|---:|---:|---:|---:|---:|---:|---:|---|---:|
 | [UBER](https://stockanalysis.com/stocks/uber/forecast/) · [TipRanks](https://www.tipranks.com/stocks/uber/forecast) | $61.67 | $94.67 | 1.93–2.43× | +9.9% / −15.1% / −30.1% | $59 | 2.02–2.54× | $83.50 | 01-02 to 01-30 | 26.1% |
-| [MELI](https://stockanalysis.com/stocks/meli/forecast/) · [TipRanks](https://www.tipranks.com/stocks/meli/forecast) | $1,529.80 | $2,130 | 1.63–1.76× | +14.7% / −14.0% / −34.7% | $1,080 | 2.31–2.50× | $2,151.44 | 01-05 to 02-02 | 28.9% |
+| [MELI](https://stockanalysis.com/stocks/meli/forecast/) · [TipRanks](https://www.tipranks.com/stocks/meli/forecast) | $1,529.80 | $2,130 | 1.63–1.76× | +14.7% / −14.0% / −34.7% | $1,335 | 1.87–2.02× | $2,151.44 | 01-05 to 02-02 | 28.9% |
 | [SPCX](https://stockanalysis.com/stocks/spcx/forecast/) · [TipRanks](https://www.tipranks.com/stocks/spcx/forecast) | $155.15 | $254.10 | 5.16× | +48.0% / +7.7% / −31.2% (since IPO) | $124 | 6.45× | $162.65 | 06-12 to 07-13 | 4.6% |
 | [GOOGL](https://stockanalysis.com/stocks/googl/forecast/) · [TipRanks](https://www.tipranks.com/stocks/googl/forecast) | $292.91 | $391.76 | 1.67–1.71× | +13.1% / −11.5% / −28.3% | $264 | 1.86–1.89× | $391.37 | 04-30 to 05-28 | 25.2% |
 | [TSM](https://stockanalysis.com/stocks/tsm/forecast/) · [TipRanks](https://www.tipranks.com/stocks/tsm/forecast) | $348.11 | $592.09 | 1.92–2.87× | +16.6% / −10.7% / −28.6% | $230 | 2.91–4.35× | $453.97 | 09-17 to 10-14 | 23.3% |

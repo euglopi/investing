@@ -11,20 +11,20 @@ Read the [shared investing rules](CLAUDE.md) first. The [agent entry point](AGEN
 This list is the only watchlist. These are dated research notes. Check the date inside each note before using its conclusion. New and refreshed reports follow the [template](theses/_template.md), including analyst comparisons and the highest 20-session average.
 
 - Conditional starters. Historical verdicts below require the current [upside screen](stock-buy-checklist.md#analyst-and-price-checks) and a fresh review.
-  - [Uber (UBER)](theses/uber.md): starter at $59 or less (Codex: watchlist at $49). Record free cash flow, 14 to 15x forward earnings; robotaxi risk.
+  - [Uber (UBER)](theses/uber.md): starter, first lot at $63 or less, rest at $59 or less (Codex: watchlist at $49). Record free cash flow, 14 to 15x forward earnings; robotaxi risk.
+  - [MercadoLibre (MELI)](theses/meli.md): starter, first lot at $1,795 or less; later lots at $1,335 or less after the Feb 23 results show margins and loan losses holding.
+  - [Microsoft (MSFT)](theses/msft.md): starter at $450 or less (Codex: watchlist at $400). Not in the current 12-stock example.
 - Watchlist, conditional on operating and price tests:
-  - [Microsoft (MSFT)](theses/msft.md) · The $870 high implies a $348 review level. The earlier $450 starter no longer qualifies.
-  - [Autodesk (ADSK)](theses/adsk.md) · The $370 high implies a $148 review level. Check renewals and cash per share.
+  - [Autodesk (ADSK)](theses/adsk.md) · Watchlist, recheck at $236. Check renewals and cash per share.
   - [Brookfield Corporation (BN)](theses/bn.md) · Watchlist. Value recurring cash at the parent and check debt guarantees before counting asset sales.
   - [S&P Global (SPGI)](theses/spgi.md) · Watchlist. Index fees help finance investment. Test credit issuance and data retention after the split.
   - [Intuitive Surgical (ISRG)](theses/isrg.md) · Watchlist. Procedure growth supports recurring tool sales. Test placement costs and hospital budgets.
   - [Eli Lilly (LLY)](theses/lly.md) · Watchlist. Growth already generates cash. Value drug sales without assuming faster AI discovery.
   - [Visa (V)](theses/v.md) · Watchlist. Network economics diversify hardware risk. Require a better entry.
   - [CRISPR Therapeutics (CRSP)](theses/crsp.md) · Watchlist. Compare paid treatments, partner profit and cash needs.
-  - [MercadoLibre (MELI)](theses/meli.md): the $2,700 high implies a $1,080 review level. Check margins and loan losses.
   - [Netflix (NFLX)](theses/nflx.md) · Experimental holding only. No new allocation.
   - [ICE (ICE)](theses/ice.md): watchlist at $178. Exchange owner, Pershing Square's newest position; debt 3.3x cash earnings.
-  - [Alphabet (GOOGL)](theses/googl.md): watchlist at $264 under the [exception](portfolio-example.md#regular-stock-targets). Search, YouTube, Android, Cloud, Gemini, AI chips and Waymo.
+  - [Alphabet (GOOGL)](theses/googl.md): watchlist at $264. Search, YouTube, Android, Cloud, Gemini, AI chips and Waymo.
   - [Amazon (AMZN)](theses/amzn.md): watchlist at $219. Free cash flow below zero during the AI build-out.
   - [Meta (META)](theses/meta.md): watchlist at $575. AI costs rising faster than sales; selling new stock.
   - [TSMC (TSM)](theses/tsm.md): watchlist at $230. Best chip maker; price needs the AI boom through 2029.

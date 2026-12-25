@@ -2,7 +2,7 @@
 
 Last updated: 2026-12-25
 
-**Status** Watchlist. The $370 analyst high is 1.69× the Dec 24 close of $218.67. Recheck at $148 if that high holds. Confidence in the price model is moderate.
+**Status** Watchlist. Recheck at $236.15, the business ceiling. The $370 analyst high (1.69× the Dec 24 close of $218.67) is shown for ranking only. Confidence in the price model is moderate.
 
 **Key uncertainty** Can smaller teams finish the same work with fewer licenses?
 
@@ -83,6 +83,7 @@ Watch the next quarterly release for the operating test above. Reprice after any
 ## Changes
 
 Dec 25, 2026 · Reassessed funding, investor evidence and the price required by the central case.
+Dec 25, 2026 · The 2.5× analyst-high test no longer applies to established companies; the $148 review level is retired and the $236.15 business ceiling governs.
 
 ## Sources
 
