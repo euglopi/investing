@@ -6,7 +6,7 @@ Last updated: 2026-12-25
 
 **What matters.** The drug is designed to activate near tumors. Earlier fatal toxicity makes safety critical.
 
-**Catalysts.** Jan 23 ASCO GI presentation, with possible earlier abstract release. Reassess registration plans in H1.
+**Catalysts.** Jan 23 ASCO GI oral session from 11:30 a.m. to 12:15 p.m. Central, abstract 22. Watch for earlier publication. Reassess registration plans in H1.
 
 **Market (Dec 24 close):** [US 10-year Treasury](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv) 5.04% on Dec 24. S&P 500 forward P/E 16.9× on [Dec 18](https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826A.pdf#page=1). [SPY](https://robinhood.com/us/en/stocks/SPY/) trailing P/E 22.96× on Dec 24.
 
@@ -21,6 +21,8 @@ Over 20 sessions through Dec 24 the stock moved -7.1%, versus +0.3% for [XBI](ht
 Dec 24 market value $453.45M. 897,306 shares traded in the short session, 0.67× the prior 20-session median after scaling for hours. The daily move was +1.0%. Reported short interest as a share of float was 21.67% at the data snapshot. Neither measure proves investor intent.
 
 ## 2. The advantage depends on execution
+
+The 5× case below requires about 11,860 courses annually at the assumed $50,000 retained per course. At 20% market share, that means a reachable pool of about 59,300 courses each year. [US treatment data](https://www.asco.org/abstracts-presentations/262905) describe competing later-line regimens. They do not establish that this many patients would qualify. Check durability and access before counting earlier treatment or other tumors.
 
 A protective mask is intended to release cancer treatment near the tumor. Existing colorectal treatments have broader evidence. A masked drug has to improve the balance of response and harm enough for oncology centers to switch.
 

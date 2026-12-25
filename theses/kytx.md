@@ -22,11 +22,13 @@ Dec 24 market value $334.44M. 488,410 shares traded in the short session, 0.76×
 
 ## 2. The advantage depends on execution
 
+The [company estimates](https://ir.kyvernatx.com/node/8546/html) 6,000 people with diagnosed stiff person syndrome in the US. The 5× case below requires about 1,700 courses each year at the assumed $300,000 net. That is about 28% of the entire current US pool every year before narrowing for eligibility. Sustainable sales at that level likely require other indications or countries.
+
 A one-time immune reset could displace repeated immune therapy. Specialist centers need safe delivery, patient referrals and reimbursement. The initial pool of eligible patients can shrink faster than new cases arrive.
 
 ## 3. Can the company afford a 6-month delay?
 
-Operations used $117.27M in 9 months. Cash alone gives about 13 months from September at that pace. The [Oxford amendment](https://www.sec.gov/Archives/edgar/data/1994702/000119312526298979/kytx-20260708.htm) ties expanded borrowing terms to drawing a further $15M by Dec 31, 2026. Verify that draw. Of the $150M facility, $25M had been drawn at September, leaving at most $125M before conditions, fees and interest. The last $50M needs lender consent. A delayed clinical result could also delay borrowing. Even without higher spending, $39.2M a quarter for 5 quarters exceeds September liquidity by roughly $25M. Even drawing $75M more would leave about $49M to cover in this stress case. Exclude undrawn funds. Management reported earlier weaknesses fixed by Dec 2025.
+Operations used $117.27M in 9 months. Cash alone gives about 13 months from September at that pace. The [Oxford amendment](https://www.sec.gov/Archives/edgar/data/1994702/000119312526298979/kytx-20260708.htm) ties expanded borrowing terms to drawing a further $15M by Dec 31, 2026. Verify that draw. Of the $150M facility, $25M had been drawn at September, leaving at most $125M before conditions, fees and interest. The last $50M needs lender consent. A delayed clinical result could also delay borrowing. Even without higher spending, $39.2M a quarter for 5 quarters exceeds September liquidity by roughly $25M. Even drawing $75M more would leave about $49M to cover in this stress case. The [company’s funding estimate into 2028](https://ir.kyvernatx.com/static-files/d6259502-db8d-419a-8376-0e9d8d6fce49#page=4) counts available loans. The stress test excludes undrawn funds. Management reported earlier weaknesses fixed by Dec 2025.
 
 The September filing reported effective disclosure controls. This alone cannot clear subsequent events, auditor changes, restatements, disputes or new financing.
 
