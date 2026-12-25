@@ -108,7 +108,7 @@ Duquesne bought back in by Sep 30, 2024 (57,355 ADRs, after none at Jun 30, 2024
 ## 5. Position size — Watchlist: none yet
 
 - **Loss budget, exposure through funds and shared risks:** S&P 500 funds hold none. A blockade or war could cost most of the investment, so size any buy as if it could lose far more than the Downside case.
-- **AI-dependent?** Yes (chip maker). Counts toward the 30% cap with NVDA and CRWV, and depends on the same spending as Nvidia.
+- **AI-dependent?** Yes (chip maker). Shares demand risk with NVDA and CRWV, and depends on the same spending as Nvidia.
 
 ## 6. Exit plan — Revisit triggers
 
@@ -126,7 +126,7 @@ Limit order only, at or below $230.
 | Event | When |
 |---|---|
 | December sales report | Early January 2027 |
-| Q4 results, 2027 sales outlook and spending plan | Mid-January 2027 (date not found; last year Jan 15) |
+| Q4 results, 2027 sales outlook and spending plan | [Jan 14, 2027](https://investor.tsmc.com/english/quarterly-results/2026/q4) |
 | Dividend cutoff date for ADRs (NT$9 per Taiwan share) | Mar 11, 2027 |
 
 ## Short-term (playbook) — No trade

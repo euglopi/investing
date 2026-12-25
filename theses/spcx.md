@@ -170,7 +170,7 @@ S&P expects cash spending to exceed cash coming in until 2030 (Jun 2026).
 ## 5. Position size — Watchlist: none yet
 
 - **If bought:** speculative (losses), so it shares the 10% combined speculative limit, with 3.5% maximum per company; size it for the 72% downside. Index funds that add it count toward that.
-- **AI-dependent?** Yes. About half of sales come from AI, including rented data center computing, so it counts toward the 30% cap with chip, memory, networking, power and cooling stocks.
+- **AI-dependent?** Yes. About half of sales come from AI, including rented data center computing, so it shares demand risk with chip, memory, networking, power and cooling stocks.
 - **Control:** Musk held about 82% of the votes at the IPO, so other owners cannot outvote him. His largest stock awards depend on market value targets plus a Mars colony or computers in space.
 - **Shared risk:** Tesla deals and a shared chip-factory project tie it to Musk's other companies.
 
@@ -196,12 +196,14 @@ Limit orders only, at or below $124.
 | Event | When |
 |---|---|
 | Fed meeting | Jan 26–27, 2027 |
-| Q4 2026 results, then up to 352M shares become sellable | Date not announced; expected about Feb 2027 |
+| Q4 2026 results, then up to 351.9M shares become eligible for sale on the second full trading day after results | Date not announced; expected about Feb 2027 |
 | 176M shares become sellable | Mar 18 and May 17, 2027 |
 | First reflight of Starship's upper stage and refueling test (company target) | Early 2027 |
 | Q1 2027 results, then up to 352M shares | About May 2027 |
 | Musk's about 6.4B shares, plus up to 352M others | Jun 12, 2027 |
-| Last 352M shares | After Q2 2027 results |
+| Up to 176M shares at each scheduled release | Mar 18 and May 17, 2027 |
+| Up to 351.9M other shares and up to 6.4B held by Musk become eligible for sale. No sale is assumed. | Jun 12, 2027 |
+| Last 351.9M shares | Second full trading day after Q2 results |
 
 ## Short-term (playbook) — No trade
 
@@ -216,7 +218,7 @@ The price is flat against its Oct–Dec range after a 31% drop from the high, ho
 ## Sources
 
 - [Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/); [Q3 earnings release](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm); [Q2 10-Q](https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/)
-- [IPO prospectus, Jun 12, 2026](https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/)
+- [IPO prospectus, pp. 259–260](https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm)
 - [All SpaceX filings, including the lease and Tesla 8-Ks](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001181412)
 - [Q3 call transcript (Motley Fool)](https://www.fool.com/earnings/call-transcripts/2026/10/20/spacex-spcx-q3-2026-earnings-call-transcript/)
 - [Google contract (TechCrunch)](https://techcrunch.com/2026/06/05/google-will-pay-spacex-920m-per-month-for-compute/); [Nvidia chip report](https://www.fool.com/investing/2026/12/25/spacex-s-reported-usd250-billion-nvidia-chip-deal-has-a-hidden-risk-investors-shouldn-t-ignore/)

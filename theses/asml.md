@@ -109,7 +109,7 @@ About $520B market value; about 1.7M shares trade daily (Dec 24, 2026).
 ## 5. Position size — No purchase
 
 - **Loss budget and shared risk:** the downside case loses about half. It would share that fall with other chip and AI holdings.
-- **AI-dependent?** Yes: chip tools. Counts toward the 30% cap.
+- **AI-dependent?** Yes: chip tools.
 
 ## 6. Exit plan — Revisit triggers set
 

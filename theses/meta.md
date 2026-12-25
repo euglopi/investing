@@ -116,7 +116,7 @@ The central case is about 6% a year, well short of 15%. Prices are per today's s
 
 - A $100 purchase could lose about $53 in the downside case. Any first purchase stays under 5% of capital.
 - S&P 500 funds already hold about 2.4% Meta (Dec 2026); count that toward the 10% cap.
-- **AI-dependent?** Yes, a hyperscaler (giant data-center builder). It counts toward the 30% AI cap.
+- **AI-dependent?** Yes, a hyperscaler (giant data-center builder).
 
 ## 6. Exit plan — Buy triggers (watchlist)
 
