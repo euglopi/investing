@@ -16,6 +16,7 @@ This list is the only watchlist. These are dated research notes. Check the date 
   - [Microsoft (MSFT)](theses/msft.md): starter at $450 or less (Codex: watchlist at $400). Not in the current 12-stock example.
 - Watchlist, conditional on operating and price tests:
   - [Alnylam Pharmaceuticals (ALNY)](theses/alny.md) · Review at $171.76 or less. New patient starts must sustain earnings after the tax gain fades.
+  - [Arrowhead Pharmaceuticals (ARWR)](theses/arwr.md) · No entry. The May 2 FDA review is real. Paid use and cash through a delay remain unproven.
   - [Cameco (CCJ)](theses/ccj.md) · Review at $26.57 or less. Contract prices reset slowly and partners keep part of the cash.
   - [Kratos Defense & Security Solutions (KTOS)](theses/ktos.md) · Review at $16.57 or less. Orders are expanding faster than earnings.
   - [Micron Technology (MU)](theses/mu.md) · Review at $210.77 or less. The memory shortage is real. Last quarter’s price gains do most of the work.
