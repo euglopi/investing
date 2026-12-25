@@ -1,141 +1,156 @@
 # Netflix (NFLX)
 
-Status: **Starter candidate** (long-term: step 0 passed narrowly, up to 2.5% before the January report; no short-term trade)
+Last updated: 2026-12-25
 
-Last updated: 2026-12-05. Price $57.98 (Dec 4, 2026 close).
+**Status:** Watchlist (for new money; shares already held are hold-only)
+**Verdict:** A profitable, cash-rich leader at a price slightly under our limit, but its viewing trend has worsened, so wait for the January 21 report before buying.
+**Key unknown:** Whether viewing fell in the second half of 2026, and what 2027 sales growth Netflix expects.
+**Confidence:** Medium.
+**Market (Dec 24, 2026):** 10-year Treasury 5.04%; S&P 500 forward P/E 16.9 (Dec 18), past-year P/E about 24.
 
-## Snapshot
+## 0. Why not an index fund? — Pass, narrowly
 
-| Item | Value |
+- **Market's view:** viewing has stalled and YouTube is taking TV time, so Netflix's power to raise prices will fade.
+- **Underrated fact:** cancellations fell year over year after the March price rise (Q3, Oct 20). The next 2 quarterly reports and the annual viewing report settle it.
+- **Evidence for:**
+  - Q3 sales +12%, profit margin 34.6% (28.2% a year earlier).
+  - Record 97 billion hours watched in the first half of 2026, up about 2%.
+  - Netflix aims to add its cheaper ad plan in 15 more countries in 2027 (Oct 20).
+  - Won U.S. rights to the 2030 and 2034 men's soccer World Cups (Dec 17); reported cost about $4B.
+- **Evidence against:**
+  - Hours for Netflix's weekly top-10 titles down 23% from a year earlier so far in Q4, after -11% in Q3 and -9% in Q2 (Piper Sandler, Dec 11). This covers hits only, not all viewing.
+  - Netflix's share of U.S. TV time: 7.7% in August, down from 8.7% a year earlier. October: 6.4% vs. YouTube's 13.5% (Nielsen changed its method in September, so this can't be compared with August).
+  - Sales growth slowed from 17.6% (Q4 2025) to 11.8% (Q3 2026).
+  - 2026 ad sales forecast cut from $3B to $2.7B (Oct 20).
+  - Wells Fargo cut to Underweight with a $57 target (Sep 18); Piper Sandler cut to Neutral, $70 (Dec 11).
+
+## 1. Size — Pass
+
+$269B market value (Dec 24, 2026).
+
+## 2. Business — Pass, weakening signal
+
+- **Makes money by:** monthly subscriptions, plus ads (about 5% of 2026 sales).
+- **Customers choose it because:** large library of its own shows and films, an audience near one billion people, and monthly cancellations of about 2% (Antenna, May 2026), the lowest of the major paid services.
+- **Could change:** YouTube (the biggest rival for TV time), Disney, Amazon and short video take more viewing, and price rises start causing cancellations.
+- **Dependence:** no single customer; streams through other companies' TVs, phones and app stores.
+
+## 3. Financial health — Pass, strong
+
+- **Business type and applicable tests:** established profitable company: cash per share, debt, and returns on content spending.
+- **Cash per share, dilution and payback:** free cash flow per share was under $1 (2022), about $2 (2023–2025 average) and about $3 expected for 2026, which includes a one-time $2.8B fee from the failed Warner Bros. deal. Share count fell from 4.55B (2021) to 4.20B (Q3 2026). Operating margin rose from 18% (2022) to 31.5% expected (2026).
+- **Funding needs in a downturn and next large maturity:** $3.2B of debt payments in the next 12 months against $8.2B cash and an unused $3B credit line (to 2029). Next large maturity: €1.3B in May 2027, then $3.5B in 2028. Content commitments total $25.2B, $11.8B due within 12 months.
+- **Reliable accounts:** Q3 report filed on time (Oct 21) with effective controls; no restatement, accounting investigation, or CEO/CFO change. Co-founder Reed Hastings left the board in June. Texas sued over user data privacy (May 11); unproven, not an accounting matter.
+
+| Item | Latest quarter (Q3, ended Sep 30, 2026) |
 |---|---|
-| Market cap | $238B |
-| 52-week range | $56.56 - $108.95 |
-| 2026 change | -38% |
-| P/E (past year / next year) | 16.8x / 16.2x |
-| 2026 revenue guidance | $51.1B (+13%) |
-| 2026 operating margin guidance | 31.5% |
-| 2026 free cash flow forecast | $12B (about 5% of market cap) |
-| Cash / debt | $8.2B / $17.5B (net debt about $9.3B, under 1x yearly profit) |
-| Analyst targets (51 analysts) | Average $84.76, low $57, high $126 |
+| Sales growth | +12%, $12.9B |
+| Operating margin | 34.6% |
+| Free cash flow | $2.9B; $11.4B over 12 months, 73% of operating profit |
+| Buybacks / share count | $4.8B (record; about $75 a share); shares -3% over the year; $22.3B still authorized |
 
-## Latest results (Q3 2026, reported Oct 20)
+| Debt (latest quarter) | Netflix | Disney | Comcast | Entertainment industry (Jan 2026) |
+|---|---|---|---|---|
+| Cash ÷ debt | 0.47 | 0.14 | 0.09 | Not published |
+| Net debt ÷ EBITDA | 0.58 | 1.83 | 2.38 | Not published |
+| Debt ÷ EBITDA | 1.05 | 2.01 | 2.51 | 3.46 |
+| Interest coverage | 18x | 9x | 4x | 4x |
+| Credit rating (S&P / Moody's) | A / A2, positive outlook | A / A2 | A- / A3, both under downgrade review (June) | — |
 
-- Revenue $12.9B, +12%. Operating margin 34.6% (28.2% a year earlier).
-- Cut 2026 ad revenue outlook to $2.7B (from $3B) and free cash flow forecast to $12B.
-- Q4 earnings guidance ($0.67 a share) came in below what analysts expected ($0.73). The stock fell about 5% after hours.
-- Management acknowledged investor concern about slow growth in viewing hours.
+EBITDA = profit before interest, taxes and depreciation.
 
-## Viewing ("engagement")
+## 4. Valuation — Pass, little margin for error
 
-- Viewing is **not falling**. First half of 2026: more than 97B hours, a record for a half-year, up about 2%.
-- The concern is that growth is slow: around 2% a year while prices rise.
-- Netflix is moving its "What We Watched" viewing report from twice a year to once a year, published in Q1 starting 2027, separate from earnings.
+- **Holding period and required return:** 5 years, 10% a year.
+- **Maximum entry price:** $69, the central case's end value in today's money.
 
-## Step 0: why Netflix instead of an index fund?
+| Case (end of 2031) | P/E | Price | vs. today |
+|---|---|---|---|
+| **Today (Dec 24, 2026)** | **19x past year / 17.5–18.3x forward** | **$66** | — |
+| Downside: sales +5% a year, margin 31%, viewing keeps sliding | 13x | $53 | -20% |
+| Central: sales +10% a year, margin 35%, share count -2% a year | 18x | $110 | +68% |
+| Upside: sales +13% a year, margin 39%, ads become a second engine | 22x | $177 | +170% |
 
-**The market's view:** YouTube is taking TV time from Netflix, so Netflix's lead and pricing power are fading. That's why a market leader trades below Disney, below the S&P 500 and near its 5-year low.
+- **Past-year P/E is flattered:** without the Warner fee it is about 23x (our estimate).
+- **Sensitivity:** with sales growth of 9% and a 34% margin, the maximum entry price falls to $63.
 
-**Where we disagree:** losing share of TV *time* isn't the same as losing *money*. Netflix still raises prices without losing members, and it earns far more per hour watched than YouTube. The market is pricing in about 4% growth forever while revenue grows 12-13%.
-
-**Evidence for the market's view (real, not ignored):**
-- US share of TV time fell from 8.7% (Aug 2025) to 7.7% (Aug 2026), down from a 9% high in Dec 2025. YouTube rose from 13.1% to a record 15.8% over the same year (Nielsen).
-- Ad revenue outlook cut 10% for 2026.
-
-**Evidence for our view:**
-- Monthly churn has stayed around 2% for years, versus 4-6% at most rival streamers (Antenna).
-- US prices went up about 11% in March 2026 (Standard $17.99 to $19.99), and management said churn improved year over year across all regions.
-- Global viewing still hit a record in the first half of 2026 (+2%).
-- Revenue +12%, operating margin up to 34.6% in Q3, $12B of free cash flow expected for 2026.
-- Versus an index fund: about 16x next year's earnings with mid-to-high-teens expected growth, against about 20x for the S&P 500.
-
-**Verdict: passes, narrowly.** The case is good enough for a small starter, not a full position. Viewing share is a real, measured decline. If it starts showing up as higher churn or slower revenue, the case is wrong.
-
-## Bull case
-
-1. **Scale.** Audience approaching one billion people. The biggest service can outspend rivals on content and still earn the best margins.
-2. **Pricing plus ads.** Double-digit revenue growth, with advertising as a second engine that's still early.
-3. **Rising margins.** Content costs are largely fixed, so new revenue is mostly profit.
-4. **Cash.** About $12B a year in free cash flow, available for buybacks.
-
-## Bear case
-
-1. **Slow viewing growth.** If people don't watch more, price increases eventually push people to cancel.
-2. **YouTube and short video** compete for the same TV time without paying for most of their content.
-3. **Ads behind plan.** The 2026 ad outlook was cut by 10%.
-
-## P/E versus benchmarks
-
-| Compare against | P/E | Netflix (about 17x past year, 16x next year) |
+| Benchmark | P/E (date) | Netflix vs. it |
 |---|---|---|
-| Entertainment industry (profitable firms, Jan 2026) | About 32x | Well below. Netflix itself was a big part of that average when its own P/E was near 40x, so this is a rough guide. |
-| Disney | About 21-22x | Below |
-| Comcast | About 7x | Above (cable business, slow growth) |
-| Netflix's own 5-year range | 14.7x to 61.7x, median 40.5x | Near the bottom |
-| Whole market (S&P 500, forward) | About 20x | Below |
-| Growth (PEG) | 16x ÷ 15-19% expected growth = about 0.9 | Cheap for the growth |
+| Entertainment industry (forward) | 42.7x (Jan 2026) | Far below; a rough guide, since many firms in it barely profit |
+| Disney / Comcast (forward) | 17.9x / 8.0x (Dec 24) | About equal to Disney, far above Comcast |
+| S&P 500 (forward) | 16.9x (Dec 18) | 4–8% above |
+| Own 5-year range (past year) | Low 14.7x · median 40.5x · high 61.7x | Near the bottom |
+| PEG (P/E ÷ expected yearly profit growth; under 1 is cheap) | 0.9 (Dec 24) | Cheap if the growth arrives |
 
-**Market-leader check:** Netflix is the biggest streaming service, with the highest margins in its group (31.5% expected for 2026), and it's growing faster than Disney or the market. Leaders usually trade at a premium. Netflix trades at a discount to Disney and the market and near its 5-year low. That means the market believes its lead is weakening, mainly because of slow viewing growth and competition from YouTube. If that belief is wrong, the discount is the opportunity. If it's right, the low P/E is a trap.
+- **Leader?** The biggest paid streaming service, with a margin and balance sheet its media rivals lack. The price is now about that of Disney and only slightly above the market: investors no longer expect it to grow much faster.
+- **Year to date:** $94 at Dec 31, 2025; -30%. High $109 (Apr 16), low $57 (Nov 20). 40% below the high. Peak 20-session average $98 (Mar 26 – Apr 23), today 33% below it.
+- **[Investor purchases](../tracking-investor-trades.md#comparing-entry-prices):** Pershing Square held 13.1M shares on Jun 30 and 15.4M, worth $1.07B, on Sep 30 (up 18%; 13F filed Nov 16). Its purchase prices are not disclosed. Netflix closed between $68 and $83 during July–September, so today is 3–21% below that range. No later filing; the next 13F is due Feb 16, 2027. Ackman called it one of the cheapest stocks Pershing owns (Dec 11). Pershing has been wrong here before: it sold Netflix in 2022 at a loss of about $400M within months. This supports research, not a purchase.
 
-## What the price assumes
+| Source and date | Horizon | Buy / Hold / Sell | Buy % | Target count | Mean / median | Low to high | Upside | Discount |
+|---|---|---|---|---|---|---|---|---|
+| Robinhood (updated Nov 23) | 12 months | 34 / 18 / 2 | 63% | Not shown | $83 / not shown | $57–$125 | +27% | 21% |
+| StockAnalysis (Dec 18) | 12 months | 32 / 18 / 2 | 62% | Not shown | $83 / $81 | $57–$126 | +27% | 21% |
 
-- At about 20x free cash flow, a 9% yearly return only requires free cash flow to grow about 4% a year forever (5% cash yield + 4% growth = 9%). This is an estimate.
-- Revenue is growing 13% today. The market is betting growth slows sharply. The investment question is whether that bet is too pessimistic.
+- **Revisions and what could break the estimates:** targets are falling (average $127 a year ago; Jefferies $85 → $80 on Dec 14). The average expectation for 2027 profit per share slipped about 2% over 3 months and was set before the latest top-10 data.
 
-## Big investor angle
+## 5. Position size — None now; under 5% if the revisit test passes
 
-- Pershing Square bought about 13.1M shares by June 30, 2026 and added to about 15.4M by Sept 30.
-- Estimated cost: high $60s to low $70s. Estimate based on the June 30 value (about $71 a share) and Pershing's note that it bought after a roughly 50% drop from the $134 high. At $58, Pershing is likely down 15-20%.
-- Pershing expects earnings to compound at close to 20% a year and says investors focus too much on watch time.
-- This is a reason to research, not a reason to buy.
+- **Loss budget and shared risks:** consumer spending and the ad market. S&P 500 funds already hold some Netflix.
+- **AI-dependent?** No.
 
-## Checklist (long-term)
+## 6. Exit plan — Revisit after January 21
 
-| Step | Result |
-|---|---|
-| 0. Why not an index fund? | Pass, narrowly (see Step 0) |
-| 1. Size | Pass ($238B) |
-| 2. Business | Pass, with the viewing-growth risk noted |
-| 3. Financial health | Pass (net debt under 1x profit, strong cash flow) |
-| 4. Valuation | Pass, cheap (about 16x next year's earnings) |
-| 5. Position size | Starter about 2.5%, up to 5% if the January report supports the case |
-| 6. Exit plan | See "What would make me sell" |
+Revisit (buy at $69 or less) if, on January 21:
+- 2027 sales growth is forecast at 11% or more, with the margin above 31.5%; and
+- Netflix reports cancellations still flat or lower, and viewing hours not down.
 
-## Trading playbook (short-term)
-
-No trade. There's no catalyst in the next few weeks, and the stock is falling toward its lows. If trading the January report, size for the expected earnings move (from the options market), not for a stop.
-
-## What would make me sell (draft)
-
+Sell-check rules for shares already held:
 - Viewing hours fall year over year in the annual report.
-- Revenue growth drops below about 8%.
+- Sales growth drops below about 8%.
 - Operating margin stops rising.
-- Churn rises meaningfully after a price increase (watch Antenna data and management comments).
-- US share of TV time keeps falling while revenue growth also slows. Falling share alone isn't enough.
+- Cancellations rise meaningfully after a price increase.
+- U.S. share of TV time keeps falling while sales growth also slows. **Triggered:** August share was down year over year and sales growth slowed. The decision waits for Eugene.
 
-## Upcoming catalysts
+## 7. Mechanics — No order now
 
-| Event | When | What to watch |
-|---|---|---|
-| Q4 2026 earnings (shareholder letter + interview) | Expected around Jan 26, 2027. Not yet confirmed by Netflix. | 2027 revenue and margin guidance, ad revenue progress, any comment on viewing |
-| Annual "What We Watched" viewing report (all of 2026) | Q1 2027, date not announced | Whether second-half 2026 viewing grew year over year |
+If the revisit test passes: limit orders at $69 or less, 3 equal lots over 1 to 2 months, under 5% of capital in total, and no further lots if a sell rule fires.
+
+## Catalysts
+
+| Event | When |
+|---|---|
+| Q4 2026 results and 2027 outlook | Jan 21, 2027 |
+| Annual viewing report (all of 2026) | Q1 2027, date not announced |
+| Ad plan launches in new countries | From March 2027 |
+| €1.3B debt maturity | May 2027 |
+
+## Short-term (playbook) — No trade
+
+The stock has risen from $58 (Dec 4) to $66 with no new company results, and the January 21 report is a gap risk that a stop cannot control.
+
+## Changes
+
+| Date | Change |
+|---|---|
+| 2026-12-05 | Starter candidate at $58. |
+| 2026-12-25 | Starter → Watchlist: price up 13%, top-10 viewing down sharply in Q4, forward P/E now above the S&P 500's. Full rewrite; dropped the old estimate of Pershing's cost (not disclosed). |
+| 2026-12-25 | Step 6 check: triggered (U.S. TV share down year over year to August while sales growth slowed to 12%). |
 
 ## Sources
 
-- [Netflix Q3 2026 earnings summary (Earnings Whispers)](https://www.earningswhispers.com/article/NFLX/4000000307)
-- [Netflix Q3 2026 results (Zacks)](https://www.zacks.com/stock/news/3011604/)
-- [Netflix quote and stats (Morningstar)](https://www.morningstar.com/stocks/xnas/nflx/quote)
-- [Netflix key data (Forbes)](https://www.forbes.com/companies/netflix/)
-- [Price history (Macrotrends)](https://www.macrotrends.net/stocks/charts/NFLX/netflix/stock-price-history)
-- [Nielsen Gauge, August 2026](https://www.nielsen.com/news-center/2026/tv-viewing-cools-off-in-nielsens-august-gauge-reports-as-sports-take-a-breather-and-school-resumes/)
-- [YouTube vs. Netflix share, year over year (FourWeekMBA)](https://fourweekmba.com/ai-youtube-took-a-record-15-8-of-us-tv-in-august-2x-netflix/)
-- [Netflix churn vs. rivals (Puck)](https://puck.news/sports/2026/4/netflix-priceonomics-why-price-hikes-keep-working)
-- [March 2026 price increase and churn (Yahoo Finance)](https://finance.yahoo.com/news/netflix-price-surge-signals-end-213300632.html)
+- [Q3 2026 shareholder letter](https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm); [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm)
+- [SEC XBRL company data, 2021–2025](https://data.sec.gov/api/xbrl/companyfacts/CIK0001065280.json)
+- [Dec 7 investor conference transcript](https://s22.q4cdn.com/959853165/files/doc_events/2026/Dec/07/Netflix-Inc-_Company-Conference-Presentation_2026-12-07_English-1.pdf)
+- [Debt term sheet with ratings, July 2026](https://www.sec.gov/Archives/edgar/data/0001065280/000119312526309014/d159566dfwp.htm); [Disney 10-K ratings](https://www.sec.gov/Archives/edgar/data/0001744489/000174448926000066/dis-20261003.htm); [Comcast rating review (TheWrap)](https://thewrap.com/industry-news/business/moodys-comcast-nbcuniversal-split-credit-downgrade-review/)
+- StockAnalysis statistics, Dec 24: [Netflix](https://stockanalysis.com/stocks/nflx/statistics/), [Disney](https://stockanalysis.com/stocks/dis/statistics/), [Comcast](https://stockanalysis.com/stocks/cmcsa/statistics/); [analyst forecasts](https://stockanalysis.com/stocks/nflx/forecast/)
+- [Industry P/E](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html) and [industry debt](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html) (Damodaran)
 - [Netflix P/E 5-year range (Arincen)](https://en.arincen.com/instruments/NFLX/pe-ratio)
-- [Industry P/E (Damodaran, Jan 2026)](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html)
-- [Analyst consensus (MarketScreener)](https://ca.marketscreener.com/quote/stock/NETFLIX-INC-165412802/consensus/)
-- [Projected Q4 2026 earnings date (MarketScreener)](https://in.marketscreener.com/quote/stock/NETFLIX-INC-44292425/calendar/)
-- [What We Watched, first half of 2026 (Netflix)](https://about.netflix.com/en/news/what-we-watched-the-first-half-of-2026)
-- [Viewing report moving to annual (Hollywood Reporter)](https://www.hollywoodreporter.com/business/business-news/his-and-hers-netflix-data-release-january-june-2026-1236650481/)
-- [Pershing Square Holdings June 2026 interim report](https://assets.pershingsquareholdings.com/wp-content/uploads/2026/08/13002306/Pershing-Square-Holdings-Ltd.-June-2026-Interim.pdf)
+- [Piper Sandler downgrade and top-10 data (GuruFocus)](https://www.gurufocus.com/news/9252624/netflix-nflx-slides-after-piper-sandler-downgrades-to-neutral); [targets, estimates and World Cup (TIKR)](https://www.tikr.com/blog/netflix-keeps-sliding-why-argus-sees-53-upside)
+- [Wells Fargo downgrade (Schaeffer's)](https://www.schaeffersresearch.com/content/news/2026/09/18/downgrade-steep-price-target-cut-dings-netflix-stock)
+- [August TV share (FourWeekMBA)](https://fourweekmba.com/ai-youtube-took-a-record-15-8-of-us-tv-in-august-2x-netflix/); [October TV share and Jan 21 date (Motley Fool)](https://www.fool.com/investing/2026/12/22/3-questions-netflix-must-answer-on-jan-21)
+- [Netflix churn vs. rivals (Puck)](https://puck.news/sports/2026/4/netflix-priceonomics-why-price-hikes-keep-working); [first-half 2026 viewing](https://about.netflix.com/en/news/what-we-watched-the-first-half-of-2026)
+- [Texas lawsuit (Bloomberg Law)](https://news.bloomberglaw.com/litigation/texas-ag-hits-netflix-with-suit-over-sale-of-kids-users-data); [Hastings leaving board (Axios)](https://axios.com/2026/04/16/netflix-board-reed-hastings)
+- [Pershing Square 13F, Sep 30](https://www.sec.gov/Archives/edgar/data/2026053/000117266126005427/xslForm13F_X02/infotable.xml); [13F, Jun 30](https://www.sec.gov/Archives/edgar/data/2026053/000117266126003790/xslForm13F_X02/infotable.xml); [2022 loss (Parameter)](https://parameter.io/bill-ackmans-pershing-square-returns-to-netflix-nflx-after-400m-loss-in-2022/); [Ackman interview (Motley Fool)](https://www.fool.com/investing/2026/12/14/billionaire-bill-ackman-says-his-stocks-are-the-cheapest-since-march-2020-here-are-3-he-s-making-the-case-for/)
+- Price history, market value, past-year P/E and ratings: Robinhood
 
 _Not personal financial advice._

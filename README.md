@@ -9,15 +9,28 @@ Notes and tools for buying stocks, kept as two separate strategies.
 
 This list is the only watchlist. These are dated research notes. Check the date inside each note before using its conclusion. New and refreshed reports follow the [template](theses/_template.md), including analyst comparisons and the highest 20-session average.
 
-- [Netflix (NFLX)](theses/nflx.md): starter candidate.
-- [Nvidia (NVDA)](theses/nvda.md): experimental position, hold and don't add; the Dec 9 quarterly filing met the report's sell trigger (weak accounting checks), decision parked with Eugene.
-- [SK hynix (SKHY)](theses/skhy.md): watchlist. HBM leader at a low P/E built on peak memory profits; US shares cost about 39% more than Seoul's.
-- Hyperscalers (big cloud companies):
-  - [Microsoft (MSFT)](theses/msft.md): starter candidate. Top quality at a 5-year-low valuation.
-  - [Alphabet (GOOGL)](theses/googl.md): starter candidate. Net cash, cloud doubling, priced near the market.
-  - [Amazon (AMZN)](theses/amzn.md): watchlist. Free cash flow below zero during the AI build-out.
-  - [Meta (META)](theses/meta.md): watchlist. AI costs rising faster than sales; selling new stock.
-  - [Oracle (ORCL)](theses/orcl.md): pass. Fails financial health (debt, cash burn).
+- Starters (small first buy, in lots, after Codex's challenge):
+  - [Microsoft (MSFT)](theses/msft.md): starter at $480 or less. Top quality near a 5-year-low valuation; OpenAI is 11% of sales.
+  - [Uber (UBER)](theses/uber.md): starter at $63 or less. Record free cash flow, 14 to 15x forward earnings; robotaxi risk.
+  - [MercadoLibre (MELI)](theses/meli.md): starter at $1,525 or less. Latin America's leading online store and payments app; margins falling.
+- Watchlist, with the price that reopens the case:
+  - [Netflix (NFLX)](theses/nflx.md): watchlist for new money at $69 after the Jan 21 report; held shares are hold-only.
+  - [ICE (ICE)](theses/ice.md): watchlist at $178. Exchange owner, Pershing Square's newest position; debt 3.3x cash earnings.
+  - [Alphabet (GOOGL)](theses/googl.md): watchlist at $264. Cloud doubling, net cash, but free cash flow below zero.
+  - [Amazon (AMZN)](theses/amzn.md): watchlist at $219. Free cash flow below zero during the AI build-out.
+  - [Meta (META)](theses/meta.md): watchlist at $575. AI costs rising faster than sales; selling new stock.
+  - [TSMC (TSM)](theses/tsm.md): watchlist at $230. Best chip maker; price needs the AI boom through 2029.
+  - [ASML (ASML)](theses/asml.md): watchlist at $910. Only EUV maker; China rules and the cycle.
+  - [Vertiv (VRT)](theses/vrt.md): watchlist at $143. Data center power and cooling; orders no longer reported quarterly.
+  - [GE Vernova (GEV)](theses/gev.md): watchlist at $555. Turbine backlog $197B; price assumes demand past 2030.
+  - [Vistra (VST)](theses/vst.md): watchlist at $132. Amazon and Meta power contracts; Texas politics.
+  - [Constellation Energy (CEG)](theses/ceg.md): watchlist at $220. Largest US nuclear fleet; buybacks outran cash flow.
+  - [Tesla (TSLA)](theses/tsla.md): watchlist at $160 (Musk upside case $401). Price assumes nearly all of the best case.
+  - [SpaceX (SPCX)](theses/spcx.md): watchlist at $124. Sales up 161%, cash burn $39B; AI contracts cancellable on 90 days.
+  - [SK hynix (SKHY)](theses/skhy.md): watchlist. HBM leader at a low P/E built on peak memory profits; US shares cost about 39% more than Seoul's.
+- Hold: [Nvidia (NVDA)](theses/nvda.md): experimental position, hold and don't add; the Dec 9 quarterly filing met the report's sell trigger (weak accounting checks), decision parked with Eugene.
+- Pass: [Oracle (ORCL)](theses/orcl.md): fails financial health (debt, cash burn).
+- [Next-wave sleeve](theses/next-wave-sleeve.md): biotech, quantum and robotics screen. Funds first (XBI, BOTZ, QTUM); CRSP, LLY and ISRG earn a full report.
 
 **Short-term trading**
 - [Trading Playbook](trading-playbook.md): rules for trades held days to weeks, including attention, momentum and options.

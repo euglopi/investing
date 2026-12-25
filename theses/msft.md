@@ -1,39 +1,71 @@
 # Microsoft (MSFT)
 
-**Status:** Starter candidate
-**Verdict:** Top-quality business at a low price for its quality.
-**Key unknown:** Whether its AI spending pays off, given its large stake in OpenAI.
+Last updated: 2026-12-25
+
+**Status:** Starter
+**Verdict:** A top-quality business at a fair price with little room for error: buy a small first position at $480 or less, in stages.
+**Key unknown:** How much of its cloud growth and signed backlog depends on OpenAI, and whether OpenAI can keep paying.
 **Confidence:** Medium.
+**Market (Dec 24, 2026):** 10-year Treasury 5.04%; S&P 500 P/E 16.9 on next year's expected earnings (FactSet, Dec 18), about 24 on past earnings.
 
 ## 0. Why not an index fund? — Pass, narrowly
 
-- **Market's view:** AI spending is outrunning the returns.
-- **Evidence for:** Azure (its cloud) sales +48% to $33.2B, speeding up from +42%; Microsoft Cloud +30%; results beat its own forecast (Oct 28).
+- **Market's view:** AI spending is outrunning the returns, and too much of it rides on OpenAI.
+- **Underrated fact:** Azure (its cloud) growth sped up to 48% with operating margin still about 50%, and management says demand exceeds supply (Oct 28).
+- **What settles it:** the next 2 quarters of Azure growth, cash left after spending and any new OpenAI disclosure.
+- **Evidence for:**
+  - Signed commercial contracts not yet billed: $677B, +73%; about 30% turns into sales within 12 months (Sep 30).
+  - Azure sales $33.2B in the quarter; next quarter's forecast is +49% to 50% (Oct 28).
 - **Evidence against:**
-  - New commercial contracts signed fell 12% (Q1 FY27).
-  - Microsoft Cloud's share of sales kept after costs fell to 66%.
-  - OpenAI, its biggest AI partner, behind its sales goals (WSJ, Dec 3).
-  - Stock -20% from its Nov 4 high ($559); -3.7% Dec 4.
+  - OpenAI paid Microsoft $10.0B in the quarter, 11% of all sales, and owed it $7.2B (Sep 30).
+  - [OpenAI's lenders are asking for tighter loan terms](https://pymnts.com/news/artificial-intelligence/2026/openai-lenders-concerned-about-startups-creditworthiness) (Financial Times, Dec 20), and its business product [reportedly missed a quarterly sales goal by 42%](https://www.techrepublic.com/article/news-openai-business-product-revenue-target/) (Dec 15).
+  - New commercial contracts signed fell 12% in the quarter; Microsoft Cloud's share of sales kept after direct costs slipped to 66%, with about 65% forecast.
+  - A research firm [doubted that Copilot, its AI assistant, is adding much demand](https://finance.yahoo.com/technology/articles/microsoft-shares-fall-copilot-azure-111840528.html) (Dec 9).
+  - Cloud outages (Dec 14), and the EU put Azure under its strict big-platform rules (Dec 8).
+  - The US Federal Trade Commission's [antitrust investigation has widened](https://www.cio.com/article/4179587/ftc-broadens-microsoft-probe-to-cloud-ai-and-software-bundling.html) to cloud, AI, bundling and OpenAI (June 1).
 
 ## 1. Size — Pass
 
-$3.34T market cap (Dec 4, 2026).
+$3.47T market cap (Dec 24, 2026). Trades about 27 million shares a day.
 
 ## 2. Business — Pass
 
-- **Makes money by:** cloud and work software for businesses (Agents and Infra: 83% of sales), plus Windows and Xbox.
-- **Customers choose it because:** companies already run on its software, and switching is costly.
-- **Could change:** rivals' AI agents replace its tools.
+- **Makes money by:** renting cloud computing and selling work software to businesses (83% of sales), plus Windows, Xbox and ads.
+- **Customers choose it because:** their companies already run on its software, and switching is costly.
+- **Could change:** AI tools from rivals replace its software, or AI buyers move to Amazon Web Services or Google Cloud.
+
+| Cloud rival (quarter to Sep 30, 2026) | Sales | Growth |
+|---|---|---|
+| Amazon Web Services | $46.0B | +39% |
+| Microsoft Azure | $33.2B | +48% |
+| Google Cloud | $30.7B | +103% |
+
+- **Biggest dependence:** OpenAI as a customer; Microsoft owns about 24% of it and has put in $12B of a $13B commitment (Sep 30).
 
 ## 3. Financial health — Pass, watch cash flow
 
-| Item | Q1 FY27 (ended Sep 30, 2026) |
+- **Business type and applicable tests:** established, profitable heavy builder: cash from the old business, debt, and payback on spending.
+- **3–5 year cash per share, dilution and payback:**
+
+| Year to June | Cash left after equipment purchases, per share | Diluted shares (billions) |
+|---|---|---|
+| 2024 | $9.92 | 7.47 |
+| 2025 | $9.59 | 7.47 |
+| 2026 | $8.99 | 7.45 |
+| 12 months to Sep 2026 | $8.05 | 7.45 |
+
+Cash per share is falling because of building. Payback so far holds: yearly operating profit rose $46B from 2024 to 2026 after $225B of equipment spending.
+
+- **Funding needs in a downturn and next large maturity:** $65B of cash and short-term investments (Sep 30) plus $25B of new bonds (Nov 4). Only $4B of long-term debt was due within a year. The larger load is commitments at June 30: $194B of purchase orders, mostly for data centers, and $444B of lease payments over many years, against about $196B of yearly cash from operations.
+- **Reliable accounts:** annual report filed on time (Jul 29) with controls rated effective; auditor Deloitte ratified (Dec); no CEO or CFO change. The US tax agency seeks $29B more, plus penalties and interest, for 2004–2013; Microsoft is contesting it and says it has set aside enough.
+
+| Item | Quarter ended Sep 30, 2026 |
 |---|---|
 | Sales growth | +19%, $92.3B |
-| Operating margin | About 50% ($45.9B) |
-| Free cash flow (last 12 months) | $60.0B, 37% of operating profit |
-| Capital spending | $45.2B in the quarter, including leases; about $170–175B planned for 2026 |
-| Share count | -0.2% over the year |
+| Operating margin | 50% ($45.9B) |
+| Free cash flow | $18.6B in the quarter; $60.0B over 12 months, 37% of operating profit |
+| Capital spending | $45.2B, including leases; over $50B next quarter; about $170B for calendar 2026 |
+| Buybacks / share count | $4.4B bought back; shares -0.3% over the year |
 
 | Debt (latest quarter) | Microsoft | Amazon | Alphabet | Software industry (Jan 2026) |
 |---|---|---|---|---|
@@ -43,31 +75,55 @@ $3.34T market cap (Dec 4, 2026).
 | Interest coverage | 50x | 23x | 51x | 19x |
 | Credit rating (S&P / Moody's) | AAA / Aaa | AA (Fitch AA-) | AA+ / Aa2 | — |
 
-- **Group outlook:** S&P expects every big cloud company to burn cash in 2026 and 2027, recovering by 2029 (Aug 27).
+- **Group outlook:** S&P expects every big cloud company to burn cash in 2026 and 2027, recovering by 2029 (Aug 27). Microsoft says it will stay cash-positive in the year to June 2027.
 
-## 4. Valuation — Pass, cheap for its quality
+## 4. Valuation — Pass, fair
 
-| Case | P/E | Price | vs. today |
+- **Holding period, required return, case assumptions and maximum entry price:** 3 years, 10% a year, dividends about $13 a share over the period. **Maximum entry price: $480.**
+
+| Case | Valuation multiple | Price (end 2029) | vs. today |
 |---|---|---|---|
-| **Today (Dec 4)** | **23.5x trailing / 20.6–21.7x forward** | **$450.00** | — |
-| Bear: earnings 20% below consensus | Today's forward, low end | $343–$360 | -24% to -20% |
-| Base | S&P 500's | $380–$399 | -16% to -11% |
-| Bull | 5-year median | $689–$724 | +53% to +61% |
+| **Today (Dec 24, 2026)** | **24.4x trailing / 19.5–22.5x forward** | **$467** | — |
+| Downside: OpenAI falters and AI spending does not pay; earnings 20% under forecast for year to June 2028, then +8% a year to $22.65 | 16x | $362 | -22% |
+| Central: earnings 5% under forecast, then +14% a year to $29.98 (year to June 2030) | 21x | $630 | +35% |
+| Upside: forecast met, then +19% a year to $34.40 | 26x | $894 | +91% |
+
+- The central case returns about 11% a year from $467. At 19x instead of 21x, the maximum entry price falls to about $437.
+- Excluding paper gains and losses on OpenAI, the trailing P/E is about 26x.
 
 | Benchmark | P/E (date) | Microsoft vs. it |
 |---|---|---|
 | Software industry (forward) | 34.1x (Jan 2026) | Far below |
-| Amazon / Alphabet / Oracle (forward) | 23.4–25.7x / 18.7–20.8x / 10.1–11.4x (Dec 4) | Middle of the group |
-| S&P 500 (forward) | 18.3x (Nov 13) | About 15% above |
-| Own 5-year range (trailing) | Low 20.9x · median 33.2x · high 40.3x (Dec 4) | Near the low |
-| PEG | 1.3 (Dec 4) | Fair |
+| Amazon / Alphabet / Oracle (forward) | 27.7x / 21.3x / 13.3x (Dec 24) | Middle of the group |
+| S&P 500 (forward) | 16.9x (Dec 18) | About 15–35% above |
+| Own 5-year range (trailing) | Low 20.9x · median 33.0x · high 40.3x (Dec 24) | Near the low |
+| PEG | 1.2–1.4 (Dec 24) | Fair |
 
-- **Leader at a small premium:** the top business-software maker and #2 cloud; a modest premium fits a AAA balance sheet and about 20% expected yearly sales growth.
-- **Analysts (Nov 24):** 57 Buy, 3 Hold, 0 Sell; average target $638 (+42%), range $440–$870.
+- **Leader?** Yes: top business-software maker and second-largest cloud. A premium to the index fits an AAA balance sheet and faster growth. The price still needs earnings to grow about 14% a year.
+- **Year to date:** prior close $484 (Dec 31, 2025), -3.5%; high $559 (Nov 4), low $349 (Jun 25); 17% below the high. Peak 20-session average $532 (Oct 9 to Nov 5), 12% above today.
+- **[Investor purchases and sales](../tracking-investor-trades.md#comparing-entry-prices):** Bill Ackman's Pershing Square.
+
+| Date | What happened |
+|---|---|
+| Feb 2026 onward | [Started buying at about 21x forward earnings](https://fortune.com/2026/05/15/bill-ackman-microsoft-stock-openai-azure-spending/) (disclosed May 15); price not disclosed |
+| Jun 30 | 6,206,730 shares |
+| Jul | Bought call options (rights to buy later) on about 2 million shares, strike near $310, about 2.5-year term, per [Ackman's Nov 18 post](https://www.fool.com/investing/2026/11/18/billionaire-bill-ackman-sold-2-million-shares-of-microsoft-stock-but-here-s-why-he-says-he-s-still-bullish/) |
+| Sep 30 | [13F](https://www.sec.gov/Archives/edgar/data/2026053/000117266126005427/xslForm13F_X02/infotable.xml): 4,064,779 shares ($2.08B), down 35% |
+| Dec 2026 | [Ackman: about 24x is a fair price, and he would trim meaningfully near 32x](https://dealroom.co/news/talk-DDNt5vKpK9Y-ai-disruption-is-the-risk-ackman-talks-about-most-and-quality-is-on-sale/) |
+
+The 13F shows only the share cut: it has no option row or note, and privately arranged options are not reported there. The swap rests on Ackman's own word. His support counts for the business, not for an entry price.
+
+| Source and date | Horizon | Buy / Hold / Sell | Buy % | Target count | Mean / median | Low to high | Upside | Discount |
+|---|---|---|---|---|---|---|---|---|
+| Robinhood (Dec 24) | Not stated | 59 / 3 / 0 | 95% | Not shown | $635 / not shown | Not shown | 36% | 27% |
+| StockAnalysis (Dec 21) | 12 months | 55 / 3 / 0 | 95% | 58 analysts | $635 / $630 | $440–$870 | 36% | 27% |
+
+- **Revisions, disagreement, missing data and what could break the estimates:** Citi cut its target from $680 to $650 and kept Buy, citing a risk to Microsoft 365 growth (Dec 18). Analysts expect earnings of $20.08 a share for the year to June 2027 and $24.28 for 2028. Microsoft has not said what share of the $677B backlog is OpenAI; it was about 45% of the backlog at Dec 31, 2025.
 
 ## 5. Position size — Starter: under 5%
 
-S&P 500 funds already hold about 5.8% Microsoft (Oct 2); count that toward the cap.
+- **Loss budget, exposure through funds and shared risks:** the downside case loses about $22 per $100 put in, and a price fall along the way can be larger. S&P 500 funds already hold 5.4% Microsoft (Dec 23); count that toward the 10% limit.
+- **AI-dependent?** Yes, as a cloud company buying AI hardware. It counts toward the 30% cap with chip, memory, networking and power names.
 
 ## 6. Exit plan — Pass
 
@@ -77,41 +133,46 @@ Sell if:
 - Spending keeps rising while Microsoft Cloud's share of sales kept after costs falls below about 60%.
 - It loses its AAA rating.
 
+Review date: the day after the next earnings report.
+
 ## 7. Mechanics — Limit orders only
+
+- At $480 or less, in 3 or more equal lots over 1 to 2 months: every 2 weeks, or sooner on a 10% drop from the last lot.
+- Keep at least 1 lot for after the Jan 27 report.
+- Codex challenges this verdict before any order.
 
 ## Catalysts
 
 | Event | When |
 |---|---|
-| Fed meeting (a rate rise is expected) | Dec 8–9 |
-| Q2 FY27 earnings | Late Jan 2027 (not announced; last year Jan 28) |
+| Quarter ending Dec 31: earnings | Jan 27, 2027 (date not confirmed) |
+| Pershing Square's next 13F | By Feb 16, 2027 |
+| Ex-dividend date ($0.98) | Feb 18, 2027 |
+| EU platform rules apply to Azure | About June 2027 |
 
 ## Short-term (playbook) — No trade
 
-No near-term event to trade around.
+The stock has already bounced 11% from its Dec 16 close of $422, and the next company event is a month away.
 
 ## Changes
 
 | Date | Change |
 |---|---|
 | 2026-12-06 | Created. |
+| 2026-12-25 | Starter candidate → Starter, maximum $480. Price $467 (from $450); added OpenAI's share of sales, 3-year cases, Pershing's holding and the latest filings. |
 
 ## Sources
 
-- [Q1 FY27 results (Zacks)](https://www.zacks.com/stock/news/3018768/microsoft-q1-earnings-beat-estimates-as-cloud-accelerates)
-- [Q1 FY27 segments (Digg/CNBC/Reuters)](https://digg.com/tech/mon7nzhs)
-- [Q1 FY27 operating income and cash flow (Unite.AI)](https://www.unite.ai/?p=496951)
-- [2026 capital spending plan (AI Weekly)](https://aiweekly.co/alerts/microsoft-q1-revenue-hits-923b-azure-up-48-as-capex-jumps-to-394b-with-175b)
-- [Statistics: close, forward P/E, debt, cash flow (StockAnalysis)](https://stockanalysis.com/stocks/msft/statistics/)
-- [Forward P/E, PEG, 5-year range (Arincen)](https://en.arincen.com/instruments/MSFT/pe-ratio)
+- SEC filings: [10-K, year to June 2026](https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/) (controls, taxes, commitments, OpenAI-adjusted earnings); [10-Q, quarter to Sep 30](https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/) (results, backlog, OpenAI, debt, cash); [8-K, new bonds](https://www.sec.gov/Archives/edgar/data/789019/000119312526447173/)
+- [Earnings call, Oct 28 (Motley Fool transcript)](https://www.fool.com/earnings/call-transcripts/2026/10/29/microsoft-msft-q1-2027-earnings-call-transcript/)
+- [OpenAI share of backlog, Dec 2025 (Constellation)](https://www.constellationr.com/insights/news/microsoft-q2-strong-azure-growth-39-openai-45-rpo)
+- [Outages (24/7 Wall St.)](https://247wallst.com/investing/2026/12/15/microsoft-stock-hits-its-lowest-since-july-after-a-second-outage-in-2-days/); [EU ruling (World Today News)](https://www.world-today-news.com/microsoft-shares-fall-10-after-azure-gatekeeper-ruling-outages/)
+- Statistics: [Microsoft](https://stockanalysis.com/stocks/msft/statistics/), [Amazon](https://stockanalysis.com/stocks/amzn/statistics/), [Alphabet](https://stockanalysis.com/stocks/googl/statistics/), [Oracle](https://stockanalysis.com/stocks/orcl/statistics/); [analyst forecasts](https://stockanalysis.com/stocks/msft/forecast/) (StockAnalysis)
+- [Lower forward P/E (MarketBeat)](https://www.marketbeat.com/stocks/NASDAQ/MSFT/); [5-year P/E range and PEG (Arincen)](https://en.arincen.com/instruments/MSFT/pe-ratio); [Citi target cut (TIKR)](https://www.tikr.com/blog/citi-cut-its-microsoft-target-but-still-sees-44-upside-heres-how)
 - [Industry P/E (Damodaran)](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html); [industry debt ratios (Damodaran)](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html)
-- [AAA / Aaa rating (FourWeekMBA, Oct 29 term sheet)](https://fourweekmba.com/ai-aaa-vs-double-b-microsofts-25b-and-anthropics-rating-gap/)
-- [Peer ratings: Alphabet (StreetInsider)](https://streetinsider.com/Corporate+News/Alphabet+prices+%2420+billion+multi-tranche+bond+offering/25970761.html), [Amazon S&P AA (GuruFocus)](https://finance.yahoo.com/news/amazon-raises-54b-record-bond-144705950.html), [Amazon Fitch AA- (FI-Desk)](https://www.fi-desk.com/amazon-issues-bumper-debt-offering/)
+- [AAA / Aaa rating (FourWeekMBA)](https://fourweekmba.com/ai-aaa-vs-double-b-microsofts-25b-and-anthropics-rating-gap/); peer ratings: [Alphabet](https://streetinsider.com/Corporate+News/Alphabet+prices+%2420+billion+multi-tranche+bond+offering/25970761.html), [Amazon S&P](https://finance.yahoo.com/news/amazon-raises-54b-record-bond-144705950.html), [Amazon Fitch](https://www.fi-desk.com/amazon-issues-bumper-debt-offering/)
 - [Cloud companies' cash outlook (S&P Global Ratings)](https://press.spglobal.com/2026-08-27-AI-Infrastructure-Investment-To-Exceed-1-3-Trillion-By-2027,-S-P-Global-Ratings-Says)
-- [S&P 500 weight (KuCoin, SPY Oct 2)](https://www.kucoin.com/blog/ae-nvidia-apple-and-microsoft-sp500-concentration)
-- [OpenAI behind sales goals (Motley Fool)](https://www.fool.com/investing/2026/12/04/why-nvidia-just-dropped-again/)
-- Trailing P/E, 52-week high and analyst ratings: Robinhood
-
-Last updated: 2026-12-06
+- [S&P 500 weight (State Street SPY)](https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-sp-500-etf-trust-spy)
+- Price history, trailing P/E, market value and Robinhood analyst ratings: Robinhood
 
 _Not personal financial advice._

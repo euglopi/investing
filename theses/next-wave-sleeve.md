@@ -1,0 +1,197 @@
+# Next-wave sleeve: biotech, quantum, robotics, other
+
+Last updated: 2026-12-25. Prices are Dec 24, 2026 closes. Not personal financial advice. This is a screen, not a full checklist report: no single company here is cleared to buy.
+
+## Bottom line
+
+| Question | Answer |
+| --- | --- |
+| How much | $1,000 of $10,000 (10%) |
+| In funds | $900: XBI $500, BOTZ $250, QTUM $150 |
+| In single names | $0 today. $100 held back for 1 name that passes a full report |
+| Money in loss-making companies, counted inside the funds | About $470 at most on the parts checked, under the $500 cap |
+
+## 1) Posts arguing for a wave
+
+Posted dates for the "Collection" rows are worked out from the post's web address, so treat them as approximate. "Not checked" means no one has verified it; do not buy on it.
+
+| Post (date) | Wave | Pitched | What it claims | Verdict (source, date) |
+| --- | --- | --- | --- | --- |
+| [notyourdad.co](https://www.instagram.com/p/DevMZJcoUQR/) (Nov 9, 2026) | Digital biology | Watching ASML, Thermo Fisher; poster says he sticks to index funds | Jensen Huang calls digital biology the next big thing; brain-cell chips run on about 25 watts | Quote true but old, [circulating since 2023](https://x.com/sethbannon/status/1732255802709491977). 25 to 30 watts true ([report](https://internationalfinance.com/magazine/technology-magazine/the-server-rack-that-has-to-be-fed-every-3-days/)). "A million times less energy" not checked |
+| [ceowatchlist](https://www.instagram.com/reel/DgaYupVRoU3/) (Dec 1) | Gene editing | BEAM; sells a paid investment club | Cathie Wood bought about $8M of BEAM near $25; target near $50 | Buying roughly true ([ARK trades](https://arkfunds.io/api/v2/etf/trades?symbol=ARKK), third-party copy, Nov 2026). Average analyst target $49.62, range $26 to $80 (Robinhood, Dec 2026). Skip the paid club |
+| [thedailystockmarket](https://www.instagram.com/reel/DEIVWZevjnQ/) (Dec 28, 2024; same claim saved twice) | AI drug discovery | Recursion and other small stocks | Nvidia owns these 6 penny stocks | False now: old filing. [Nvidia's Sep 30, 2026 filing](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000084/information_table.xml) has none of them; it holds $13M of Generate Biomedicines |
+| [invest.with.mp](https://www.instagram.com/reel/DfutEiJuGES/) (Nov 14) | Biotech, quantum | 7 funds including XBI, QTUM | These funds beat the market | True this year to Dec 24: XBI +29.0%, QTUM +18.4%, VOO +9.8% (price data) |
+| [markvictorn](https://www.instagram.com/p/DfcY4thBoce/) (Nov 7) | Quantum | QTUM, IonQ, Rigetti, D-Wave | "Microsoft's CEO" says quantum is where AI was 5 years ago; $71B market by 2035; US put $100M in | False: it was [Google parent Alphabet's CEO](https://www.techradar.com/pro/quote-of-the-day-by-alphabet-ceo-sundar-pichai-quantum-is-where-ai-was-five-years-ago-insight-on-the-next-big-tech-craze). $71B is the top of a [$43B to $71B range](https://postquantum.com/industry-news/mckinsey-quantum-monitor-2026/). $100M each went to D-Wave and Rigetti, [not IonQ](https://www.techtimes.com/articles/317006/20260522/us-commerce-dept-buys-nine-quantum-companies-ibm-d-wave-rigetti-among-2b-recipients.htm) (May 2026) |
+| [markvictorn](https://www.instagram.com/reel/DfpLp08Ajt2/) (Collection, Nov 12) | Quantum, chips | QTUM, SMH | QTUM: 71 stocks, 48% average over 3 years, over $5B | Does not match today: 87 holdings, $4.64B ([QTUM](https://stockanalysis.com/etf/qtum/), Dec 25). 3-year total +151% |
+| [growwithamrittoor](https://www.instagram.com/reel/DhJVoK7BQE2/) (Collection, Dec 19) | Quantum | IonQ, Quantinuum, IQM, a quantum fund | IonQ raised its sales target to $500M and reached the last DARPA (Pentagon research agency) round; Oracle is buying Quantinuum machines; about $2B cash; IQM sold 23 computers | IonQ true: [$505M to $515M](https://investors.ionq.com/news/news-details/2026/IonQ-Announces-Record-3Q26-Revenues-and-Raises-FY2026-Guidance-to-505---515-Million-as-Backlog-Grows-to-1-2-Billion/) (Nov 5) and [final round](https://thequantuminsider.com/2026/10/08/ionq-advances-to-final-stage-of-darpa-quantum-benchmarking-initiative/) (Oct 2026). Cash true: [$1.94B](https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm). Oracle misleading: a joint test program is announced, not a purchase. IQM sales and backers not checked |
+| [investwithgigi](https://www.instagram.com/reel/DgbQl89t_fP/) (Collection, Dec 2) | Quantum | D-Wave, IonQ, Rigetti | D-Wave backlog up 1,200% while orders fell; IonQ sales over 4x, nearly half bought in; Rigetti about $500M cash and about $1M quarterly sales | IonQ true: sales $173.8M, up 336%, $83.5M from an acquired company (Nov 5). Rigetti sales $1.4M, roughly true. D-Wave and Rigetti cash not checked |
+| [stocksonthestreet](https://www.instagram.com/reel/Dcq3TcsxgO9/) (Collection, Aug 30) | Quantum | Quantinuum (as heard) | "The Nvidia of quantum" | Opinion |
+| plugandplaytc [1](https://www.instagram.com/reel/DfCzOcAgu5X/), [2](https://www.instagram.com/reel/DfCzLCNALsq/) (Collection, Oct 28) | Quantum | None; report sign-up | $4.5B market by 2030 | Forecast, not checked |
+| [mstrmkt](https://www.instagram.com/reel/DhBQEcPEve3/) (Collection, Dec 16) | Quantum (warning) | None | Quantum stocks far down this year to Dec 15: QBTS -66.5%, RGTI -51.7%, QUBT -49.3%, IONQ -33.7% | Caption figures, not re-checked; a useful reminder of the risk |
+| [betterwavefinance](https://www.instagram.com/p/DgK1P-vBn94/) (Nov 25) | Robot parts | MP, Moog, Timken | Musk sees a billion robots; Goldman sees a $138B market by 2035; parts makers win | Goldman figure [reported by press](https://www.investing.com/news/stock-market-news/goldman-sachs-raises-humanoid-robot-forecast-sees-auto-role-93CH-4882346), note not opened. Timken's 25% to 30% is the share of robot parts cost it says it can compete for, not its sales |
+| [jgreenwealth](https://www.instagram.com/reel/DgiNgbzhmVa) (Dec 4) | Physical AI (AI in machines) | Teradyne, Rockwell, Autodesk, BOTZ | Bezos is betting big, so these benefit | Bezos company [valued $41B in June](https://axios.com/2026/06/11/prometheus-bezos-industrial-ai). Teradyne growth is [mostly chip testing](https://www.sec.gov/Archives/edgar/data/97210/000119312526441091/ter-20260927.htm); robotics $96M of $1,306M. Rockwell software +15% true, [company sales +1%](https://www.sec.gov/Archives/edgar/data/1024478/000102447826000045/fy2026ex99.htm). [Autodesk +17% true](https://www.sec.gov/Archives/edgar/data/769397/000076939726000069/q327pressrelease.htm) |
+| [capitallgrowth](https://www.instagram.com/reel/Dgc9e8FIugb) (Dec 2) | Robotics | Ouster (laser sensors) | Jensen's "app layer" is next | Ouster sales +50% true but includes a bought business and royalties; product sales +42%. Cash about 20% of market value, not 25% ([filing](https://www.sec.gov/Archives/edgar/data/1816581/000162828026069487/exhibit991-9302026.htm), Sep 30) |
+| [ttitomschmidt](https://www.instagram.com/reel/Dgf1RWyBOLO/) (Collection, Dec 3) | Humanoid robots | Parts makers; private pre-listing deals | Morgan Stanley: 1B robots by 2050 | Forecast true ([Morgan Stanley](https://www.morganstanley.com/insights/articles/humanoid-robot-market-5-trillion-by-2050), Apr 2025), but it sees only about 13M by 2035. Avoid the private deals |
+| [be.invested](https://www.instagram.com/reel/Dgg0OPJTEUQ/) (Collection, Dec 4) | Humanoid robots | Map of 17 companies | Who makes what, and this year's price moves | Not checked |
+| [barebone.ai](https://www.instagram.com/reel/DdHMIymMK7G/) (Collection, Sep 10) | Robot joints | MP, Nidec, Ametek, Harmonic Drive, others | Ametek supplies Tesla's robot motors; Harmonic Drive orders +56% | Not checked; treat the Tesla link as unproven |
+| [markvictorn](https://www.instagram.com/reel/DgFklJvh6SI/) (Collection, Nov 23) | Robot magnets | MP | Pentagon and Apple money | Not checked |
+| [stocksonthestreet](https://www.instagram.com/reel/DfS8if7JOCy/) (Collection, Nov 3) | Surgery robots | Intuitive Surgical, Novo | Good businesses to own | Opinion |
+| [mikes.ai](https://www.instagram.com/reel/DfxIaf-CzXC) (Nov 15) | Robotics (passing mention) | Amazon | Amazon has a million robots | True ([Amazon](https://www.aboutamazon.com/news/operations/amazon-million-robots-ai-foundation-model), June 2025) |
+| [rossgivens_](https://www.instagram.com/p/DgFe6pUj_VH/) (Nov 23) | Space | SpaceX | Druckenmiller bought it | Misleading weight: 0.7% of his list; his biggest holding is Natera, about 29% ([filing](https://www.sec.gov/Archives/edgar/data/0001536411/000153641126000011/form13f_20260930.xml), Sep 30) |
+| [russellckai](https://www.instagram.com/reel/Dc5Hw4SP8ak) (Sep 5) | Space | SpaceX | $1.8T space economy by 2035 | True as a [forecast for the whole industry](https://www.weforum.org/publications/space-the-1-8-trillion-opportunity-for-global-economic-growth/) (Apr 2024) |
+| [yourmoneyandmacro](https://www.instagram.com/reel/Deue756Al1N/) (Collection, Oct 20) | Space | SpaceX | Worth $20T to $50T one day | Opinion |
+| [capitallgrowth](https://www.instagram.com/reel/DgibzjvCNqH/) (Collection, Dec 4) | Space (among others) | AST SpaceMobile | Upside case | Not checked |
+| [mikes.ai](https://www.instagram.com/reel/DeB9UFjCFQh/) (Oct 3) | Nuclear | Vistra, X-energy, Centrus, Oklo, NuScale | Some could rise 10x | Opinion; 4 of the 5 were 71% to 86% below their highs; "only approved" NuScale claim misleading |
+| [kevinolearytv](https://www.instagram.com/reel/DgX_R7WIxHZ/) (Nov 30) | Power | Power generation | Power is the bottleneck | Opinion |
+| [markvictorn](https://www.instagram.com/reel/DgKuXCghtYT/) (Collection, Nov 25) | Batteries | First Phosphate (PHOS) | Phosphate shortage coming | **Paid ad** (says so itself). Avoid |
+| [thedailystockmarket](https://www.instagram.com/reel/DhA4H9MBKdq/) (Collection, Dec 16) | Power | Grid AI (GRDX) | New winner | **Paid ad.** Avoid |
+
+2 other saved posts are about today's AI chips rather than a future wave ([chip eras](https://www.instagram.com/p/DgVdSs4IgzE/), [supply chain](https://www.instagram.com/p/DgWGPwmILgr/)). A Bloomberg article on [robots, banks and Chinese chips](https://www.bloomberg.com/features/2026-how-to-invest-a-million-dollars-q3-2026/) could not be opened.
+
+## 2) The waves
+
+### Biotech (first)
+
+**In plain words:** computers design new drugs, and doctors edit faulty genes inside the body.
+
+| Who | What they have said |
+| --- | --- |
+| Jensen Huang, Nvidia CEO, [Jan 12, 2026](https://nvidianews.nvidia.com/news/nvidia-and-lilly-announce-co-innovation-lab-to-reinvent-drug-discovery-in-the-age-of-ai) | AI's "most profound impact will be in life sciences". Announced a lab with Eli Lilly, up to $1B over 5 years |
+| Dario Amodei, Anthropic CEO, [Oct 2024 essay](https://www.darioamodei.com/essay/machines-of-loving-grace) | Powerful AI could fit 50 to 100 years of biology progress into 5 to 10 (a "compressed 21st century") |
+| Amodei, [Dec 2026 coverage](https://www.foxbusiness.com/technology/anthropic-ceo-says-ai-could-cure-most-major-diseases-within-next-decade) | Most major diseases could be cured within about 10 years (press report; he has a stake in AI looking powerful) |
+
+**Where it stands:** real drugs from gene editing exist; an AI-designed drug has not yet been approved in anything checked here.
+
+| Company | Price | Market value | Latest quarter (Sep 30, 2026) | Status |
+| --- | --- | --- | --- | --- |
+| CRISPR Therapeutics (CRSP) | $40.21 | $3.9B | Own sales $12.7M, loss $111M, cash $2.28B ([release](https://biospace.com/press-releases/crispr-therapeutics-provides-business-update-and-reports-third-quarter-2026-financial-results)) | Partner Vertex sold $99M of the approved Casgevy |
+| Beam (BEAM) | $26.08 | $2.7B | Loss about $134M (third-party), cash $1.0B ([release](https://www.globenewswire.com/news-release/2026/11/03/3394035/0/en/index.html)) | Plans to file first drug for approval at end 2026 |
+| Intellia (NTLA) | $9.52 | $1.34B | Sales $7.2M, loss $127.5M, cash $615M ([release](https://investingnews.com/intellia-therapeutics-announces-third-quarter-2026-financial-results-and-business-updates)) | FDA decision date Mar 10, 2027; had a safety hold on another drug in 2025 |
+| Verve | gone | | | [Bought by Eli Lilly](https://investor.lilly.com/node/52651), July 2025 |
+| Recursion (RXRX) | $2.94 | $1.83B | Sales $18.6M, loss $119M, cash $561.5M ([release](https://finviz.com/news/413647/recursion-reports-third-quarter-2026-financial-results-and-extends-cash-runway-highlights-positive-clinical-data-in-rec-4881-and-rec-1245-sanofi-development-candidate-option-and-appointment-of-fred-hassan-as-chair)) | No approved drug |
+| Schrödinger (SDGR), software rival of Recursion | $24.27 | $1.8B | Sales $64.5M, loss $37.7M, cash $373M ([release](https://www.sec.gov/Archives/edgar/data/0001490978/000149097826000075/sdgr-20260930x8kxexx991.htm)) | Has real software sales |
+| Generate (GENB) | $12.20 | $1.6B | Sales $4.2M, loss $88M, cash $404M ([summary](https://www.panabee.com/news/generate-biomedicines-earnings-q3-2026)) | 2 late-stage asthma trials |
+| Absci (ABSI) | $8.54 | $1.5B | Sales $0.3M, loss $33M | Early |
+| Insilico (Hong Kong 3696) | HK$27.40 (midday Dec 24) | HK$16B | First half 2026 sales $106M, first profit on an adjusted basis ([release](https://www.unite.ai/insilico-medicine-posts-first-profit-106-3m-revenue-in-first-half-of-2026/)) | AI-found lung drug in Phase 3; results not before end 2027. Sales came mostly from upfront deal payments |
+| Isomorphic Labs (Google's) | private | | $5B raised ([status](https://presenc.ai/research/isomorphic-labs-funding-and-clinical-trial-status-2026)) | No human trial announced as of late Nov 2026. Reachable only through GOOGL |
+| Eli Lilly (LLY) | $1,349.81 | $1.27T | Profitable, price about 44x earnings | Owns Verve, partner of Nvidia. Novo is its main rival |
+
+### Quantum
+
+**In plain words:** a new kind of computer that may one day solve problems ordinary computers cannot. Today sales are tiny next to company values.
+
+| Company | Price | Market value | Latest quarter | Note |
+| --- | --- | --- | --- | --- |
+| IonQ (IONQ) | $31.02 | $14.4B | Sales $173.8M ($83.5M from a bought chip factory); operating loss $433M; reported "profit" $564M is a paper gain | Cash and investments $3.7B after a $2.0B share sale |
+| Quantinuum (QNT) | $64.02 | $17.0B | Sales $9.1M, loss $118M, cash $1.94B | 2026 sales forecast $31M to $34M, so about 500x sales |
+| Rigetti (RGTI) | $10.78 | $3.7B | Sales $1.4M, loss $3.1M | |
+| D-Wave (QBTS) | $9.18 | $3.5B | Sales $4.5M, loss $48M | |
+| IQM (IQMX) | $13.46 | $3.6B | Not checked | |
+
+### Robotics and physical AI
+
+**In plain words:** AI that moves things: factory arms, surgery robots, self-driving machines and, later, human-shaped robots.
+
+| Company | Price | Market value | Money today | Note |
+| --- | --- | --- | --- | --- |
+| Intuitive Surgical (ISRG) | $438.28 | $152B | Profitable ($818M, June quarter), about 53x earnings | Surgery-robot leader |
+| Teradyne (TER) | $220.35 | $34B | Profit $342M | Robots are $96M of $1,306M sales; rival in arms: Fanuc |
+| Rockwell (ROK) | $404.33 | $44B | Profit $346M, about 32x | Factory automation |
+| Tesla (TSLA) | $393.52 | $1.55T | Profit $787M, about 433x | Robot sales to outsiders [pushed to about end 2027](https://humanoid.guide/tesla-confirms-optimus-production-targets-late-2027-sales/); early production only |
+| Figure | private | $39B (Sep 2025 round) | | BMW [said its test was not real production](https://getleadwave.io/dossier/figure-ai) (secondhand, Oct 2026) |
+| Boston Dynamics (owned by Hyundai) | private | | Unprofitable | [Listing unlikely in 2027](https://www.humanoidsdaily.com/news/boston-dynamics-ipo-unlikely-2027) |
+| Agility (AGLT) | $17.86 | $4.3B | Loss-making | Listed Nov 2026 |
+| Ouster (OUST) | $28.91 | $2.1B | Sales $59M, loss $14M | Sensors; rival: Hesai |
+| Symbotic (SYM) | $34.07 | $20.6B | Profit $11M, about 163x | Warehouse robots |
+| MP Materials (MP) | $41.56 | $7.4B | Sales $148M, loss $21M | Magnets |
+| Chips inside robots | NVDA $141.83, QCOM $164.86 | | Both profitable | NVDA already held |
+
+### Other waves
+
+Space, nuclear and power each have posts. Nuclear and power are mostly today's AI build-out, and space is heavily SpaceX. Neither gets sleeve money now.
+
+## The funds
+
+Fund sources: [stockanalysis.com](https://stockanalysis.com/etf/xbi/holdings/) fund pages (holdings dated Dec 21 to 24, 2026) and Robinhood price history. Returns include dividends, to Dec 24, 2026. "3-year" is the total from Dec 22, 2023, not per year. VOO (the S&P 500) for comparison: 1-year +8.5%, 3-year +64.5%.
+
+| Fund | Yearly fee | Size | Holdings | 1-year | 3-year | What it really holds |
+| --- | --- | --- | --- | --- | --- | --- |
+| XBI | 0.35% | $11.0B | 160 | +24.6% | +80.8% | Many small and mid-size drug makers in near-equal slices. Only [32% by weight was profitable](https://www.trefis.com/data/etfs/XBI) (Aug 9, 2026) |
+| IBB | 0.44% | $11.9B | 248 | +28.4% | +67.3% | Mostly big, older drug makers: top 4 are 31% |
+| ARKG | 0.75% | $1.8B | 35 | +51.6% | +39.4% | Manager's picks; DNA testing and tools as much as cures. At least half is loss-making |
+| HLTH (AI in health) | 0.75% | $44M | not checked | launched July 2026 | | Tiny and new |
+| AIHC (AI drug discovery) | 0.75% | | | | | [Filed](https://www.sec.gov/Archives/edgar/data/0001511699/000089418926029261/ck0001511699-20261007.htm), no trading found |
+| QTUM | 0.40% | $4.6B | 87 | +16.6% | +151.3% | Mostly chip and tech companies. Pure quantum names are about 16% together, about 1% to 2% each ([full list](https://www.defianceetfs.com/qtum-full-holdings/)) |
+| BOTZ | 0.68% | $2.8B | 83 | -12.6% | +13.5% | Factory and surgery robots plus Nvidia. Very few human-shaped robot names |
+| ROBO | 0.95% | $1.8B | 89 | +4.8% | +29.8% | Wider spread, includes loss-makers |
+| ARKQ | 0.75% | $1.6B | 37 | -10.0% | +86.5% | Not a robot fund: Tesla, SpaceX, defense |
+| UFO (space) | 0.75% | $0.4B | 63 | +4.2% | +138.5% | SpaceX 15%, then Rocket Lab and satellite firms |
+| ARKX (space) | 0.75% | $0.6B | 32 | -2.1% | +90.7% | SpaceX, defense, Deere, Amazon |
+| NLR (nuclear) | 0.52% | $2.4B | 26 | -33.6% | +25.6% | Utilities and uranium miners |
+| URA (uranium) | 0.69% | $4.1B | 58 | -31.0% | +22.9% | Cameco alone is 22% |
+
+### Top 10 holdings (%)
+
+| Fund | Top 10 |
+| --- | --- |
+| XBI | ORKA 1.81, ALKS 1.80, TWST 1.60, NTRA 1.49, TVTX 1.49, ERAS 1.48, RYTM 1.48, SYRE 1.46, UTHR 1.44, MRNA 1.43 |
+| IBB | AMGN 8.06, VRTX 8.01, REGN 7.68, GILD 7.34, ARGX 4.00, BIIB 3.26, NTRA 3.15, INSM 2.72, RVMD 2.67, ILMN 2.58 |
+| ARKG | TEM 8.92, TWST 8.66, TXG 8.51, ABSI 5.40, GH 5.21, CRSP 4.81, ILMN 4.36, NTRA 4.33, LLY 4.06, BEAM 3.84 |
+| QTUM | IQMX 1.67, Xanadu 1.59, LSCC 1.47, Pasqal 1.44, AVGO 1.36, ARM 1.32, QNT 1.31, ORCL 1.31, COHR 1.27, CRWV 1.26 |
+| BOTZ | ISRG 10.16, Fanuc 9.27, Keyence 8.62, ABB 7.37, NVDA 5.54, SMC 4.87, Daifuku 3.20, Inovance 3.08, TSLA 2.41, CGNX 2.39 |
+| ROBO | Cash 3.59, Harmonic Drive 2.26, Fanuc 1.83, NOVT 1.82, UBTech 1.78, XPEV 1.77, Advantech 1.75, Hiwin 1.70, ONDS 1.69, ISRG 1.68 |
+| ARKQ | TSLA 13.33, SPCX 10.89, KTOS 5.23, RKLB 4.47, AMZN 4.03, GOOG 4.01, AVAV 4.01, PLTR 3.87, NVDA 3.76, LHX 3.58 |
+| UFO | SPCX 15.37, RKLB 8.78, ASTS 4.90, ECHO 4.89, TRMB 4.77, SIRI 4.53, GRMN 4.52, VSAT 4.27, GSAT 3.66, MDA 3.58 |
+| ARKX | SPCX 11.70, AVAV 7.67, LHX 6.66, RKLB 6.63, KTOS 5.94, DE 5.61, AMZN 5.15, PLTR 4.24, TSLA 3.94, NVDA 3.68 |
+| NLR | CEG 8.84, CCJ 7.80, PEG 6.51, Fortum 6.15, BWXT 5.85, XE 5.66, NexGen 5.24, OKLO 4.77, Kazatomprom 4.64, Paladin 4.59 |
+| URA | CCJ 22.49, Sprott Uranium 8.39, NexGen 6.43, Kazatomprom 4.94, OKLO 4.46, UEC 3.67, Itochu 3.14, Paladin 2.98, Aecon 2.82, Samsung C&T 2.58 |
+
+## 3) Verdicts
+
+| Name | Verdict | Reason |
+| --- | --- | --- |
+| XBI | **Default for biotech** | Cheapest biotech fund, spread in near-equal slices across the young drug makers |
+| BOTZ | **Default for robotics** | Mostly profitable leaders; down 12.6% this year, so less chasing |
+| QTUM | **Default for quantum, small** | Owns every quantum name in small slices beside profitable chip firms |
+| CRSP | Full report | Has an approved product and $2.28B cash against a $3.9B value |
+| LLY | Full report, for the main 10 to 15 (not the sleeve) | Profitable and already doing AI drug discovery and gene editing |
+| ISRG | Full report, for the main 10 to 15 | The robot business that already earns money |
+| BEAM | Watch | Approval filing due; report after it is filed |
+| NTLA | Watch | All hangs on a Mar 10, 2027 decision |
+| IBB | Pass | Mostly older big drug makers, less "next wave" |
+| ARKG | Pass | Higher fee, 35 manager picks, up 51.6% in a year |
+| RXRX, ABSI, GENB | Pass | Large losses, no approved drug |
+| SDGR | Pass for now | Software sales grow slowly and it still loses money |
+| Insilico | Pass | Hong Kong listing, very jumpy, sales depend on one-off deal payments |
+| IONQ, QNT, RGTI, QBTS, IQMX | Pass | Values far ahead of sales |
+| TSLA | Pass | 433x earnings for a robot not yet sold to outsiders |
+| TER, ROK | Pass as robot bets | Mostly something else |
+| OUST, SYM, MP, AGLT | Pass | Losses or very high price for thin profit |
+| ROBO, ARKQ | Pass | Higher fee; ARKQ is not mainly robots |
+| HLTH, AIHC | Pass | Tiny, new or not trading |
+| UFO, ARKX, NLR, URA | Pass | Not sleeve waves now |
+| PHOS, GRDX, paid clubs, private pre-listing deals | Avoid | Paid promotion or no way to check |
+
+## 4) Recommended sleeve for $10,000
+
+| Holding | Dollars | Lot 1 (now) | Lot 2 (+2 weeks) | Lot 3 (+4 weeks) | Loss-making part, estimate |
+| --- | --- | --- | --- | --- | --- |
+| XBI | $500 | $167 | $167 | $166 | about $340 (68%) |
+| BOTZ | $250 | $84 | $83 | $83 | small; all of its top 10 earn money (rest not checked) |
+| QTUM | $150 | $50 | $50 | $50 | about $25 (the 16% pure quantum) |
+| 1 single name after a passing report | $100 | | | | $100 |
+| **Total** | **$1,000** | **$301** | **$300** | **$299** | **about $470** |
+
+Lots: buy the next one early if the price falls 10% from the last buy. The $100 stays in cash until a report passes.
+
+| Point to watch | Why it matters |
+| --- | --- |
+| The funds hold many loss-makers | Counting them, XBI alone uses about $340 of the $500 cap. Any other loss-making stock elsewhere in the portfolio shares the same $500 |
+| The $470 is an estimate with about $30 of room | Loss-makers in the unchecked parts of BOTZ and QTUM could use it up |
+| The fund-counting is a choice | The checklist treats a wide fund differently from 1 stock. Counting XBI this way is the careful reading. Raising the sleeve above $1,000 needs your yes to raise the cap |
+| AI overlap | QTUM and BOTZ add Nvidia, Broadcom, Arm, Oracle, CoreWeave exposure; count it toward the 30% AI cap |
+| Timing | XBI is up a lot in 1 year; that is why it is bought in 3 lots |
+
+## Not checked
+
+Claims marked "not checked" above; how much of BOTZ, QTUM and IBB loses money beyond the top holdings; IQM's results; a single midday price for Insilico. Company figures taken from press summaries should be confirmed in filings during the full report.
