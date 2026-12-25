@@ -237,7 +237,7 @@ Fund sources: [stockanalysis.com](https://stockanalysis.com/etf/xbi/holdings/) f
 
 ## 4) Exposure and evidence
 
-Treat the entire proposed amount in these funds as speculative until each holding has a dated weight, profitability check and shared-risk classification. Count all of QTUM and BOTZ toward the AI limit in the meantime. Inspect each underlying company against the single-stock cap before entry. The earlier top-10 samples cannot establish a ceiling on losses or a full look-through.
+Treat the entire proposed amount in these funds as speculative until each holding has a dated weight, profitability check and shared-risk classification. Include all of QTUM and BOTZ in AI exposure in the meantime. Inspect each underlying company against the single-stock cap before entry. The earlier top-10 samples cannot establish a ceiling on losses or a full look-through.
 
 - [State Street XBI](https://www.ssga.com/us/en/institutional/etfs/state-street-spdr-sp-biotech-etf-xbi) · 158 holdings on Dec 24. The top 10 totaled 15.48% on Dec 23.
 - [Defiance QTUM](https://www.defianceetfs.com/qtum/) · 91 holdings. On Dec 24 IQM was 1.71%, Broadcom 1.40% and CoreWeave 1.35%.

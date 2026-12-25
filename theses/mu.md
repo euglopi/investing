@@ -104,7 +104,7 @@ David Tepper’s Appaloosa grew from [975,000 shares in June](https://www.sec.go
 
 ## 5. Position size · Zero
 
-A $100 investment at the close would lose about $91.02 if repriced to the discounted downside today. A worse outcome is possible. Shared risk is AI infrastructure. AI memory shares the 30% limit on invested stocks with chip, cloud, power and cooling names. The [comparative QTUM fund](https://stockanalysis.com/etf/qtum/holdings/) snapshot used Dec 25 included MU at 1.17%. Count any actual fund holding proportionally.
+A $100 investment at the close would lose about $91.02 if repriced to the discounted downside today. A worse outcome is possible. Shared risk is AI infrastructure. AI memory shares demand risk with chip, cloud, power and cooling names. The [comparative QTUM fund](https://stockanalysis.com/etf/qtum/holdings/) snapshot used Dec 25 included MU at 1.17%. Count any actual fund holding proportionally.
 
 ## 6. Exit plan · Revisit if
 

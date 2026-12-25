@@ -133,7 +133,7 @@ Vistra does not publish the prices or the share of sales these contracts cover.
 
 **Dec 24 price check.** The [regular close](https://finance.yahoo.com/quote/VST/history/) was $148.74, +34.1% / -1.3% / -18.5% versus the trailing 12-month low / average close / high. The S&P and TipRanks highs imply 1.53–1.82× here and 1.73–2.05× at the limit. Panels overlap. No added weight for a high without verified assumptions.
 
-The 30% S&P upside test gives $153.01. The business is worth $132.47 discounted at 15%. The tighter first and full position limit is **$132.00**, 11.3% below the close. At 11×, $18 in cash per share before growth costs must survive the drop in hedge coverage after 2027. The model allows $1 a year in dividends. Keep the more cautious whole-dollar limit. This is a watch price. Check the 30% AI limit across all positions before buying.
+The 30% S&P upside test gives $153.01. The business is worth $132.47 discounted at 15%. The tighter first and full position limit is **$132.00**, 11.3% below the close. At 11×, $18 in cash per share before growth costs must survive the drop in hedge coverage after 2027. The model allows $1 a year in dividends. Keep the more cautious whole-dollar limit. This is a watch price. Measure AI exposure across all positions before buying.
 
 - **Revisions, disagreement, missing data and what could break the estimates:** targets range widely. KeyBanc dropped its buy rating (Nov 4) and CIBC trimmed to $175 (Nov 9); BMO raised to $201 (Dec 23). Older targets may not include the Dec 21 Amazon deal. Lower power prices or a long Texas pause would break them.
 
@@ -141,7 +141,7 @@ The 30% S&P upside test gives $153.01. The business is worth $132.47 discounted 
 
 - **If bought:** under 5% of capital to start, 10% at most, counting any Vistra held through funds. Plan for a loss of about 40% in the downside case, and more in an extreme storm like 2021.
 - **Shared risks:** a data-center slowdown, lower natural gas prices, Texas and PJM rule changes, extreme weather.
-- **AI-dependent?** Yes: power for data centers. It counts toward the 30% cap.
+- **AI-dependent?** Yes: power for data centers.
 
 ## 6. Exit plan — Buy triggers (watchlist)
 

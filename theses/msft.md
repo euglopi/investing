@@ -123,7 +123,7 @@ The 13F shows only the share cut: it has no option row or note, and privately ar
 ## 5. Position size if eligible
 
 - **Loss budget, exposure through funds and shared risks:** the downside case loses about $22 per $100 put in, and a price fall along the way can be larger. S&P 500 funds already hold 5.4% Microsoft (Dec 23); count that toward the 10% limit.
-- **AI-dependent?** Yes, as a cloud company buying AI hardware. It counts toward the 30% cap with chip, memory, networking and power names.
+- **AI-dependent?** Yes, as a cloud company buying AI hardware. It shares demand risk with chip, memory, networking and power names.
 
 ## 6. Exit plan — Pass
 
@@ -137,7 +137,7 @@ Review date: the day after the next earnings report.
 
 ## 7. Mechanics and purchase conditions
 
-At or below the lower of the business and [analyst limits](../stock-buy-checklist.md#analyst-and-price-checks), require room under the shared AI cap and higher free cash flow after finance-lease payments per share year over year in the next release. Avoid subtracting lease payments twice. Follow the [portfolio example](../portfolio-example.md) for sizing and timing. No order is implied.
+At or below the lower of the business and [analyst limits](../stock-buy-checklist.md#analyst-and-price-checks), measure AI exposure and require higher free cash flow after finance-lease payments per share year over year in the next release. Avoid subtracting lease payments twice. Follow the [portfolio example](../portfolio-example.md) for sizing and timing. No order is implied.
 
 ## Catalysts
 

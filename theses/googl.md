@@ -149,7 +149,7 @@ $3.58T market cap (Dec 24, 2026).
 
 - **If bought:** under 5% to start, 10% at most. S&P 500 funds already hold about 4.8% Alphabet, both share classes (Dec 24); count that toward the cap.
 - **Loss to plan for:** about 38% in the downside case.
-- **AI-dependent?** Yes. It is a hyperscaler (giant cloud company), so it counts toward the 30% cap with chip, memory, networking, power and cooling stocks.
+- **AI-dependent?** Yes. It is a hyperscaler (giant cloud company), so it shares demand risk with chip, memory, networking, power and cooling stocks.
 
 ## 6. Exit plan — Buy triggers (watchlist)
 

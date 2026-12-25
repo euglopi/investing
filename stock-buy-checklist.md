@@ -153,16 +153,15 @@ Separately add up companies that depend on the same customers or spending cycle.
 |---|---:|
 | 1 stock, first purchase | Under 5% |
 | 1 company, total | Use the staged limits above |
-| Companies that depend on AI infrastructure spending | 30% |
 | Short-term trading account | 10% |
 | Speculative businesses (step 3 early-stage row), including all Unicorn Hunt bets, speculative Next Wave and other main picks, and speculative earlier experiments | 10% |
 | 1 speculative stock | 3.5% |
 
 With every set of picks, show sector and industry weights as shares of invested money and total capital, including experimental holdings. Count funds by holding where known and flag gaps. Label the businesses in each sector and show its AI infrastructure amount. Reconcile AI exposure across regular stocks, Next Wave, funds and earlier experiments. Count each dollar once. Show other shared risks separately.
 
-Limits overlap. Companies that sell AI hardware, memory, networking, power and cooling, and the cloud companies that buy it, all count as AI-dependent: a spending slowdown lowers the buyers' stock prices along with the sellers', so the buyers are no hedge. Report shared exposure 2 ways, as a share of invested stocks and as a share of total investment capital, because cash on the side hides concentration; the cap applies to the invested-stocks figure. Compute both before and after every proposed purchase. Apply the same 2-way check to other shared risks when they appear: interest rates, consumer spending, oil, cryptocurrency.
+Count and report AI exposure across both lists, funds and experimental holdings as shares of invested stocks and total capital. AI exposure has no fixed cap and does not block a purchase by itself. Include suppliers of chips, memory, networks, power and cooling as well as cloud customers that depend on that spending. A slowdown can hurt both groups. Check both percentages before and after each proposed purchase. Report other shared risks, including rates, consumer spending, oil and cryptocurrency, the same way.
 
-Example: $3,000 of AI-dependent stocks in $10,000 of invested stocks is 30%, at the cap; in $40,000 of total investment capital it is 7.5%. Both are shown; the first decides.
+For example, $3,000 of AI-dependent holdings equals 30% of $10,000 invested and 7.5% of $40,000 in total capital.
 
 ## 6. What would change your mind?
 

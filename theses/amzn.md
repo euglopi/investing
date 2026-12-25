@@ -128,7 +128,7 @@ All 3 cases assume spending grows more slowly than sales after 2027, debt rises 
 ## 5. Position size — Watchlist: none yet
 
 - **Through funds:** S&P 500 funds hold about 4.2% Amazon (Dec 23); that counts toward the 10% cap.
-- **AI-dependent?** Yes, a cloud company building AI data centers. It counts toward the 30% cap with chip, memory, networking, power and cooling stocks.
+- **AI-dependent?** Yes, a cloud company building AI data centers. It shares demand risk with chip, memory, networking, power and cooling stocks.
 
 ## 6. Exit plan — Revisit if (watchlist)
 
