@@ -8,16 +8,16 @@ Last updated: 2026-12-25
 |---|---:|---:|
 | Main list | $7,500 | 75% |
 | Unicorn Hunt | $1,500 | 15% |
-| Proposed reserve from future deposits | $1,000 | 10% |
+| Reserve from future deposits | $1,000 | 10% |
 | **Total** | **$10,000** | **100%** |
 
-The seasonal entry test, speculative limits and reserve below await approval. The reserve would replace the current fully invested rule. Until then the [current business valuation and purchase rules](stock-buy-checklist.md) govern. Unfilled amounts stay unspent and are separate from a reserve.
+The [seasonal entry test](stock-buy-checklist.md#seasonal-entry), speculative budget and reserve apply. Every order still needs separate authority. Unfilled amounts stay unspent and are separate from a reserve.
 
 ## Main list
 
 Start with the highest-ranked company that qualifies. Target dollars reflect risk as well as conviction. Micron has the strongest near-term profit case. TSMC reports first. SpaceX is third because the computing business needs to grow into the price. Uber and Alnylam add different sources of demand. Vertiv benefits from denser servers. ASML is the sole supplier of the most advanced chip printing machines. Kratos, Sea and Cameco need stronger cash results.
 
-9 of 10 clear the 50% average upside goal at the Dec 24 close. ASML is the only proposed ranking exception. [S&P Global](https://stockanalysis.com/stocks/asml/forecast/) estimates 46.59% upside. The optics, light source and years of customer testing are hard to copy. A new supplier, lost export access or cut orders ends the exception. Buying still requires a qualifying close and entry at $1,314 or less if the $1,971 mean holds. No purchase exception is assumed.
+9 of 10 clear the 50% average upside goal at the Dec 24 close. ASML is the only ranking exception. [S&P Global](https://stockanalysis.com/stocks/asml/forecast/) estimates 46.59% upside. The optics, light source and years of customer testing are hard to copy. A new supplier, lost export access or cut orders ends the exception. Buying still requires a qualifying close and entry at $1,314 or less if the $1,971 mean holds. No purchase exception is assumed.
 
 In both tables, Buy percentages use Robinhood (RH), S&P Global via Stock Analysis (S&P) and TipRanks (TR), with separate counts in that order. The ranges use the Dec 24 close. Panels overlap. † S&P and TR supply the confirmed 12-month comparisons. Include the separately identified 12-month RH figures for SPCX and KTOS only. S&P governs the 50% test. For Cameco the Robinhood rating timestamp is stale. The other 2 Buy panels alone give 90.0–90.5% (21/10). Highs are optimistic scenarios, never odds. A price spike alone does not justify a larger position.
 
@@ -26,32 +26,36 @@ Trailing comparisons are relative to the low trade, mean daily close and high tr
 | Stock | Industry | Buy ratings · RH / S&P / TR (panel sizes) | 12-month avg. upside · S&P / TR† | 12-month high · S&P / TR† | Vs. trailing 12-month low / average / high | Allocation | Notes | What stands out | Verified holders |
 |---|---|---|---|---|---|---|---|---|---|
 | 1. [Micron Technology (MU)](theses/mu.md) | AI memory | 87.8–91.2% (57/49/32) | 69.3–70.7% | 3.95× | +173.0% / +5.2% / -39.4% | $1,100 (11%) | Stacked memory feeds AI accelerators. Competing factories could end the shortage. | About $43B of $172B commitments falls within a year. Refundable deposits count separately. | [Tepper +28%](https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/xslForm13F_X02/Form13FInfoTable.xml) · [Gerstner +24%](https://www.sec.gov/Archives/edgar/data/1541617/000154161726000010/xslForm13F_X02/q3202613f.xml) |
-| 2. [Taiwan Semiconductor Manufacturing (TSM)](theses/tsm.md) | AI chip production | 90.0–90.5% (n/a/21/10) | 58.0–70.1% | 1.92–2.87× | +16.6% / -10.7% / -28.6% | $850 (8.5%) | Advanced chip manufacturing and packaging. Taiwan risk can overwhelm good orders. | New plant spending pays only if demand keeps factories full. | [Gerstner’s Altimeter +0.3%](https://www.sec.gov/Archives/edgar/data/1541617/000154161726000010/xslForm13F_X02/q3202613f.xml)<br>[Tepper’s Appaloosa −5%](https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/xslForm13F_X02/Form13FInfoTable.xml)<br>[Druckenmiller’s Duquesne −94%](https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/xslForm13F_X02/form13f_20260930.xml)<br>[Wood’s ARK · Dec 24](https://arketftracker.com/etfs/combined/stocks/tsm) |
-| 3. [SpaceX (SPCX)](theses/spcx.md) | Space, broadband and AI computing | 79.1–82.4% (48/43/34) | 63.8–71.5% | 5.16× | +48.0% / +7.7% / -31.2% | $1,000 (10%) | Launch, Starlink and AI rentals. Reuse cuts costs while financing and share supply matter. | The $35B quarterly case requires a jump from $14.6B. Wait for $140 or reassess on fresh results. | [Musk trust · Dec 18 gift](https://www.sec.gov/Archives/edgar/data/1181412/000110465926139807/xslF345X06/tm2632362-1_4seq1.xml)<br>[Wood’s ARK · Dec 24](https://arketftracker.com/etfs/combined/stocks/spcx)<br>[Tepper’s Appaloosa added](https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/xslForm13F_X02/Form13FInfoTable.xml)<br>[Druckenmiller’s Duquesne new](https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/xslForm13F_X02/form13f_20260930.xml)<br>[Gerstner’s Altimeter −40.5%](https://www.sec.gov/Archives/edgar/data/1541617/000154161726000010/xslForm13F_X02/q3202613f.xml)<br>[Nvidia](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000084/xslForm13F_X02/information_table.xml) |
+| 2. [Taiwan Semiconductor Manufacturing (TSM)](theses/tsm.md) | AI chip production | 90.0–95.5% (22/21/10) | 58.0–70.1% | 1.92–2.87× | +16.6% / -10.7% / -28.6% | $850 (8.5%) | Advanced chip manufacturing and packaging. Taiwan risk can overwhelm good orders. | New plant spending pays only if demand keeps factories full. | [Gerstner’s Altimeter +0.3%](https://www.sec.gov/Archives/edgar/data/1541617/000154161726000010/xslForm13F_X02/q3202613f.xml)<br>[Tepper’s Appaloosa −5%](https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/xslForm13F_X02/Form13FInfoTable.xml)<br>[Druckenmiller’s Duquesne −94%](https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/xslForm13F_X02/form13f_20260930.xml)<br>[Wood’s ARK · Dec 24](https://arketftracker.com/etfs/combined/stocks/tsm) |
+| 3. [SpaceX (SPCX)](theses/spcx.md) | Space, broadband and AI computing | 79.1–82.4% (48/43/34) | 63.8–71.5% | 5.16× | +48.0% / +7.7% / -31.2% | $1,000 (10%) | Launch, Starlink and AI rentals. Reuse cuts costs while financing and share supply matter. | The $35B quarterly case requires a jump from $14.6B. Wait for $140 or reassess after stronger results around Feb 17. Q3 equipment spending was $19.6B against $14.6B of sales. | [Musk trust · Dec 18 gift](https://www.sec.gov/Archives/edgar/data/1181412/000110465926139807/xslF345X06/tm2632362-1_4seq1.xml)<br>[Wood’s ARK · Dec 24](https://arketftracker.com/etfs/combined/stocks/spcx)<br>[Tepper’s Appaloosa added](https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/xslForm13F_X02/Form13FInfoTable.xml)<br>[Druckenmiller’s Duquesne new](https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/xslForm13F_X02/form13f_20260930.xml)<br>[Gerstner’s Altimeter −40.5%](https://www.sec.gov/Archives/edgar/data/1541617/000154161726000010/xslForm13F_X02/q3202613f.xml)<br>[Nvidia](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000084/xslForm13F_X02/information_table.xml) |
 | 4. [Uber Technologies (UBER)](theses/uber.md) | Rides and delivery | 77.8–80.4% (52/51/27) | 51.3–53.5% | 1.93–2.43× | +9.9% / -15.1% / -30.1% | $900 (9%) | Rides and delivery share users. Driverless fleets could take them direct. | Pershing’s initial $67 cost was about 8% above the close. Delivery helps offset ride risk. | [Ackman’s Pershing · Nov 30](https://assets.pershingsquareholdings.com/wp-content/uploads/2026/12/14145953/PSH-Fact-Sheet-November-2026-Website.pdf)<br>[Gerstner’s Altimeter +19.5%](https://www.sec.gov/Archives/edgar/data/1541617/000154161726000010/xslForm13F_X02/q3202613f.xml)<br>[Tepper’s Appaloosa −4.9%](https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/xslForm13F_X02/Form13FInfoTable.xml) |
 | 5. [Alnylam Pharmaceuticals (ALNY)](theses/alny.md) | RNA medicines | 64.5–70.0% (31/30/26) | 65.2–66.5% | 2.38× | +19.9% / -36.9% / -59.7% | $850 (8.5%) | RNA medicines have proved the platform. One drug drives 87.5% of direct sales. | Q3 direct product sales grew 52%. Exclude the $1.88B noncash tax benefit. |  |
 | 6. [Vertiv (VRT)](theses/vrt.md) | AI power and cooling | 81.0–84.4% (38/32/21) | 56.4–65.4% | 2.03–2.24× | +16.9% / -26.7% / -51.2% | $700 (7%) | Power conversion and liquid cooling for denser servers. Orders can slip. | Q3 sales grew 61%. Test the next forecast against funded customer projects. |  |
-| 7. [ASML Holding (ASML)](theses/asml.md) | AI chipmaking equipment | 84.4–100.0% (45/41/7) | 46.6–80.1% | 1.99–2.09× | +26.7% / -12.9% / -32.8% | $500 (5%) | Only supplier of commercial extreme ultraviolet equipment for advanced chips. Export rules threaten sales. | Ranking exception only. A $1,314 entry would meet 50% even on the lower forecast. | [Tepper’s Appaloosa +30%](https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/xslForm13F_X02/Form13FInfoTable.xml) |
+| 7. [ASML Holding (ASML)](theses/asml.md) | AI chipmaking equipment | 84.4–100.0% (45/41/7) | 46.6–80.1% | 1.99–2.09× | +26.7% / -12.9% / -32.8% | $650 (6.5%) | Only supplier of commercial extreme ultraviolet equipment for advanced chips. Export rules threaten sales. | Ranking exception only. A $1,314 entry would meet 50% even on the lower forecast. | [Tepper’s Appaloosa +30%](https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/xslForm13F_X02/Form13FInfoTable.xml) |
 | 8. [Kratos Defense (KTOS)](theses/ktos.md) | Defense drones | 92.9–96.0% (28/25/23) | 107.7–110.9% | 3.57× | +26.4% / -44.9% / -74.9% | $550 (5.5%) | Military drones and propulsion. A production contract has to earn cash. | Only $2.07B of the order book was funded. The separate $15.5B bid list is uncertain. | [Wood’s ARKQ, ARKK and ARKX · Dec 24](https://arketftracker.com/etfs/combined/stocks/ktos) |
-| 9. [Sea Limited (SE)](theses/se.md) | Online retail, credit and games | 83.3–96.6% (31/29/12) | 61.0–67.3% | 1.95–2.21× | +23.1% / -20.3% / -48.2% | $650 (6.5%) | Shopee connects shopping, payments and lending. Write-offs can absorb the gains. | Q3 cash after new lending was about negative $637M before funding. | [ARKF · Dec 24](https://arketftracker.com/etfs/combined/stocks/se) |
+| 9. [Sea Limited (SE)](theses/se.md) | Online retail, credit and games | 83.3–96.6% (31/29/12) | 61.0–67.3% | 1.95–2.21× | +23.1% / -20.3% / -48.2% | $500 (5%) | Shopee connects shopping, payments and lending. Write-offs can absorb the gains. | Q3 cash after new lending was about negative $637M before funding. | [ARKF · Dec 24](https://arketftracker.com/etfs/combined/stocks/se) |
 | 10. [Cameco (CCJ)](theses/ccj.md) | Uranium and reactor services | 90.0–90.5% (n/a/21/10) | 60.7–70.2% | 1.93–2.59× | +19.2% / -31.3% / -50.0% | $400 (4%) | Long contracts supply nuclear fuel. Higher spot prices reach customers slowly. | Q3 realized price was US$65.78 per pound. Track contract resets and cash from Westinghouse. | [ARKQ · Dec 24](https://arketftracker.com/etfs/combined/stocks/ccj) |
 | **Total (10)** | | | | | | **$7,500 (75%)** | | | |
 
-## Proposed changes awaiting approval
+## Active rules
 
 | Rule | Change | Why | Cost |
 |---|---|---|---|
-| Seasonal entry | Use the dated event test and limits below for main-list purchases during this window. Keep long-term values visible. | A normal cycle in 2031 can miss a near-term supply shortage. | If growth slows, prices may fall toward much lower values. |
-| Speculative exposure | Allow 15% of the budget for the Hunt, at most 3.5% per name. Separately allow SpaceX up to $1,000 at full funding. Keep other speculative positions subject to their existing limits and show combined risk. | The $1,500 target cannot fit inside the current combined 10%. | SpaceX and the Hunt together risk $2,500 (25%) before earlier exposure. |
-| Reserve | Set aside $1,000 out of future funding. Review $200, $250, $300 and $250 at losses of 10%, 15%, 20% and 30% from the starting portfolio value adjusted for net deposits. | Avoid being forced to sell into weakness. | Cash misses part of a rally. |
+| Ranking · active | 10 names, 3 to 6 months, reviewed each season. Buy in conviction order. | Prioritize dated business developments. | Early buys may be concentrated. |
+| Analyst upside · active | Aim for 50% or more. Require a written exception for a uniquely defensible advantage. | Focus on greater potential upside. | Excludes some steady companies. |
+| Sizing · active | Raise individual targets only in steps supported by evidence and a loss budget. | Stronger businesses can earn more capital. | Each mistake can cost more. |
+| AI · active | Report shared exposure without a fixed cap. | Follow real demand. | A single slowdown can hit several holdings. |
+| Seasonal entry · active | Use the dated event test and limits below for main-list purchases during this window. Keep long-term values visible. | A normal cycle in 2031 can miss a near-term supply shortage. | If growth slows, prices may fall toward much lower values. |
+| Speculative exposure · active | Allow 15% of the budget ($1,500) for the Hunt, using 3.5% as the initial review level per name. Separately allow SpaceX up to $1,000 at full funding. Keep other speculative positions subject to their existing limits and show combined risk. | The $1,500 target cannot fit inside the current combined 10%. | SpaceX and the Hunt together risk $2,500 (25%) before earlier exposure. |
+| Reserve · active | Set aside $1,000 out of future funding. Review $200, $250, $300 and $250 at losses of 10%, 15%, 20% and 30% from the starting portfolio value adjusted for net deposits. | Avoid being forced to sell into weakness. | Cash misses part of a rally. |
 
 Review each reserve level once. No automatic orders. No reserve purchase without a qualifying price and fresh case. The existing experiment freeze continues. Use only capital actually funded when checking limits. The $1,100 Micron target needs the existing exceptional-company allowance. Its memory and packaging know-how, qualified production and long commitments support the 11% proposal. Competition from Samsung and SK hynix makes pricing the key risk. At the normal 10% limit, leave the excess unspent.
 
-## Proposed price tests and exit reviews
+## Seasonal price tests and exit reviews
 
 The prices below are for a possible first lot and any additions after a fresh check. They are maximums, not predictions. Use a day limit at or below the lower of the proposed maximum and the latest regular close. A missed order expires. Recheck before trying again. Confirm cash, spread, share increments, order eligibility and all existing positions. If a [fractional limit order](https://robinhood.com/us/en/support/articles/limit-order/) is unavailable, skip the order. Never round up to a whole share to force a purchase. Review immediately on a failure signal. Stop adding, verify the filing and reassess reducing or exiting. No automatic sales. Earnings dates marked est. come from calendar estimates checked Dec 25 and can move.
 
-| Stock | Dec 24 | Current report price test | Proposed maximum | Event in 2027 | Exit review if confirmed |
+| Stock | Dec 24 | Current report price test | Seasonal maximum | Event in 2027 | Exit review if confirmed |
 |---|---:|---:|---:|---|---|
 | MU | $760.19 | $210.77 | $760.19 | Mar 17 and Jun 23 est. · DRAM prices and HBM supply | Q2 sales miss $66.5B or pricing and the next outlook weaken together |
 | TSM | $348.11 | $230 | $348.11 | [Jan 14](https://investor.tsmc.com/english/quarterly-results/2026/q4) · capacity and spending | Gross margin below 60% or capacity costs outpace confirmed orders |
@@ -62,9 +66,9 @@ The prices below are for a possible first lot and any additions after a fresh ch
 | ASML | $1,344.54 | $910 | $1,314.00 | [Jan 27](https://www.investor.asml.com/) · 2027 outlook, shipments and export rules | Key customers lose access, forward orders are cut or a rival ships comparable equipment |
 | KTOS | $33.61 | $16.57 | $30.37 | Feb 22 est. · Valkyrie production awards | Funded backlog falls below $2.07B or production still consumes cash after 2 reports |
 | SE | $76.81 | $69.09 | $75.60 | Mar 2 est. · credit costs and Shopee margins | Loans over 90 days late rise above 1.5% or lending drains cash faster |
-| CCJ | $67.65 | $26.57 | $58.00 | Feb 12 est. · contract volumes and reactor cash | Canadian mine output guidance falls below 19.5M lb or Westinghouse cash weakens again |
+| CCJ | $67.65 | $26.57 | $58.00 | [Feb 12 est.](https://www.cameco.com/invest/events-presentations) · contract volumes and reactor cash | Canadian mine output guidance falls below 19.5M lb or Westinghouse cash weakens again |
 
-A price by itself never clears a purchase. Under the existing reports only Uber has a Starter verdict, with low confidence. The other 9 remain on watch. Alnylam closed $0.24 above its limit. Check patient growth without inventory gains. Sea needs better cash after lending. The seasonal proposal would keep the quality, financial reporting, funding and analyst tests. A hard block overrides every model.
+A price by itself never clears a purchase. Under the long-term valuations only Uber has a Starter verdict, with low confidence. The other 9 remain on watch. Alnylam closed $0.24 above its limit. Check patient growth without inventory gains. Sea needs better cash after lending. The seasonal test retains the quality, financial reporting, funding and analyst tests. A hard block overrides every model.
 
 ### What the proposed prices assume
 
@@ -80,27 +84,29 @@ Inputs below are dollars of modeled forward profit per share times an assumed ea
 | UBER | $4.10 × 20 = $82.00 | $3.55 × 14 = $49.70 | 33.0% | 19.4% | $174.69 |
 | ALNY | $8.00 × 28 = $224.00 | $6.00 × 20 = $120.00 | 30.4% | 30.1% | $256.15 |
 | VRT | $9.30 × 26 = $241.80 | $7.50 × 18 = $135.00 | 30.3% | 27.2% | $190.70 |
-| ASML | $60.00 × 28 = $1,680.00 | $45.00 × 22 = $990.00 | 27.9% | 24.7% | $123.29 |
+| ASML | $60.00 × 28 = $1,680.00 | $45.00 × 22 = $990.00 | 27.9% | 24.7% | $160.27 |
 | KTOS | $1.00 × 42 = $42.00 | $0.75 × 25 = $18.75 | 38.3% | 38.3% | $210.44 |
-| SE | $4.14 × 23 = $95.22 | $3.50 × 16 = $56.00 | 26.0% | 25.9% | $168.52 |
+| SE | $4.14 × 23 = $95.22 | $3.50 × 16 = $56.00 | 26.0% | 25.9% | $129.63 |
 | CCJ | $1.60 × 50 = $80.00 | $1.20 × 30 = $36.00 | 37.9% | 37.9% | $151.72 |
-| **All 10 miss** | | | | **28.2% of main** | **$2,116.32** |
+| **All 10 miss** | | | | **28.2% of main** | **$2,114.42** |
 
-Budget for a possible full loss on speculative positions including SpaceX. The modeled losses illustrate the risk, with no guarantee of selling anywhere near that price. A complete Hunt loss on top of this scenario would bring the modeled loss to about $3,616 (36.2% of the plan). Business failure could cost more. The event models require higher market multiples in several cases. Strong orders alone may already be priced in.
+Budget for a possible full loss on speculative positions including SpaceX. The modeled losses illustrate the risk, with no guarantee of selling anywhere near that price. A complete Hunt loss on top of this scenario would bring the modeled loss to about $3,614 (36.1% of the plan). Business failure could cost more. The event models require higher market multiples in several cases. Strong orders alone may already be priced in.
 
 ## Weekly plan
 
-Conditional on approval, cash and prices. No week is a quota. The default 4-week example totals $1,925 and assumes more than $2,000 of funded investment capital across accounts. At exactly $2,000, keep each first lot below $100. The default 4-week amounts use 10 first lots of $100 each and $925 of additions. The $125 alternatives require more than $2,500 funded and a prior fill. The first purchase must remain under 5% of current capital and within one quarter of the final position. If a position cap binds earlier, scale down. Any unused amount waits. No automatic catch-up.
+**Execution check.** These are dollar budgets. Robinhood Trading MCP accepts whole shares for limit orders. Its dollar and fractional orders require market pricing, which this plan excludes. A budget smaller than one share cannot fund a limit order through this route. Never raise the amount or remove a limit to make it fit. Check the broker again before use. Prices, business tests, funded risk and the actual authorized quantity all apply.
+
+Conditional on approval, cash and prices. No week is a quota. The default 4-week example totals $1,925 and assumes more than $2,000 of funded investment capital across accounts. At exactly $2,000, keep each first lot below $100. The default 4-week amounts use 10 first lots of $100 each and $925 of additions. The $125 alternatives require more than $2,500 funded and a prior fill. The first purchase must remain under 5% of current capital and within one quarter of the final position. If a position cap binds earlier, scale down. The first lot for each name is at most $100. For every skipped lot, review the highest-ranked qualifying name already started for an addition in a separate check. Require fresh evidence, available cash, room under its funded risk limit and its remaining target. Count every redirected dollar once against that week and the full target. Recheck unfilled amounts the next week. Do not keep old orders live. A new price or quantity requires a fresh decision. No automatic catch-up.
 
 | Week starting | Proposed dollars per stock at the limits above | Maximum from starting amount | What to check |
 |---|---|---:|---|
-| Dec 28 | MU, TSM, SPCX, UBER and ALNY $100 each | $500 (5%) | SPCX and ALNY are over their limits. Move the next qualifying first lots forward within the weekly budget, counting each once. |
+| Dec 28 | MU, TSM, SPCX, UBER and ALNY up to $100 each | $500 (5%) | SPCX and ALNY are over their limits. Move the next qualifying first lots forward within the weekly budget, counting each once. |
 | Jan 4 | VRT, ASML, KTOS, SE and CCJ $100 each | $500 (5%) | Only VRT was in range at the close. Skip it here if already started. |
 | Jan 11 | MU, TSM, UBER and ALNY $100 each, VRT $50 | $450 (4.5%) | TSMC reports Jan 14. If eligible, MU and UBER can rise to $125 each. |
 | Jan 19 | SPCX, ASML, KTOS and SE $100 each, CCJ $75 | $475 (4.75%) | Check TSMC’s outlook before ASML. If eligible, SPCX can rise to $125. |
 | **First 4 weeks** | **Default / including larger lots** | **$1,925 (19.25%) / $2,000 (20%)** | **Unspent cash stays available.** |
 
-Additional funding is illustrative. Stage additional January deposits only after settlement. Receiving it all at once increases cash available, with no change to the event tests. Keep the proposed $1,000 reserve separate from unfilled targets. The amounts below assume sufficient new funding and previous purchases. If a first purchase did not fill, apply the smaller first-lot rules.
+Additional funding is illustrative. Stage additional January deposits only after settlement. Receiving it all at once increases cash available, with no change to the event tests. Keep the $1,000 reserve separate from unfilled targets. The amounts below assume sufficient new funding and previous purchases. If a first purchase did not fill, apply the smaller first-lot rules.
 
 | Week | Only after results and review | Maximum added |
 |---|---|---:|
@@ -112,7 +118,7 @@ Additional funding is illustrative. Stage additional January deposits only after
 | **Extra through February** | **New deposits only** | **$1,275 (12.75%)** |
 | **Cumulative maximum** | **With the larger first-month amounts** | **$3,275 (32.75%)** |
 
-At unchanged Dec 24 prices and with no change in evidence, only $750 would pass the proposed 4-week price screen ($400 in week 1 and $350 in week 3). At the full $3,275 maximum the remaining main targets total $4,225 (42.25%). Revisit Sea after the March loan figures, Micron at the next memory results, and the other 8 after the next business update. No need to buy a weaker idea to use up a week’s cash. Re-rank in late March and June. Keep a holding past June only if the updated case supports it.
+If fractional limits were supported, at unchanged Dec 24 prices $750 would fit the scheduled purchases ($400 in week 1 including VRT and $350 in week 3). Redirecting skipped amounts could bring this to $1,000. Example with enough funded room for MU and TSM above 10% after documented reviews: week 1 $100 each MU, TSM, UBER and VRT, week 2 add $100 each MU and TSM, week 3 add $100 each MU, TSM and UBER and $50 VRT, week 4 add $50 VRT. That makes $300 each MU and TSM and $200 each UBER and VRT. This illustration is not executable through the current whole-share route. If the extra risk is unwarranted, stop earlier. Putting the entire $2,000 into 4 stocks on limited capital requires much larger positions. Do not assume that outcome. The [Cameco calendar](https://www.cameco.com/invest/events-presentations) did not confirm Feb 12 as of Dec 25. At the full $3,275 maximum the remaining main targets total $4,225 (42.25%). Revisit Sea after the March loan figures, Micron at the next memory results, and the other 8 after the next business update. No need to buy a weaker idea to use up a week’s cash. Re-rank in late March and June. Keep a holding past June only if the updated case supports it.
 
 For profit reviews, use actual fills. A proposed ladder reviews gains of 25% and 35% without a planned sale. At 50%, 75% and 100% consider trimming 20%, 10% and 15% of original shares, leaving 55% if every trim occurs. Trim less when profits accelerate. A broken business case can justify exiting sooner. A swap needs a failed case, a breached limit or a stronger candidate with a clear advantage after costs. Use a proposed 10 percentage point improvement in the same-window central return for a voluntary swap. Do not substitute an analyst high for an expected return.
 
@@ -138,15 +144,15 @@ All 7 targets are conditional. No opening buys. Require individual reports, evid
 | AI memory and foundries · MU, TSM | $1,950 | 26% | $0 | 19.5% |
 | Launch, Starlink and AI computing · SPCX | $1,000 | 13.33% | $0 | 10% |
 | AI cooling · VRT | $700 | 9.33% | $0 | 7% |
-| AI chip equipment · ASML | $500 | 6.67% | $0 | 5% |
-| Consumer platforms · UBER, SE | $1,550 | 20.67% | $0 | 15.5% |
+| AI chip equipment · ASML | $650 | 8.67% | $0 | 6.5% |
+| Consumer platforms · UBER, SE | $1,400 | 18.67% | $0 | 14% |
 | Biotech · ALNY and 5 Hunt names | $850 | 11.33% | $1,175 | 20.25% |
 | Defense and drones · KTOS, UMAC | $550 | 7.33% | $175 | 7.25% |
 | Nuclear fuel and mining · CCJ, UUUU | $400 | 5.33% | $150 | 5.5% |
 | Reserve | $0 | 0% | $0 | 10% |
 | **Total including $1,000 reserve** | **$7,500** | **100%** | **$1,500** | **100%** |
 
-Count the first 4 groups in full for AI risk. They total $4,150, or 55.33% of main, 46.11% of the $9,000 invested and 41.5% of the budget. A 30% decline there would cost $1,245 before moves elsewhere. Fund allocations are zero. The separate ETF baseline covers 355 companies across XBI, QTUM, BOTZ and XAR. Recheck the live account and actual fund weights before buying. Earlier experiments affect personal exposure and stay out of public dollar figures.
+Count the first 4 groups in full for AI risk. They total $4,300, or 57.33% of main, 47.78% of the $9,000 invested and 43% of the budget. A 30% decline there would cost $1,290 before moves elsewhere. Fund allocations are zero. The separate ETF baseline covers 355 companies across XBI, QTUM, BOTZ and XAR. Recheck the live account and actual fund weights before buying. Earlier experiments affect personal exposure and stay out of public dollar figures.
 
 ## Candidates outside the 10
 

@@ -103,6 +103,10 @@ These are standards for risking money, not predicted returns. Review them each D
 
 Example: a central case of $100 a share in 5 years, with no dividends, is worth $62 today at 10%, $50 at 15% and $40 at 20%.
 
+### Seasonal entry
+
+For the 10 main picks, keep the long-term valuation visible. Use the seasonal limit for the first lot and additions. Require a dated event in the next 3 to 6 months, at least 20% gain in the favorable case and at least as much potential gain as loss in the miss case. State the assumptions, loss in dollars and exit trigger. Keep all quality, accounting, funding, analyst and risk checks. Use a day limit no higher than the lower of the reviewed ceiling and the latest regular close. Never buy above it. Recheck on fresh news or results.
+
 ### Analyst and price checks
 
 Use the official regular close and date. Compare Robinhood with at least 1 independent compilation when available. Record the provider, update date or retrieval date, forecast horizon, Buy, Hold and Sell counts, Buy share, average target, median and range where available. Show the target count separately if known. Combine Strong Buy with Buy and Strong Sell with Sell. Explain providers’ other definitions. Never add overlapping panels together. Keep a target with an unknown horizon separate from confirmed 12-month estimates.
@@ -111,7 +115,7 @@ For the separate Unicorn Hunt, mean targets and ratings are context only. Early 
 
 - Aim for at least 50% upside to the average 12-month analyst target for every main pick. Check the latest regular close when ranking and both the close and proposed price before each purchase or addition. Use unrounded S&P Global figures. Below 50%, label the exception and document the unique advantage, why rivals cannot copy it, the evidence, downside and what would end the exception. State whether it covers ranking or buying. Recheck each time. A high target alone never qualifies. Without a reliable mean, leave the idea off the buy list. Falling below 50% alone does not trigger a sale.
 - The 2.5× credible-high test applies to [early next-wave stocks](#early-next-wave-stocks) only (their step 5). Established companies must pass the business valuation as well as the 50% test or a documented exception. Show their 12-month highs at the latest close and planned entry for ranking only.
-- Use the lower of business value and mean ÷ 1.50 for the main list. A documented buying exception replaces only the mean limit with a stated price and reason. For early Next Wave stocks also apply high ÷ 2.5 and the breakthrough test. For the Hunt use business value, high ÷ 2.5 and the breakthrough test without the mean limit. Round down to cents. An unsupported high cannot qualify a stock.
+- Use the lower of the applicable valuation ceiling and mean ÷ 1.50 for the main list. A documented buying exception replaces only the mean limit with a stated price and reason. For early Next Wave stocks also apply high ÷ 2.5 and the breakthrough test. For the Hunt use business value, high ÷ 2.5 and the breakthrough test without the mean limit. Round down to cents. An unsupported high cannot qualify a stock.
 - Use S&P Global on Stock Analysis for stocks and the TipRanks holdings-based estimate for thematic ETFs. Link the exact forecasts, give dates and check coverage. Use the [12-month column format](CLAUDE.md#report-standard) from the first screen. Flag 3×, 4× and 5× cases. Check who issued the high, when, the time frame, assumptions and downside. Mark missing evidence.
 - Give credible highs extra weight in research rankings. Give more weight when a leader or company has delivered 2 relevant breakthroughs and has a durable advantage rivals struggle to copy. Show the evidence, weight and effect on rank. Give unreliable highs no weight. Keep the mean, downside and buy limits separate.
 - Upside to target = (target ÷ price − 1) × 100%. Discount to target = (1 − price ÷ target) × 100%. A $75 price and $100 target give 33.3% upside and a 25% discount.
@@ -143,7 +147,7 @@ Set a dollar loss budget. Divide it by the assumed fraction lost in a credible b
 
 Use the current value of investments and investment cash across accounts. Include bonds and shares held through funds. Exclude future deposits, emergency cash and money committed to bills or withdrawals.
 
-Use 10% of total investment capital as the usual limit per company. Allow up to 15% for a proven business with an advantage rivals struggle to copy. Above 15%, raise the limit one step at a time only when fresh business results strengthen the case. Record the evidence, current and proposed weights and possible dollar loss before each increase. Keep the next step within the loss budget. A price rise alone is insufficient. Recheck the entry price before adding. All other risk limits still apply.
+Use 10% of funded capital as the usual review level per main company, 15% for an exceptional proven advantage and 3.5% per speculative company. These are starting limits, not required allocations or permanent ceilings. Raise a limit one step at a time only when fresh business results strengthen the case. Record the evidence, current and proposed weights and possible dollar loss before each increase. Keep the next step within the loss budget. A price rise alone is insufficient. Recheck the entry price before adding. All other risk limits still apply.
 
 If gains push a holding past its current limit, review it before trimming. Without a supported increase, trim in stages toward its target. Existing price-based and stricter risk rules still apply.
 
@@ -154,8 +158,9 @@ Separately add up companies that depend on the same customers or spending cycle.
 | 1 stock, first purchase | Under 5% |
 | 1 company, total | Use the staged limits above |
 | Short-term trading account | 10% |
-| Speculative businesses (step 3 early-stage row), including all Unicorn Hunt bets, speculative Next Wave and other main picks, and speculative earlier experiments | 10% |
-| 1 speculative stock | 3.5% |
+| Unicorn Hunt only | 15% of funded capital, subject to the plan budget |
+| Other speculative holdings, including earlier experiments | 10% combined outside the Hunt, except the named SpaceX allocation below |
+| 1 speculative stock | Start at or below 3.5%, then apply the staged review above |
 
 With every set of picks, show sector and industry weights as shares of invested money and total capital, including experimental holdings. Count funds by holding where known and flag gaps. Label the businesses in each sector and show its AI infrastructure amount. Reconcile AI exposure across regular stocks, Next Wave, funds and earlier experiments. Count each dollar once. Show other shared risks separately.
 
@@ -171,9 +176,15 @@ Example: a report says sell if a quarterly filing shows weak accounting checks. 
 
 ## 7. Purchase and record
 
-Check settled cash, account and tax treatment, fees, bid and ask, order type, price ceiling, position size and planned dates. Use a limit order for individual shares. For a diversified liquid fund, a scheduled dollar purchase can be acceptable if the broker’s execution method and lack of a price ceiling are understood. Never substitute borrowed money. Log the reason, size, date, price, review date and exit conditions. Record deposits separately from performance.
+Check settled cash, account and tax treatment, fees, bid and ask, order type, price ceiling, position size and planned dates. When a pick is skipped, review the highest-ranked eligible holding for an addition. Recheck evidence, price, funded risk and target size before redirecting any cash. Use a limit order for individual shares. For a diversified liquid fund, a scheduled dollar purchase can be acceptable if the broker’s execution method and lack of a price ceiling are understood. Never substitute borrowed money. Log the reason, size, date, price, review date and exit conditions. Record deposits separately from performance.
 
 Example: a limit order at or below the step 4 maximum entry price, and the same day a Changes line in the report with reason, size, price, review date and the step 6 triggers.
+
+### Seasonal funding
+
+The $10,000 plan assigns $7,500 to 10 main stocks, $1,500 to the separate Unicorn Hunt and $1,000 to a reserve from future deposits. SpaceX is a main pick with a named exception up to $1,000 at full funding. Keep its financing risk in combined speculative exposure alongside the Hunt, CoreWeave and all other speculative holdings. Count each dollar once.
+
+Review $200, $250, $300 and $250 once each at portfolio losses of 10%, 15%, 20% and 30% from the plan start adjusted for deposits and withdrawals. Each level prompts a review only. Require a funded reserve, an intact case and a qualifying price.
 
 ## Investing in stages and taking gains
 
