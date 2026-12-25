@@ -26,7 +26,7 @@ An antibody can carry medicine into muscle. Existing exon-skipping drugs already
 
 ## 3. Can the company afford a 6-month delay?
 
-The filing excludes about 17.95M options and unvested shares from loss per share. Stress covers those plus future funding. Launch preparation can raise the roughly $151M quarterly operating cash use seen over 9 months.
+Launch preparation can raise the roughly $151M quarterly operating cash use seen over 9 months.
 
 The September filing reported effective disclosure controls. This alone cannot clear subsequent events, auditor changes, restatements, disputes or new financing.
 
@@ -54,24 +54,24 @@ Comparable net cash / trailing free cash flow, USD at the Dec 24 snapshot. [DYN]
 
 251 sessions. Highest 20-close average and gap in 2026 $26.08 (08-04 to 08-31), -29.9%. From year-end 2025 ($19.56) -6.5%. The available 2026 low and high were $14.00 and $27.30. Largest daily moves in the sample were -16.4% and +19.0%.
 
-The $50 high could not be tied to a current accessible analyst model. A narrow margin over 2.5× leaves little room for weaker uptake. Ratings overlap. No management premium or entry follows from this target.
+**Forecast evidence, 2026.** [Jefferies, Andrew Tsai, Sep 8 and Piper, Edward Tenthoff, Sep 29](https://www.tipranks.com/stocks/dyn/forecast) match $50 and $47. [H.C. Wainwright, Ananda Ghosh](https://stockanalysis.com/stocks/dyn/forecast/) separately cut $50 to $32 on Dec 4. The older highs lack fresh confirmation. Do not count the cut forecast as an endorsement of $50. Panels can share analysts. A dated forecast alone cannot justify an entry.
 
 **December 2031 illustrations.** The commercial scenario assumes 6,000 patient years at $300,000 retained per year across successful indications. At 25% net margin and 20× earnings, a delay leaves a quarter of commercial sales, half the margin and three quarters of the multiple. The other sales cases are sensitivities. No terminal cash credit. Profits must cover ongoing financing and development.
 
-Start with 187.390M modeled shares. Stress 243.607M, up 30.0%, allowing for future equity needs. At a 30% discount the incremental shares would raise $719.4M if all sold for cash. Awards and conversions can dilute without producing this cash. Actual awards, warrants and debt conversions can change the final count.
+**Share check.** No warrants requiring only a token payment to exercise were identified in the [September filing](https://www.sec.gov/Archives/edgar/data/1818794/000181879426000012/dyn-20260930.htm). Oct 30 common shares of 187.387M plus 30%. This includes September options of 13.775M and units of 4.172M. About 38.3M shares of the allowance remain for other dilution. Stress total 243.603M shares. This combines different dates as a sensitivity. Some awards may have vested since September or may never vest. No credit for exercise proceeds.
 
 | Outcome | Annual sales | Net income | Share value | Multiple |
 |---|---:|---:|---:|---:|
 | Failure | $0.0M | $0.0M | $0.00 | 0.00× |
 | Two-year delay | $450.0M | $56.2M | $3.46 | 0.19× |
-| Commercial success | $1,800.0M | $450.0M | $36.94 | 2.02× |
-| Exceptional | $4,200.0M | $1,050.0M | $86.20 | 4.72× |
+| Commercial success | $1,800.0M | $450.0M | $36.95 | 2.02× |
+| Exceptional | $4,200.0M | $1,050.0M | $86.21 | 4.72× |
 
 | Required return at the close | Equity value | Net income | Annual sales |
 |---|---:|---:|---:|
 | 2.5× | $11,133M | $557M | $2,227M |
 | 3× | $13,359M | $668M | $2,672M |
-| 5× | $22,266M | $1,113M | $4,453M |
+| 5× | $22,265M | $1,113M | $4,453M |
 | 10× | $44,531M | $2,227M | $8,906M |
 
 The [BIO study](https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf#page=6) reports eventual approval after submission in 90.6% of 1,453 decisions including repeat submissions. That tells us little about first-cycle labels or adoption. If other outcomes return zero, the exceptional case must occur at least 52.8% of the time to earn 20% annually. A 5× outcome needs 49.8% under the same zero-recovery assumption. No defensible joint probability for clinical benefit, approval, paid use and funding supports a purchase. No entry price is proposed.
@@ -100,6 +100,7 @@ No exception. The information above cannot clear the full purchase test.
 
 | Date | Finding |
 |---|---|
+| 2026-12-25 | Checked the dates and support for the analyst highs. Recalculated the sales needed after potential dilution. |
 | 2026-12-25 | Tested the 2027 milestone, financing through a delay and sales needed per share. |
 
 ## Sources

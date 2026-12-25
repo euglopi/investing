@@ -54,7 +54,7 @@ Comparable net cash / trailing free cash flow, USD at the Dec 24 snapshot. [CMPS
 
 251 sessions. Highest 20-close average and gap in 2026 $14.22 (08-25 to 09-22), -19.0%. From year-end 2025 ($6.90) +66.8%. The available 2026 low and high were $4.88 and $15.87. Largest daily moves in the sample were -27.3% and +42.0%.
 
-H.C. Wainwright, Patrick Trucchio, Dec 10. The optimistic case relies on rapid adoption beyond the middle of the panel. Ratings overlap. No management premium or entry follows from this target.
+**Forecast evidence, 2026.** [H.C. Wainwright, Patrick Trucchio](https://stockanalysis.com/stocks/cmps/forecast/) raised $60 to $65 on Dec 10. The optimistic case relies on rapid clinic adoption. Panels can share analysts. A dated forecast alone cannot justify an entry.
 
 **December 2031 illustrations.** The commercial scenario assumes 190,000 courses annually at $5,000 retained by the company per course. At 22% net margin and 20× earnings, a delay leaves a quarter of commercial sales, half the margin and three quarters of the multiple. The other sales cases are sensitivities. No terminal cash credit. Profits must cover ongoing financing and development.
 
@@ -100,6 +100,7 @@ No exception. The information above cannot clear the full purchase test.
 
 | Date | Finding |
 |---|---|
+| 2026-12-25 | Checked the dates and support for the analyst highs. |
 | 2026-12-25 | Tested the 2027 milestone, financing through a delay and sales needed per share. |
 
 ## Sources

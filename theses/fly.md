@@ -54,7 +54,7 @@ Comparable net cash / trailing free cash flow, USD at the Dec 24 snapshot. [FLY]
 
 251 sessions. Highest 20-close average and gap in 2026 $43.95 (05-08 to 06-05), -54.6%. From year-end 2025 ($22.37) -10.7%. The available 2026 low and high were $14.45 and $62.17. Largest daily moves in the sample were -19.1% and +36.8%.
 
-The $54 high appears in both panels. An independently supported path to profitable deliveries at that scale is missing. Ratings overlap. No management premium or entry follows from this target.
+**Forecast evidence, 2026.** [B. Riley, Mike Crawford](https://www.benzinga.com/analyst-stock-ratings/price-target/26/11/63154751/firefly-aerospace-analysts-boost-their-forecasts-following-better-than-expected-q3-results) raised $40 to $54 on Nov 11. Profitable deliveries at that scale remain unproven. Panels can share analysts. A dated forecast alone cannot justify an entry.
 
 **December 2031 illustrations.** The commercial scenario assumes 50 mixed engine, launch and mission packages at an average of $44M each. At 14% net margin and 22× earnings, a delay leaves a quarter of commercial sales, half the margin and three quarters of the multiple. The other sales cases are sensitivities. No terminal cash credit. Profits must cover ongoing financing and development.
 
@@ -100,6 +100,7 @@ No exception. The information above cannot clear the full purchase test.
 
 | Date | Finding |
 |---|---|
+| 2026-12-25 | Checked the dates and support for the analyst highs. |
 | 2026-12-25 | Tested the 2027 milestone, financing through a delay and sales needed per share. |
 
 ## Sources

@@ -26,7 +26,7 @@ Editing inside the body could prevent repeat attacks after one infusion. Establi
 
 ## 3. Can the company afford a 6-month delay?
 
-Use $614.8M including marketable securities. Do not add the headline credit facility. Unvested units and options include roughly 12M shares. Check royalties and draw conditions before relying on financing.
+Use $614.8M including marketable securities. Do not add the headline credit facility. Check royalties and draw conditions before relying on financing.
 
 The September filing reported effective disclosure controls. This alone cannot clear subsequent events, auditor changes, restatements, disputes or new financing.
 
@@ -54,11 +54,11 @@ Comparable net cash / trailing free cash flow, USD at the Dec 24 snapshot. [NTLA
 
 251 sessions. Highest 20-close average and gap in 2026 $15.80 (06-15 to 07-14), -39.7%. From year-end 2025 ($8.99) +5.9%. The available 2026 low and high were $8.79 and $18.48. Largest daily moves in the sample were -14.1% and +23.2%.
 
-Canaccord, Whitney Ijem, Nov 13. A 5.15× target requires far more conviction in commercial reach than the divided panel shows. Ratings overlap. No management premium or entry follows from this target.
+**Forecast evidence, 2026.** [Canaccord, Whitney Ijem](https://stockanalysis.com/stocks/ntla/forecast/) set $49 on Nov 13. The spread between that target and the share price does not resolve the safety question. Panels can share analysts. A dated forecast alone cannot justify an entry.
 
 **December 2031 illustrations.** The commercial scenario assumes 3,500 new patients treated annually at $200,000 retained per course. At 25% net margin and 20× earnings, a delay leaves a quarter of commercial sales, half the margin and three quarters of the multiple. The other sales cases are sensitivities. No terminal cash credit. Profits must cover ongoing financing and development.
 
-Start with 140.360M modeled shares. Stress 182.468M, up 30.0%, allowing for future equity needs. At a 30% discount the incremental shares would raise $280.6M if all sold for cash. Awards and conversions can dilute without producing this cash. Actual awards, warrants and debt conversions can change the final count.
+**Share check.** No warrants requiring only a token payment to exercise were identified in the [September filing](https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/ntla-20260930.htm). Oct 30 common shares of 140.359M plus 30%. This allowance includes September units of 6.298M and options of 5.700M. About 30.1M shares of the allowance remain for other dilution. Stress total 182.466M shares. This combines different dates as a sensitivity. Some awards may have vested since September or may never vest. No credit for exercise proceeds.
 
 | Outcome | Annual sales | Net income | Share value | Multiple |
 |---|---:|---:|---:|---:|
@@ -100,6 +100,7 @@ No exception. The information above cannot clear the full purchase test.
 
 | Date | Finding |
 |---|---|
+| 2026-12-25 | Checked the dates and support for the analyst highs. Recalculated the sales needed after potential dilution. |
 | 2026-12-25 | Tested the 2027 milestone, financing through a delay and sales needed per share. |
 
 ## Sources

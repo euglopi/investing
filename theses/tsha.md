@@ -54,7 +54,7 @@ Comparable net cash / trailing free cash flow, USD at the Dec 24 snapshot. [TSHA
 
 251 sessions. Highest 20-close average and gap in 2026 $6.55 (04-17 to 05-14), -39.6%. From year-end 2025 ($5.50) -28.0%. The available 2026 low and high were $3.46 and $7.30. Largest daily moves in the sample were -15.1% and +27.4%.
 
-Neither panel high has a fully verified current valuation model. Test a head-to-head commercial case against Neurogene before adding either. Ratings overlap. No management premium or entry follows from this target.
+**Forecast evidence, 2026.** [Cantor Fitzgerald, Kristen Kluska](https://www.tipranks.com/stocks/tsha/forecast) matches $19 on Aug 11. [Canaccord, Whitney Ijem](https://stockanalysis.com/stocks/tsha/forecast/) matches $17 on Nov 13. Give the older figure no added weight. Compare with Neurogene on lasting improvements in daily activities. Panels can share analysts. A dated forecast alone cannot justify an entry.
 
 **December 2031 illustrations.** The commercial scenario assumes 500 new patients a year at $2M retained per treatment. At 25% net margin and 20× earnings, a delay leaves a quarter of commercial sales, half the margin and three quarters of the multiple. The other sales cases are sensitivities. No terminal cash credit. Profits must cover ongoing financing and development.
 
@@ -100,6 +100,7 @@ No exception. The information above cannot clear the full purchase test.
 
 | Date | Finding |
 |---|---|
+| 2026-12-25 | Checked the dates and support for the analyst highs. |
 | 2026-12-25 | Tested the 2027 milestone, financing through a delay and sales needed per share. |
 
 ## Sources

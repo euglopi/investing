@@ -54,7 +54,7 @@ Comparable net cash / trailing free cash flow, USD at the Dec 24 snapshot. [AXTI
 
 251 sessions. Highest 20-close average and gap in 2026 $116.34 (05-07 to 06-04), -69.7%. From year-end 2025 ($16.35) +115.4%. The available 2026 low and high were $14.62 and $143.16. Largest daily moves in the sample were -22.8% and +30.0%.
 
-Northland, Tim Savageaux, July 30. The older $125 high predates the latest results. Use zero ranking credit until updated support is available. Ratings overlap. No management premium or entry follows from this target.
+**Forecast evidence, 2026.** [Northland, Tim Savageaux](https://www.tipranks.com/news/the-fly/axt-inc-price-target-raised-to-125-from-90-at-northland-thefly-news) raised $90 to $125 on July 30, before later results. [Wedbush](https://stockanalysis.com/stocks/axti/forecast/) reiterated $93 on Oct 30. Exclude the older high from the decision. Panels can share analysts. A dated forecast alone cannot justify an entry.
 
 **December 2031 illustrations.** The commercial scenario assumes 14 equivalent customer programs at $100M a year each across optical and other substrates. At 20% net margin and 23× earnings, a delay leaves a quarter of commercial sales, half the margin and three quarters of the multiple. The other sales cases are sensitivities. No terminal cash credit. Profits must cover ongoing financing and development.
 
@@ -100,6 +100,7 @@ No exception. The information above cannot clear the full purchase test.
 
 | Date | Finding |
 |---|---|
+| 2026-12-25 | Checked the dates and support for the analyst highs. |
 | 2026-12-25 | Tested the 2027 milestone, financing through a delay and sales needed per share. |
 
 ## Sources

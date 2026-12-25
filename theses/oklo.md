@@ -54,7 +54,7 @@ Comparable net cash / trailing free cash flow, USD at the Dec 24 snapshot. [OKLO
 
 251 sessions. Highest 20-close average and gap in 2026 $91.61 (01-02 to 01-30), -77.4%. From year-end 2025 ($71.76) -71.1%. The available 2026 low and high were $17.28 and $115.72. Largest daily moves in the sample were -13.2% and +22.7%.
 
-The 4× or larger highs are missing a reliable project-by-project valuation. The exceptional case needs a fleet well beyond the demonstration. Ratings overlap. No management premium or entry follows from this target.
+**Forecast evidence, 2026.** [H.C. Wainwright, Sameer Joshi](https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/11/63042806/oklo-posts-higher-q3-net-loss-aurora-id-construction-moves-toward-structural-work) matches $90 on Nov 9. [Canaccord, George Gianarikas](https://www.tipranks.com/stocks/oklo/forecast) had a matching $100 in August but cut to $66 on Nov 9. The source of a still-active $100 high is unconfirmed. Exclude it. Panels can share analysts. A dated forecast alone cannot justify an entry.
 
 **December 2031 illustrations.** The commercial scenario assumes 2.5 gigawatts at 90% utilization and about $101.47 per megawatt hour as an equivalent revenue scale. At 20% net margin and 22× earnings, a delay leaves a quarter of commercial sales, half the margin and three quarters of the multiple. The other sales cases are sensitivities. No terminal cash credit. Profits must cover ongoing financing and development.
 
@@ -100,6 +100,7 @@ No exception. The information above cannot clear the full purchase test.
 
 | Date | Finding |
 |---|---|
+| 2026-12-25 | Checked the dates and support for the analyst highs. |
 | 2026-12-25 | Tested the 2027 milestone, financing through a delay and sales needed per share. |
 
 ## Sources
