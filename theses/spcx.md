@@ -197,11 +197,9 @@ Limit orders only, at or below $124.
 |---|---|
 | Fed meeting | Jan 26–27, 2027 |
 | Q4 2026 results, then up to 351.9M shares become eligible for sale on the second full trading day after results | Date not announced; expected about Feb 2027 |
-| 176M shares become sellable | Mar 18 and May 17, 2027 |
 | First reflight of Starship's upper stage and refueling test (company target) | Early 2027 |
-| Q1 2027 results, then up to 352M shares | About May 2027 |
-| Musk's about 6.4B shares, plus up to 352M others | Jun 12, 2027 |
 | Up to 176M shares at each scheduled release | Mar 18 and May 17, 2027 |
+| Up to 351.9M shares on the second full trading day after Q1 results | About May 2027 |
 | Up to 351.9M other shares and up to 6.4B held by Musk become eligible for sale. No sale is assumed. | Jun 12, 2027 |
 | Last 351.9M shares | Second full trading day after Q2 results |
 
