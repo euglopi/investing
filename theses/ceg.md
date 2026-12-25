@@ -92,10 +92,10 @@ Debt is $23.4B (Sep 30), up from about $9B at the end of 2025.
 |---|---|---|---|
 | **Today (Dec 24, 2026)** | **23x trailing / 21–22x forward** | **$281** | — |
 | Downside: contracts stall, power prices sit near the floor; 2029 adjusted EPS $13 | 14x, below the industry | $182 | -35% |
-| Base: company plan plus buybacks; EPS $17.50 | 19x, a little above the industry for 10%+ later growth | $333 (+$6 dividends) | +19% |
+| Base: company plan plus buybacks; EPS $17.50 | 19x, a little above the industry for 10%+ later growth | $332.50 (+$6 dividends) | +19% |
 | Upside: several more high-priced contracts and higher power prices; EPS $20 | 22x, about today's | $440 | +57% |
 
-The base case is worth $223 today at 15% a year and $255 at 10%.
+The base case is worth about $223 today at 15% a year and $255 at 10%.
 
 **What the price assumes about nuclear contracts (our estimate):**
 
@@ -121,7 +121,12 @@ The company values each 1 GW nuclear deal at $20–$50 per MWh above the floor a
 | Source and date | Horizon | Buy / Hold / Sell | Buy % | Target count | Mean / median | Low to high | Upside | Discount |
 |---|---|---|---|---|---|---|---|---|
 | Robinhood (Dec 24; data updated Nov 10) | Not stated | 21 / 8 / 0 | 72% | Not shown | $340 / not shown | $238–$400 | +21% | 17% |
-| S&P Global via StockAnalysis (Dec 23) | Not stated | 19 / 7 / 0 | 73% | Not shown | $334 / $345 | $238–$400 | +19% | 16% |
+| [S&P Global](https://stockanalysis.com/stocks/ceg/forecast/) (Dec 25) | 12 months | 19 / 7 / 0 | 73.1% | Panel 26 | $334.45 / $345.00 | $238.00–$400.00 | +19.2% | 16.1% |
+| [TipRanks](https://www.tipranks.com/stocks/ceg/forecast) (Dec 25) | 12 months | 14 / 3 / 0 | 82.4% | 17 | $338.12 / unreported | $238.00–$400.00 | +20.5% | 17.0% |
+
+**Dec 24 price check.** The [regular close](https://finance.yahoo.com/quote/CEG/history/) was $280.66, +24.5% / +0.3% / -25.8% versus the trailing 12-month low / average close / high. The S&P and TipRanks highs imply 1.43× here and 1.82× at the limit. Panels overlap. No added weight for a high without verified assumptions.
+
+The 30% S&P upside test gives $257.26. The business is worth $223.19 discounted at 15%. The tighter first and full position limit is **$220.00**, 21.6% below the close. At 19×, $17.50 in earnings and $2 a year in dividends leave little room for weaker contract prices. Keep the prior $220 limit within the uncertainty of the estimates. The current close also fails the 30% test. This is a watch price. Check the 30% AI limit across all positions before buying.
 
 - **Revisions, disagreement, missing data and what could break the estimates:** December was mixed: Citi cut to $292 (Dec 10), Morgan Stanley raised to $400 (Dec 15), Bank of America raised to $371 (Dec 21). Consensus adjusted EPS is $12.64 for 2026 and $13.38 for 2027, only 6% growth. Gas price spreads, plant outages, the Crane grid connection and grid rules could break the estimates.
 
@@ -160,6 +165,7 @@ The stock just rose 24% from its Dec 11 low, and the next company event is two m
 
 | Date | Change |
 |---|---|
+| 2026-12-25 | Checked closing prices, forecast ranges and purchase limits. |
 | 2026-12-25 | Created. Watchlist; maximum entry $220. |
 
 ## Sources

@@ -15,6 +15,12 @@ This list is the only watchlist. These are dated research notes. Check the date 
   - [MercadoLibre (MELI)](theses/meli.md): starter, first lot at $1,795 or less; later lots at $1,335 or less after the Feb 23 results show margins and loan losses holding.
   - [Microsoft (MSFT)](theses/msft.md): starter at $450 or less (Codex: watchlist at $400). Not in the current 12-stock example.
 - Watchlist, conditional on operating and price tests:
+  - [Alnylam Pharmaceuticals (ALNY)](theses/alny.md) · Review at $171.76 or less. New patient starts must sustain earnings after the tax gain fades.
+  - [Cameco (CCJ)](theses/ccj.md) · Review at $26.57 or less. Contract prices reset slowly and partners keep part of the cash.
+  - [Kratos Defense & Security Solutions (KTOS)](theses/ktos.md) · Review at $16.57 or less. Orders are expanding faster than earnings.
+  - [Micron Technology (MU)](theses/mu.md) · Review at $210.77 or less. The memory shortage is real. Last quarter’s price gains do most of the work.
+  - [Sea Limited (SE)](theses/se.md) · Review at $69.09 or less. Fast growth is consuming more lending cash.
+  - [Viking Therapeutics (VKTX)](theses/vktx.md) · No entry. A successful trial alone would not guarantee enough sales per share.
   - [Autodesk (ADSK)](theses/adsk.md) · Watchlist, recheck at $236. Check renewals and cash per share.
   - [Brookfield Corporation (BN)](theses/bn.md) · Watchlist. Value recurring cash at the parent and check debt guarantees before counting asset sales.
   - [S&P Global (SPGI)](theses/spgi.md) · Watchlist. Index fees help finance investment. Test credit issuance and data retention after the split.
@@ -29,8 +35,8 @@ This list is the only watchlist. These are dated research notes. Check the date 
   - [Meta (META)](theses/meta.md): watchlist at $575. AI costs rising faster than sales; selling new stock.
   - [TSMC (TSM)](theses/tsm.md): watchlist at $230. Best chip maker; price needs the AI boom through 2029.
   - [ASML (ASML)](theses/asml.md): watchlist at $910. Only EUV maker; China rules and the cycle.
-  - [Vertiv (VRT)](theses/vrt.md): watchlist at $143. Data center power and cooling; orders no longer reported quarterly.
-  - [GE Vernova (GEV)](theses/gev.md): watchlist at $555. Turbine backlog $197B; price assumes demand past 2030.
+  - [Vertiv (VRT)](theses/vrt.md): watchlist at $140.07. Data center power and cooling; orders no longer reported quarterly.
+  - [GE Vernova (GEV)](theses/gev.md): watchlist at $553.45. Turbine backlog $197B; price assumes demand past 2030.
   - [Vistra (VST)](theses/vst.md): watchlist at $132. Amazon and Meta power contracts; Texas politics.
   - [Constellation Energy (CEG)](theses/ceg.md): watchlist at $220. Largest US nuclear fleet; buybacks outran cash flow.
   - [Tesla (TSLA)](theses/tsla.md): watchlist at $160 (Musk upside case $401). Price assumes nearly all of the best case.
@@ -40,6 +46,7 @@ This list is the only watchlist. These are dated research notes. Check the date 
 - Pass: [Oracle (ORCL)](theses/orcl.md): fails financial health (debt, cash burn).
 - [Next-wave sleeve](theses/next-wave-sleeve.md) · Breakout candidates, biotech first, then quantum and robotics. Compare funds separately.
 
+- [First Solar (FSLR)](theses/fslr.md) · Pass at the current price. US sourcing matters, but factory credits currently carry earnings.
 - [Regal Rexnord (RRX)](theses/rrx.md) · Pass. Replace a generic robot story with orders, debt reduction and sustained free cash flow.
 - [Vista Energy (VIST)](theses/vist.md) · Pass. Real production growth. Test low oil prices and refinancing together.
 

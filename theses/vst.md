@@ -11,7 +11,7 @@ Last updated: 2026-12-25
 ## 0. Why not an index fund? — Not yet: no clear edge at $149
 
 - **Market's view:** data-center demand may be slower than hoped, and Texas politics may hold back new data centers.
-- **Underrated fact:** much of the next 2 years is already sold. About 98% of expected 2027 power output and 78% of 2028 is locked in at set prices (Oct 30), and more plants are moving to 20-year contracts.
+- **Underrated fact:** [Vistra hedged about 98% of expected 2027 generation and 78% of 2028 generation](https://investor.vistracorp.com/news-events/news-releases/detail/346/vistra-reports-third-quarter-2026-results) as of Oct 30. Hedges reduce power-price risk. Outages, fuel, replacement purchases and construction can still cut profits.
 - **What settles it:** the 2028 profit forecast, Texas's decisions on connecting new data centers, and more long contracts.
 - **Evidence for:**
   - [Amazon signed for 1,872 megawatts (MW) of Pennsylvania nuclear power for 20 years](https://www.sec.gov/Archives/edgar/data/0001692819/000114036126048913/ef20088225_8k.htm) (Dec 21).
@@ -59,7 +59,7 @@ Vistra does not publish the prices or the share of sales these contracts cover.
   - The company's own measure leaves out growth spending: $3.6B for 2025 and a forecast of $4.3–5.1B for 2027, about $14 a share.
   - Share count is about 30% lower than in November 2021, after about $6.7B of buybacks. About $2.5B more is approved through 2028.
 - **Funding needs in a downturn and next large maturity:** $500M of notes is due in 2026, $2.1B in 2027 ($800M in January, $1.3B in July) and $1.25B in 2028. Cash and unused credit were $8.9B (Sep 30), about $5.4B after planned payments. The last severe shock, Winter Storm Uri (February 2021), pushed net debt ÷ EBITDA above 14 for 2021 and 2022.
-- **Reliable accounts:** 10-K (Feb 2026) and Q3 10-Q filed. Management judged financial controls effective for 2025, and Deloitte reported on them. No restatement, accounting investigation or CEO or CFO change turned up in searches. The controls section of the Q3 10-Q was not read.
+- **Reliable accounts:** 10-K (Feb 2026) and Q3 10-Q filed. Management judged financial controls effective for 2025, and Deloitte reported on them. No restatement, accounting investigation or CEO or CFO change turned up in searches. [Management judged disclosure controls effective at Sep 30](https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm).
 
 | Item | Q3 2026 (ended Sep 30, 2026) |
 |---|---|
@@ -126,8 +126,14 @@ Vistra does not publish the prices or the share of sales these contracts cover.
 
 | Source and date | Horizon | Buy / Hold / Sell | Buy % | Target count | Mean / median | Low to high | Upside | Discount |
 |---|---|---|---|---|---|---|---|---|
-| Robinhood (updated Dec 2) | 12 months | 22 / 3 / 1 | 85% | Not published | $195 / not published | $141–$270 | +31% | 24% |
+| Robinhood (updated Dec 2) | Unconfirmed | 22 / 3 / 1 | 85% | Not published | $195 / not published | $141–$270 | +31% | 24% |
 | [MarketBeat](https://www.marketbeat.com/stocks/NYSE/VST/) (Dec 23) | 12 months | 18 / 1 / 0 | 95% | Not published | $205 / not published | $166–$255 | +38% | 27% |
+| [S&P Global](https://stockanalysis.com/stocks/vst/forecast/) (Dec 25) | 12 months | 23 / 1 / 1 | 92.0% | Panel 25 | $198.92 / $198.00 | $109.00–$270.00 | +33.7% | 25.2% |
+| [TipRanks](https://www.tipranks.com/stocks/vst/forecast) (Dec 25) | 12 months | 17 / 1 / 0 | 94.4% | 18 | $192.18 / unreported | $163.00–$228.00 | +29.2% | 22.6% |
+
+**Dec 24 price check.** The [regular close](https://finance.yahoo.com/quote/VST/history/) was $148.74, +34.1% / -1.3% / -18.5% versus the trailing 12-month low / average close / high. The S&P and TipRanks highs imply 1.53–1.82× here and 1.73–2.05× at the limit. Panels overlap. No added weight for a high without verified assumptions.
+
+The 30% S&P upside test gives $153.01. The business is worth $132.47 discounted at 15%. The tighter first and full position limit is **$132.00**, 11.3% below the close. At 11×, $18 in cash per share before growth costs must survive the drop in hedge coverage after 2027. The model allows $1 a year in dividends. Keep the more cautious whole-dollar limit. This is a watch price. Check the 30% AI limit across all positions before buying.
 
 - **Revisions, disagreement, missing data and what could break the estimates:** targets range widely. KeyBanc dropped its buy rating (Nov 4) and CIBC trimmed to $175 (Nov 9); BMO raised to $201 (Dec 23). Older targets may not include the Dec 21 Amazon deal. Lower power prices or a long Texas pause would break them.
 
@@ -173,6 +179,7 @@ The stock already rose about 6% on the Amazon deal, holiday volume is thin and n
 
 | Date | Change |
 |---|---|
+| 2026-12-25 | Checked closing prices, forecast ranges and purchase limits. |
 | 2026-12-25 | Created. |
 
 ## Sources

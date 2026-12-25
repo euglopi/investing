@@ -3,7 +3,7 @@
 Last updated: 2026-12-25
 
 **Status:** Watchlist
-**Verdict:** A fast-growing, well-financed maker of data center power and cooling gear, but $186 only pays off if AI building stays strong through 2030; revisit at $143 or less.
+**Verdict:** A fast-growing, well-financed maker of data center power and cooling gear, but $186 only pays off if AI building stays strong through 2030; revisit at $140.07 or less.
 **Key unknown:** Whether orders are still holding up, which Vertiv stopped reporting each quarter; the next order backlog figure is due in the annual report (February 2027).
 **Confidence:** Medium on the business, low on 2028 and later.
 **Market (Dec 24, 2026):** 10-year Treasury 5.04%; S&P 500 forward P/E 16.9 (FactSet, Dec 18), trailing about 24.
@@ -76,13 +76,13 @@ $71B market cap (Dec 24, 2026).
 
 ## 4. Valuation — Fail
 
-- **Holding period, required return, case assumptions and maximum entry price:** to the end of 2030, 15% a year, **maximum entry $143**. The central and upside cases include about $25 a share of cash built up by then, the downside $15.
+- **Holding period, required return, case assumptions and maximum entry price:** to the end of 2030, 15% a year, **maximum entry $140.07**. The central and upside cases include about $25 a share of cash built up by then, the downside $15.
 
 | Case | 2030 value per share | Worth today | vs. today |
 |---|---|---|---|
 | **Today (Dec 24)**: P/E 35x trailing, 19-20x forward | — | **$186** | — |
 | Downside: building slumps; sales $14B, adjusted margin 17%, profit $5 a share at 15x | $84 | $48 | -74% |
-| Central: boom cools; sales $24B (13% a year), margin 24%, profit $11 a share at 20x | $250 | $143 | -23% |
+| Central: boom cools; sales $24B (13% a year), margin 24%, profit $11 a share at 20x | $245 | $140.07 | -24% |
 | Upside: company targets met; sales $26B, margin 27%, profit $14 a share at 25x | $369 | $211 | +13% |
 
 | Benchmark | P/E (date) | Vertiv vs. it |
@@ -101,7 +101,12 @@ $71B market cap (Dec 24, 2026).
 | Source and date | Horizon | Buy / Hold / Sell | Buy % | Target count | Mean / median | Low to high | Upside | Discount |
 |---|---|---|---|---|---|---|---|---|
 | Robinhood (Dec 24) | Not stated | 32 / 5 / 1 | 84% | Not shown | $301 / not shown | Not shown | +62% | 38% |
-| StockAnalysis, S&P Global data (Dec 15) | Not stated | 27 / 5 / 0 | 84% | 32 | $307 / $325 | $190-416 | +65% | 39% |
+| [S&P Global](https://stockanalysis.com/stocks/vrt/forecast/) (Dec 25) | 12 months | 27 / 5 / 0 | 84.4% | Panel 32 | $306.89 / $325.00 | $190.00–$416.00 | +65.4% | 39.5% |
+| [TipRanks](https://www.tipranks.com/stocks/vrt/forecast) (Dec 25) | 12 months | 17 / 3 / 1 | 81.0% | 21 | $290.17 / unreported | $187.00–$376.00 | +56.4% | 36.1% |
+
+**Dec 24 price check.** The [regular close](https://robinhood.com/us/en/stocks/VRT/) was $185.55, +16.9% / -26.7% / -51.2% versus the trailing 12-month low / average close / high. The S&P and TipRanks highs imply 2.03–2.24× here and 2.68–2.97× at the limit. Panels overlap. No added weight for a high without verified assumptions.
+
+The 30% S&P upside test gives $236.06. The business is worth $140.08 discounted at 15%. The tighter first and full position limit is **$140.07**, 24.5% below the close. The case gives $11 of profit at 20× plus $25 of accumulated cash. Do not count that cash again as a dividend. Recheck orders and the next annual forecast. This is a watch price. Check the 30% AI limit across all positions before buying.
 
 - **Revisions, disagreement, missing data and what could break the estimates:** profit estimates rose while several targets were cut in December (JPMorgan $233, Jefferies $210, BMO $279, Wells Fargo $249). The targets range widely. Vertiv gives its 2027 forecast in February; a cut in big cloud companies' 2027 building plans would break the estimates.
 
@@ -113,7 +118,7 @@ $71B market cap (Dec 24, 2026).
 ## 6. Exit plan — Revisit triggers
 
 Revisit if:
-- The price is $143 or less and the 2027 forecast has not been cut.
+- The price is $140.07 or less and the 2027 forecast has not been cut.
 - The annual report (February 2027) shows backlog above $15B and the 2027 forecast has sales up 20% or more; redo the central case then.
 - Drop it from the list if sales forecasts are cut, or big cloud companies plan lower building spending for 2027.
 
@@ -135,7 +140,8 @@ The next company event is seven weeks away, and daily swings of 7-14% have come 
 
 | Date | Change |
 |---|---|
-| 2026-12-25 | Created. Watchlist; revisit at $143. |
+| 2026-12-25 | Checked closing prices, forecast ranges and purchase limits. |
+| 2026-12-25 | Created. Watchlist; revisit at $140.07. |
 
 ## Sources
 

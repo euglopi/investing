@@ -3,7 +3,7 @@
 Last updated: 2026-12-25
 
 **Status:** Watchlist
-**Verdict:** Excellent order book and cash, but $814 already assumes turbine and grid demand keeps growing past 2030; buy only at $555 or less.
+**Verdict:** Excellent order book and cash, but $814 already assumes turbine and grid demand keeps growing past 2030; buy only at $553.45 or less.
 **Key unknown:** Whether new gas turbine orders, and the 58 GW of reservations, hold up after 2027.
 **Confidence:** Medium.
 **Market (Dec 24, 2026):** 10-year Treasury 5.04%; S&P 500 forward P/E 16.9 (Dec 18), trailing about 24.
@@ -89,12 +89,12 @@ $216B market cap (Dec 24, 2026).
 
 ## 4. Valuation — Fail
 
-- **Holding period, required return, case assumptions and maximum entry price:** to end-2030; 15% a year (cyclical business). **Maximum entry: $555.**
+- **Holding period, required return, case assumptions and maximum entry price:** to end-2030; 15% a year (cyclical business). **Maximum entry: $553.45.**
 
 | Case (2030) | Sales / margin (EBITDA) | Profit per share | P/E | Value end-2030 | Worth today | vs. $814 |
 |---|---|---|---|---|---|---|
 | Downside: turbine glut, orders canceled, wind losses | $56B / 14% | $17 | 18x | $313 | $179 | -78% |
-| Central: backlog delivered, orders past their peak | $75B / 22% | $44 | 22x | $970 | $555 | -32% |
+| Central: backlog delivered, orders past their peak | $75B / 22% | $44 | 22x | $968 | $553.45 | -32% |
 | Upside: AI and grid demand still rising | $90B / 25% | $64 | 28x | $1,795 | $1,026 | +26% |
 
 - **The central case is not cautious:** the company's 2028 target is $56B of sales at a 20% margin (Jan 2026), and the margin was 12% in the first 9 months of 2026.
@@ -134,7 +134,12 @@ $216B market cap (Dec 24, 2026).
 | Source and date | Horizon | Buy / Hold / Sell | Buy % | Target count | Mean / median | Low to high | Upside | Discount |
 |---|---|---|---|---|---|---|---|---|
 | Robinhood (Nov 5) | Not stated | 32 / 7 / 3 | 76% | 42 ratings | $1,075 / not published | $498–$1,400 | +32% | 24% |
-| S&P Global via StockAnalysis (Dec 21) | Not stated | Consensus "Buy"; counts not published | Not published | 37 | $1,097 / $1,100 | $498–$1,400 | +35% | 26% |
+| [S&P Global](https://stockanalysis.com/stocks/gev/forecast/) (Dec 25) | 12 months | 30 / 6 / 1 | 81.1% | Panel 37 | $1,097.00 / $1,100.00 | $498.00–$1,400.00 | +34.8% | 25.8% |
+| [TipRanks](https://www.tipranks.com/stocks/gev/forecast) (Dec 25) | 12 months | 16 / 4 / 1 | 76.2% | 21 | $1,084.65 / unreported | $540.00–$1,400.00 | +33.3% | 25.0% |
+
+**Dec 24 price check.** The [regular close](https://finance.yahoo.com/quote/GEV/history/) was $813.74, +31.9% / -10.0% / -32.0% versus the trailing 12-month low / average close / high. The S&P and TipRanks highs imply 1.72× here and 2.53× at the limit. Panels overlap. No added weight for a high without verified assumptions.
+
+The 30% S&P upside test gives $843.84. The business is worth $553.46 discounted at 15%. The tighter first and full position limit is **$553.45**, 32.0% below the close. Use $44 of profit at 22× before rounding. No separate payout assumed. Test the next orders against the cost of adding capacity. This is a watch price. Check the 30% AI limit across all positions before buying.
 
 - **Revisions, disagreement, missing data and what could break the estimates:** Morgan Stanley (Dec 17), Citi (Dec 14) and BMO (Dec 8) trimmed targets. Targets span $498 to $1,400. Profit estimates ($16 a share for 2026, $27 for 2027) depend on turbine prices holding and Wind losses ending. 2030 company targets are due at a spring 2027 investor day.
 
@@ -145,14 +150,14 @@ $216B market cap (Dec 24, 2026).
 
 ## 6. Exit plan — Revisit if
 
-- The price reaches $555 or less while firm gas turbine orders (64 GW) keep growing.
+- The price reaches $553.45 or less while firm gas turbine orders (64 GW) keep growing.
 - The Jan 27 results show Q4 gas contracts of at least 15 GW (management expects 15–20 GW), with orders, not only reservations, rising.
 - Spring 2027 targets support at least $65 a share of profit in 2030.
 - Drop it if reservations are canceled in size or new-order prices fall.
 
 ## 7. Mechanics — No order
 
-If it reaches the price, use a limit order at or below $555, in 3 lots.
+If it reaches the price, use a limit order at or below $553.45, in 3 lots.
 
 ## Catalysts
 
@@ -172,6 +177,7 @@ The stock is swinging on broker downgrades and AI spending worries, and the next
 
 | Date | Change |
 |---|---|
+| 2026-12-25 | Checked closing prices, forecast ranges and purchase limits. |
 | 2026-12-25 | Created: Watchlist. |
 
 ## Sources
