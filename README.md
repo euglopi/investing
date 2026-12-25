@@ -3,7 +3,7 @@
 Notes and tools for buying stocks, kept as two separate strategies.
 
 **Long-term investing**
-- [Stock Buy Checklist](stock-buy-checklist.md): business-specific financial tests, entry price, risk limits and review rules for long-term holds.
+- [Stock Buy Checklist](stock-buy-checklist.md): business-specific financial tests, entry price, risk limits and review rules for a focused portfolio.
 
 **Stock research**
 

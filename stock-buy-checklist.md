@@ -112,6 +112,8 @@ Use the official regular close and date. Compare Robinhood with at least 1 indep
 
 Set a dollar loss budget. Divide it by the assumed fraction lost in a credible bad case to find the largest purchase before concentration limits. For example, a $50 loss budget and 50% downside allow $100. A stock can fall further. Use a complete loss for a speculative business.
 
+Aim for 10 to 15 individual stocks, with 15 as the maximum. Own only businesses we understand well. Count experimental holdings toward the limit and respect the [hold instructions](CLAUDE.md#two-separate-strategies). Leave slots open when too few qualify. Before shifting money or swapping stocks, compare the reasons to own each, expected returns at current prices, downside, shared risks and tax costs. Apply the buy and sell rules to each side.
+
 Keep new individual-stock positions below 5% and total exposure to 1 company at or below 10%, counting shares held through funds across the relevant accounts. Count bonds and cash held for investment. Exclude emergency cash and money committed to bills or withdrawals from the portfolio total. Separately add up companies that depend on the same customers or spending cycle. Check the effect of a shared setback. For a broad fund, apply company limits to the stocks inside it. A government bill fund used to hold reserves does not count as an individual company.
 
 | Exposure | Limit |
