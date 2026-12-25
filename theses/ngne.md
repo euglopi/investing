@@ -34,7 +34,9 @@ Management expects cash into Q1 2029. Include 7,459,225 near-free warrants. Tays
 | Net cash per share, December 2023, 2024, 2025 and September 2026, data provider basis | 39.12 / 17.08 / 12.15 / 14.88 USD |
 | Free cash flow per share, fiscal 2023, 2024 and 2025 | -11.11 / -4.07 / -3.67 USD |
 | Reported common share count change in 12 months to Dec 24 | +14.52% |
-| Cash left using 1.5× trailing annual free cash burn for 18 months | $140.3M before new deals, funding, maturities and launch costs |
+| Through Jun 2028 with a 6-month delay | $79.8M left at 1.5× $26.66M quarterly use |
+
+Stress from September to Dec 2027 plus 6 months using the higher average quarterly free cash use across the last 3 and 4 quarters. This excludes new financing, principal repayments and changes in costs. The safety comparison with Taysha matters even if the company can fund the wait.
 
 Comparable net cash / trailing free cash flow in USD at the Dec 24 data snapshot, using the provider’s standard balance sheet treatment. [NGNE](https://stockanalysis.com/stocks/ngne/statistics/) 352.17M / -97.53M · [TSHA](https://stockanalysis.com/stocks/tsha/statistics/) 368.24M / -141.66M · [RCKT](https://stockanalysis.com/stocks/rckt/statistics/) 214.47M / -159.23M. These are risk comparisons. Negative operating cash generation makes earnings-based borrowing limits unreliable.
 
@@ -94,6 +96,7 @@ Use the [breakthrough test](../stock-buy-checklist.md#early-next-wave-stocks). N
 
 | Date | Change |
 |---|---|
+| 2026-12-25 | Checked recent spending against a 6-month milestone delay. |
 | 2026-12-25 | Opened the 2027 case and tested the business needed for a large per-share return. |
 
 ## Sources

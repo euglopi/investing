@@ -34,7 +34,9 @@ Management projects funding into 2030 including longer-dated investments. Debt t
 | Net cash per share, December 2023, 2024, 2025 and September 2026, data provider basis | 1.79 / -2.74 / 1.49 / 1.67 USD |
 | Free cash flow per share, fiscal 2023, 2024 and 2025 | -3.21 / -3.83 / -3.10 USD |
 | Reported common share count change in 12 months to Dec 24 | +20.70% |
-| Cash left using 1.5× trailing annual free cash burn for 18 months | $334.2M before new deals, funding, maturities and launch costs |
+| Through Nov 2027 with a 6-month delay | $430.7M left at 1.5× $48.24M quarterly use |
+
+Stress from September to May 2027 plus 6 months using the higher average quarterly free cash use across the last 3 and 4 quarters. This excludes new financing, principal repayments and changes in costs. Test whether launch spending and the royalty claims still leave enough usable cash if a decision slips to November.
 
 Comparable net cash / trailing free cash flow in USD at the Dec 24 data snapshot, using the provider’s standard balance sheet treatment. [QURE](https://stockanalysis.com/stocks/qure/statistics/) 108.83M / -192.96M · [RGNX](https://stockanalysis.com/stocks/rgnx/statistics/) -1.25M / -154.80M · [CRSP](https://stockanalysis.com/stocks/crsp/statistics/) 1.50B / -376.72M. These are risk comparisons. Negative operating cash generation makes earnings-based borrowing limits unreliable.
 
@@ -94,6 +96,7 @@ Use the [breakthrough test](../stock-buy-checklist.md#early-next-wave-stocks). N
 
 | Date | Change |
 |---|---|
+| 2026-12-25 | Checked recent spending against a 6-month milestone delay. |
 | 2026-12-25 | Opened the 2027 case and tested the business needed for a large per-share return. |
 
 ## Sources

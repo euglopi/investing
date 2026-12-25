@@ -34,7 +34,9 @@ Management projects funds into 2028. Include nearly 550,000 near-free warrants. 
 | Net cash per share, December 2023, 2024, 2025 and September 2026, data provider basis | 6.54 / 4.08 / 9.71 / 6.23 USD |
 | Free cash flow per share, fiscal 2023, 2024 and 2025 | -2.24 / -3.43 / -2.10 USD |
 | Reported common share count change in 12 months to Dec 24 | +41.14% |
-| Cash left using 1.5× trailing annual free cash burn for 18 months | $280.4M before new deals, funding, maturities and launch costs |
+| Through Oct 2027 with a 6-month delay | $375.2M left at 1.5× $38.38M quarterly use |
+
+Stress from September to Apr 2027 plus 6 months using the higher average quarterly free cash use across the last 3 and 4 quarters. This excludes new financing, principal repayments and changes in costs. Use Apr 2027 to check early paid uptake after launch. Allow 6 more months for slow insurer decisions and count refills.
 
 Comparable net cash / trailing free cash flow in USD at the Dec 24 data snapshot, using the provider’s standard balance sheet treatment. [MLYS](https://stockanalysis.com/stocks/mlys/statistics/) 526.40M / -153.03M · [ALNY](https://stockanalysis.com/stocks/alny/statistics/) 590.40M / 806.31M · [VRTX](https://stockanalysis.com/stocks/vrtx/statistics/) 3.34B / 3.20B. These are risk comparisons. Negative operating cash generation makes earnings-based borrowing limits unreliable.
 
@@ -94,6 +96,7 @@ Use the [breakthrough test](../stock-buy-checklist.md#early-next-wave-stocks). N
 
 | Date | Change |
 |---|---|
+| 2026-12-25 | Checked recent spending against a 6-month milestone delay. |
 | 2026-12-25 | Opened the 2027 case and tested the business needed for a large per-share return. |
 
 ## Sources
