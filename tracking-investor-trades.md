@@ -2,7 +2,7 @@
 
 How to see what big investors buy and sell, how fast each source is, and what it shows.
 
-Last updated: 2026-12-06
+Last updated: 2026-12-25
 
 ## The short version
 
@@ -13,12 +13,20 @@ There is no legal way to see a hedge fund's trades the moment they happen. The f
 | Source | Who it covers | How fast | Shows prices? |
 |---|---|---|---|
 | ARK trade emails | Cathie Wood's ARK funds | Same evening | Shares only |
-| Form 4 | Company executives, directors, and anyone owning over 10% of a company | Within 2 business days | Yes, exact |
-| 13D | Anyone owning over 5% of a company (activists like Ackman) | Within 5 business days of crossing 5%; changes within 2 business days | Yes, every trade in the past 60 days |
+| Form 4 | Company executives, directors, and anyone owning over 10% of a company | Usually within 2 business days | Transaction price, weighted average or non-purchase terms. Read footnotes. |
+| 13D | Investors crossing 5% of a covered class who must file 13D. Others may use 13G. | Within 5 business days of crossing 5%; material changes within 2 business days | Check Item 5(c) and exhibits for recent transactions, prices or ranges. Not a full cost history. |
 | Investor's own posts and letters | Whoever chooses to share | Whenever they want | Sometimes |
 | Congress trading reports | Members of Congress | Up to 45 days | Dollar ranges only |
 | TipRanks | Repackages the sources in this table | As fast as each underlying filing (see below) | Same as the filing |
-| 13F | Funds managing over $100M | Up to 45 days after each quarter ends | No. Quarter-end value only |
+| 13F | Managers exercising discretion over at least $100M in covered securities | Up to 45 days after each quarter ends | No. Quarter-end shares and market value |
+
+## Comparing entry prices
+
+1. Confirm manager, fund, share class and instrument. Check the latest filing and amendments. Keep the trade date, reporting date and public release date separate.
+2. Check the transaction code and notes. Distinguish an open-market purchase from a grant, option exercise, conversion, private placement or shares with special rights. A Form 4 code P can cover an open-market **or private** purchase.
+3. Label a disclosed execution price, weighted average, range or stated fund cost precisely. A block price does not establish the cost of all shares. If estimating an average, show the arithmetic, date, rounding and assumptions. Without enough evidence, say the price is undisclosed. Never use a 13F value divided by shares as entry cost.
+4. After adjusting for splits and currency, report (current price ÷ reference price − 1) × 100%. Keep ranges as ranges. Compare subsequent changes in holdings, profit expectations and risks. Check whether the same terms are available now.
+5. Test a manager’s calls against all identifiable comparable calls from public release dates, including misses. Use a fixed horizon and benchmark. Keep the track record unverified if the record is selective. A nearby entry price can prioritize research. It cannot clear a purchase.
 
 ## How to follow each one
 
@@ -33,7 +41,7 @@ EDGAR has a free feed for every filer. Add these to an RSS reader app that sends
 
 To follow a different investor, replace the CIK number with theirs (find it with the EDGAR search below). To get only one form type, put it after `type=`, for example `type=SC+13D`.
 
-Note: CIK 0002026053 is Pershing Square Inc., Ackman's own listed company. Its filings are mostly about that company, not his stock picks.
+Also check [Pershing Square Inc.](https://www.sec.gov/edgar/browse/?CIK=2026053) for consolidated 13F holdings. Its [September 2026 report](https://www.sec.gov/Archives/edgar/data/2026053/000117266126005427/xslForm13F_X02/infotable.xml) includes portfolio stocks. Do not double-count them across related managers.
 
 ### Weekly digest
 
@@ -42,7 +50,7 @@ A scheduled weekly check (Saturday mornings) summarizes any new Pershing filings
 ### 13D and Form 4 (SEC EDGAR)
 
 1. Go to sec.gov/edgar/search.
-2. Search the investor's firm. For Ackman: **Pershing Square Capital Management** (CIK 0001336528). Some filings come from **Pershing Square Holdco** (CIK 0002026053).
+2. Search the investor's firm. For Ackman: **Pershing Square Capital Management** (CIK 0001336528). Also search CIK 0002026053 and check the filer name on that date.
 3. Filter form types to **SCHEDULE 13D** and **4**.
 4. Open a filing. The trade table with dates, shares and prices is usually in an exhibit near the end.
 
@@ -64,10 +72,10 @@ Same EDGAR search, filtered to **13F-HR**. Filing deadlines are about February 1
 
 ## Watch-outs
 
-- **You always buy after them.** Even the fastest filing is days old, and popular moves get priced in quickly. For activist 13Ds, stocks rose 7-8% on average over the 20 trading days around the filing, much of it before the filing appeared. Those gains didn't reverse over the next year (Brav et al., 2008).
+- **Publication can lag.** A disclosure can be days old, and popular moves get priced in quickly. For activist 13Ds, stocks rose 7-8% on average over the 20 trading days around the filing, much of it before the filing appeared. Those gains didn't reverse over the next year (Brav et al., 2008).
 - **You see sells late too.** A 13F won't show an exit until the next quarter's filing.
-- **Small stakes are invisible between quarters.** A stake under 5% of a company never triggers a 13D. Ackman's Alcon stake is about 3%.
-- **13Fs leave things out.** Short positions, most options and non-US holdings aren't shown.
+- **Smaller stakes may be hard to see.** An investor can disclose a position voluntarily even without a 13D filing obligation.
+- **13Fs leave things out.** They omit short stock positions and many foreign listings. Some listed options appear without enough information to reconstruct the trade.
 - **Copying 13Fs hasn't worked lately for Pershing.** A simulation that copied Pershing's 13Fs on each filing date lost 2.4% over the year to November 2026, while SPY gained 7.5%.
 
 ## TipRanks (tipranks.com): how current it is
@@ -105,6 +113,10 @@ TipRanks repackages the public filings above, so it is no faster than they are. 
 **Verdict.** Dub is legitimate, but its "copy Ackman" or "copy Pelosi" portfolios aren't faster than tracking the filings yourself. They automate the copying and add a fee. The delay problem doesn't go away, and its own marketing has overstated results.
 
 ## Sources
+
+- [SEC on Form 4 and codes](https://www.sec.gov/files/forms-3-4-5.pdf)
+- [Form 4 with weighted average prices](https://www.sec.gov/Archives/edgar/data/1801169/000196272926000004/xslF345X06/wk-form4_1786750010.xml)
+- [SEC on Form 13F](https://www.sec.gov/rules-regulations/staff-guidance/frequently-asked-questions/frequently-asked-questions-about-form-13f)
 
 - [SEC fact sheet on 13D and 13G deadlines](https://www.sec.gov/files/33-11253-fact-sheet.pdf)
 - [SEC RSS feeds](https://www.sec.gov/about/secrss.shtml)

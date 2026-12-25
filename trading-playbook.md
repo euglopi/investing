@@ -2,12 +2,12 @@
 
 Rules for trades held days to weeks. This is a separate strategy from long-term investing, which follows the [Stock Buy Checklist](stock-buy-checklist.md).
 
-Last updated: 2026-12-08
+Last updated: 2026-12-25
 
 ## Ground rules
 
 - **Separate money.** Trade from a fixed trading account, kept apart from long-term holdings. A sensible cap is 10% of your investable money (a judgment call, not a sourced rule).
-- **Risk 1% per trade.** If a trade hits its stop, you lose at most 1% of the trading account.
+- **Risk 1% per trade.** Size for a planned loss of 1% of the trading account at the stop. A price gap or poor fill can cost more.
 - **Write the plan first.** Entry, stop, target and what would prove the trade wrong are set before you buy, while you are thinking clearly and before money and emotion get involved.
 - **Log every trade** in the [trade log](trade-log.md).
 
@@ -16,6 +16,15 @@ Last updated: 2026-12-08
 - Real-time filing alerts for 13Ds and Form 4s (see [Tracking Investor Trades](tracking-investor-trades.md)).
 - The weekly Pershing filings digest and ARK's daily trade emails.
 - An alert is a reason to look, not a reason to buy.
+
+## Attention and momentum watch
+
+For emerging themes such as quantum computing, keep a watch entry separate from a long-term valuation. A large price move or crowded news cycle is a reason to investigate. The entry rules below still apply.
+
+- Record the original catalyst, release time, price before the news and the next event. Count independent sources separately from reposts. Flag sponsored claims, promotions, financing and shares that could be sold into the rally.
+- Compare recent trading volume with a prior baseline, share performance with a broad fund and peers, and the move with the stock’s usual swings. Exclude shortened sessions or compare equal trading hours. Distinguish a new advance from a rebound after a larger decline.
+- Write what would show that interest is fading, where to exit and when the idea expires. If the news is stale, the price has already run too far, liquidity is poor or the planned payoff is inadequate, watch only. No averaging down or converting a failed trade into an investment.
+- Log both good and bad outcomes after costs before treating a signal as reliable. The [SEC’s hot-stock alert](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/investor-alert-thinking-about-investing-latest-hot-stock-understand-significant-risks-short-term) and [research on momentum reversals](https://www.nber.org/papers/w20439) describe the risks.
 
 ## Before you enter
 
@@ -73,7 +82,7 @@ An option is a contract on 100 shares. A call is the right to buy at a set price
 
 ## Check the math
 
-- A 2:1 target only breaks even if you win more than 1 in 3 trades, before costs.
+- With average wins twice average losses, 1 win in 3 breaks even before costs. Fees and poor fills raise the required win rate.
 - Expectancy per trade = (win rate x average win) - (loss rate x average loss).
 - After 20 trades, if expectancy is negative, stop trading and review what went wrong.
 
