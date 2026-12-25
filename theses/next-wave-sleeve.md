@@ -14,6 +14,20 @@ Review the full case for each new holding, flagged company, requested name and u
 
 On Dec 25 the active review list covered 355 distinct companies across XBI, QTUM, BOTZ and XAR. Update that count every time. Use the same holdings for concentration checks. Replace conservative exposure estimates only after classifying all underlying risks.
 
+## Finding a breakout
+
+Use the [early next-wave test](../stock-buy-checklist.md#early-next-wave-stocks) for each unproven business, including leads inside funds. Compare against other technologies that could solve the same problem. A cheap tool can weaken a patent, network or data advantage as well as a product.
+
+| Wave | Evidence that would change the odds | What can defeat the idea |
+|---|---|---|
+| Biotech | Independent clinical results versus current care, safety, coverage, paid treatments, profit after partner rights | A better treatment, poor access or dilution before adoption |
+| Quantum | Independently repeated advantage over the best conventional system at full cost, followed by paid repeat work | Better conventional algorithms or costly error correction |
+| Robotics | Payback including human help and maintenance, uptime and repeat orders at positive margins | Cheaper alternatives or labor savings below the cost of supervision |
+| Defense and space | Funded orders, repeat deliveries, cash collected and profit per deployment | Trials fail to become orders or a single buyer changes specifications |
+| Power and storage | Delivered cost including connection and financing, reliable operation and contracted demand | Delays or cheaper supply erase the price advantage |
+
+[CRISPR Therapeutics](crsp.md) is the first biotech case to revisit because it already has a commercial product. [Beam](https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-reports-third-quarter-2026-financial-results) needs evidence beyond an expected filing. For [IonQ](https://investors.ionq.com/financials/quarterly-results/), separate acquired manufacturing revenue from repeat demand for quantum computing. For [Symbotic](https://symbotic.gcs-web.com/news-releases/news-release-details/symbotic-reports-fourth-quarter-and-fiscal-year-2026-results), test deployment margins at new customers. No breakthrough is priced as certain.
+
 ## 1) Posts arguing for a wave
 
 Posted dates for the "Collection" rows are worked out from the post's web address, so treat them as approximate. "Not checked" means no one has verified it; do not buy on it.
@@ -120,6 +134,44 @@ Track drones, counter-drone systems, sensing and autonomous aircraft separately 
 ### Other waves
 
 Space, nuclear and power each have posts. Nuclear and power are mostly today's AI build-out, and space is heavily SpaceX. Neither gets sleeve money now.
+
+## Comparing 25 next-wave funds
+
+Dec 25 screen using Dec 24 closes. The 23 available TipRanks estimates combine 12-month forecasts on holdings. Coverage compares the number with targets to Stock Analysis holdings, not the weight covered. Fund snapshots differ by date. Some use other listings or include cash. Prices and fees link from the tickers. A fund high built from many optimistic targets is a weak guide to the chance of a breakout.
+
+| Fund | Focus | Mean upside | Close | Mean | Covered / listed | Fee | Largest position |
+|---|---|---:|---:|---:|---:|---:|---|
+| [IDNA](https://stockanalysis.com/etf/idna/) | Genomics | 67.2% | $39.10 | [$65.36](https://www.tipranks.com/etf/idna/forecast) | 50 / 52 | 0.47% | REGN 4.41% |
+| [NLR](https://stockanalysis.com/etf/nlr/) | Nuclear and uranium | 66.9% | $85.40 | [$142.54](https://www.tipranks.com/etf/nlr/forecast) | 25 / 26 | 0.52% | CEG 8.84% |
+| [DRNZ](https://stockanalysis.com/etf/drnz/) | Drones | 64.8% | $16.18 | [$26.67](https://www.tipranks.com/etf/drnz/forecast) | 43 / 46 | 0.65% | AVAV 16.41% |
+| [XBI](https://stockanalysis.com/etf/xbi/) | Biotech | 63.9% | $157.14 | [$257.50](https://www.tipranks.com/etf/xbi/forecast) | 149 / 150 | 0.35% | ORKA 1.81% |
+| [URA](https://stockanalysis.com/etf/ura/) | Uranium | 55.8% | $30.71 | [$47.85](https://www.tipranks.com/etf/ura/forecast) | 54 / 58 | 0.69% | CCJ 22.49% |
+| [ARKQ](https://stockanalysis.com/etf/arkq/) | Autonomy | 55.0% | $107.31 | [$166.30](https://www.tipranks.com/etf/arkq/forecast) | 36 / 37 | 0.75% | TSLA 13.33% |
+| [ARKG](https://stockanalysis.com/etf/arkg/) | Genomics | 50.5% | $45.75 | [$68.86](https://www.tipranks.com/etf/arkg/forecast) | 34 / 34 | 0.75% | TEM 8.92% |
+| [SMH](https://stockanalysis.com/etf/smh/) | Semiconductors | 50.4% | $448.65 | [$674.82](https://www.tipranks.com/etf/smh/forecast) | 25 / 25 | 0.35% | NVDA 14.57% |
+| [ARKX](https://stockanalysis.com/etf/arkx/) | Space and defense | 50.2% | $29.42 | [$44.20](https://www.tipranks.com/etf/arkx/forecast) | 31 / 31 | 0.75% | SPCX 11.70% |
+| [GNOM](https://stockanalysis.com/etf/gnom/) | Genomics | 49.3% | $63.37 | [$94.58](https://www.tipranks.com/etf/gnom/forecast) | 48 / 48 | 0.50% | PRAX 5.42% |
+| [QTUM](https://stockanalysis.com/etf/qtum/) | Quantum and AI | 48.8% | $128.68 | [$191.42](https://www.tipranks.com/etf/qtum/forecast) | 85 / 92 | 0.40% | IQMX 1.66% |
+| [WTAI](https://stockanalysis.com/etf/wtai/) | AI | 46.0% | $33.65 | [$49.14](https://www.tipranks.com/etf/wtai/forecast) | 43 / 54 | 0.45% | META 5.54% |
+| [UFO](https://stockanalysis.com/etf/ufo/) | Space | 42.7% | $41.59 | [$59.33](https://www.tipranks.com/etf/ufo/forecast) | 63 / 63 | 0.75% | SPCX 15.37% |
+| [KOMP](https://stockanalysis.com/etf/komp/) | Broad innovation | 42.2% | $60.19 | [$85.57](https://www.tipranks.com/etf/komp/forecast) | 495 / 495 | 0.20% | IRTC 1.27% |
+| [FINX](https://stockanalysis.com/etf/finx/) | Fintech | 37.1% | $22.38 | [$30.68](https://www.tipranks.com/etf/finx/forecast) | 79 / 79 | 0.68% | PYPL 7.89% |
+| [AIQ](https://stockanalysis.com/etf/aiq/) | AI and data | 31.6% | $59.82 | [$78.71](https://www.tipranks.com/etf/aiq/forecast) | 89 / 90 | 0.68% | PLTR 4.80% |
+| [IBB](https://stockanalysis.com/etf/ibb/) | Biotech | 31.3% | $222.03 | [$291.56](https://www.tipranks.com/etf/ibb/forecast) | 237 / 248 | 0.44% | AMGN 8.06% |
+| [XAR](https://stockanalysis.com/etf/xar/) | Aerospace and defense | 30.7% | $241.07 | [$315.04](https://www.tipranks.com/etf/xar/forecast) | 48 / 48 | 0.35% | HWM 3.25% |
+| [ROBO](https://stockanalysis.com/etf/robo/) | Robotics | 30.0% | $72.95 | [$94.86](https://www.tipranks.com/etf/robo/forecast) | 73 / 83 | 0.95% | 6324 2.26% |
+| [BOTZ](https://stockanalysis.com/etf/botz/) | Robotics and AI | 27.3% | $31.89 | [$40.60](https://www.tipranks.com/etf/botz/forecast) | 66 / 80 | 0.68% | ISRG 10.16% |
+| [GRID](https://stockanalysis.com/etf/grid/) | Electric grid | 22.3% | $161.47 | [$197.45](https://www.tipranks.com/etf/grid/forecast) | 110 / 144 | 0.56% | PWR 8.63% |
+| [SHLD](https://stockanalysis.com/etf/shld/) | Defense technology | 12.4% | $66.36 | [$74.62](https://www.tipranks.com/etf/shld/forecast) | 50 / 51 | 0.50% | PLTR 9.06% |
+| [CIBR](https://stockanalysis.com/etf/cibr/) | Cybersecurity | 2.1% | $119.20 | [$121.76](https://www.tipranks.com/etf/cibr/forecast) | 45 / 47 | 0.58% | CSCO 9.15% |
+| [LIT](https://stockanalysis.com/etf/lit/) | Lithium and batteries | Unknown | $55.42 | [Missing](https://www.tipranks.com/etf/lit/forecast) | ? / 40 | 0.75% | RIO 19.82% |
+| [ICLN](https://stockanalysis.com/etf/icln/) | Clean energy | Unknown | $14.95 | [Missing](https://www.tipranks.com/etf/icln/forecast) | ? / 101 | 0.38% | NXT 7.87% |
+
+XBI ranks 4th on mean upside and remains the broad biotech choice for cost and diversification. IDNA offers a higher mean and more concentrated exposure. NLR combines utilities, uranium and reactor developers. DRNZ puts 42.57% into 3 stocks. Those alternatives need a full review before replacing a fund. No pure fusion, humanoid or brain-interface fund was verified in this comparison.
+
+QTUM ranks 11th. In the [Dec 24 holdings snapshot](https://etfexplorer.com/etf/QTUM?holdings=all), IQMX, XNDU, PSQL, QNT, IONQ, RGTI, QUBT and QBTS together were 10.22%. This is a named subset, not a complete quantum revenue estimate. Keep its budget conditional on AI room and a convincing advantage over alternatives.
+
+If a 1% holding rises tenfold while all others stay flat, the fund gains 9% before rebalancing, fees and taxes. A smaller fund position in the portfolio reduces its impact again. Neither the fraction of pre-commercial firms nor their probability of success is established across all 25 funds. This screen cannot identify a universal winner.
 
 ## The funds
 

@@ -2,9 +2,9 @@
 
 Last updated: 2026-12-25
 
-**Status** Watchlist. **Price qualifies for further review** at the Dec 24 close of $218.67. Confidence in the price model is moderate.
+**Status** Watchlist. The $370 analyst high is 1.69× the Dec 24 close of $218.67. Recheck at $148 if that high holds. Confidence in the price model is moderate.
 
-**Key uncertainty** Design software, construction.
+**Key uncertainty** Can smaller teams finish the same work with fewer licenses?
 
 **Market** US 10-year yield 5.02% on Dec 22. S&P 500 forward P/E 16.9 on Dec 18.
 
@@ -18,7 +18,7 @@ Market value $45.48B on Dec 24. Average volume 1,909,476 shares over 20 sessions
 
 ## 2. Business and advantage
 
-Design teams renew software because models, files and training move together. Automation can improve output per seat.
+Design teams renew software because models, files and training move together. Automation can improve output per seat. The [October quarterly filing](https://www.sec.gov/Archives/edgar/data/769397/000076939726000071/adsk-20261031.htm) identifies low entry barriers. Recurring sales from existing customers were still near 110% of the prior year at constant exchange rates. Pricing can mask fewer seats. Require evidence that paid use and cash per customer hold up against AI tools before reconsidering.
 
 ## 3. Financial health requires a funding check
 

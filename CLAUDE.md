@@ -40,7 +40,7 @@ Last updated: 2026-12-25
 
 ## Report standard
 
-- In strongest-candidate tables, use Stock (company name and ticker), Industry, Upside (%) and Buy ratings (%) as the first 4 columns, in that order. Follow the [analyst and price checks](stock-buy-checklist.md#analyst-and-price-checks) from the first screen. Show the close, the peak area in dollars with its dates, and how far the close is below it. Explain the [20-day average](stock-buy-checklist.md#analyst-and-price-checks) once.
+- In strongest-candidate tables, use Stock (company name and ticker), Industry, Upside (%) and Buy ratings (%) as the first 4 columns, in that order. With every ranked stock list, show the count toward the 10 to 15 stock goal and each sector’s share of the individual stock budget, including zeroes. Keep funds, cash and experiments separate. Name the main businesses and emerging products that materially affect the investment case. Follow the [analyst and price checks](stock-buy-checklist.md#analyst-and-price-checks) from the first screen. Show the close, the peak area in dollars with its dates, and how far the close is below it. Explain the [20-day average](stock-buy-checklist.md#analyst-and-price-checks) once.
 
 - Every stock report follows [theses/_template.md](theses/_template.md): status, verdict, key unknown, confidence; sections 0–7 in checklist order, each headed with its result; catalysts; short-term call; changes; sources. No checklist table: pass criteria live only in the [Stock Buy Checklist](stock-buy-checklist.md).
 - Say everything once. No number, point or meaning appears twice in a report. Simple and concise wins: fewest words, tables over prose.

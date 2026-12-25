@@ -42,6 +42,8 @@ At a 20% hurdle over 5 years without dividends, the current price needs about $1
 | Commercial growth | $240M | 120M | 22× | $44 | $17.68 |
 | Multiple scaled products | $720M | 120M | 25× | $150 | $60.28 |
 
+At $40.21, a $150 success case pays 3.73×. To earn 20% a year over 5 years with $0 on failure, that case needs 66.7% odds in a 2-outcome model. If all other outcomes paid $44, it would still need 52.9%. Neither probability is established. At 120M shares and 25× earnings, 2.5×, 5× and 10× require about $483M, $965M and $1.93B of annual net profit respectively. [Reported treatment sales](https://ir.crisprtx.com/news-releases/news-release-details/crispr-therapeutics-provides-business-update-and-reports-third-7) are not profit to shareholders. Recheck paid treatments, the partner split and cash needs at the next earnings release. A credible near-event price reaction is unknown.
+
 These are sensitivity tests. No reliable probabilities or cost per treated patient support a buy ceiling. A lower price alone cannot clear the purchase.
 
 Prior year-end $52.44, change -23.3%. High $63.45 on 2026-07-06, low $38.15 on 2026-11-20. Down 36.6% from the high. Highest 20-session average $56.62 (2026-08-11 to 2026-09-08). Gap below it 29.0%.
