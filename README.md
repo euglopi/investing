@@ -10,7 +10,7 @@ Notes and tools for buying stocks, kept as two separate strategies.
 This list is the only watchlist. These are dated research notes. Check the date inside each note before using its conclusion. New and refreshed reports follow the [template](theses/_template.md), including analyst comparisons and the highest 20-session average.
 
 - [Netflix (NFLX)](theses/nflx.md): starter candidate.
-- [Nvidia (NVDA)](theses/nvda.md): hold, don't add; the Dec 9 quarterly filing met the report's sell trigger (weak accounting checks), decision pending.
+- [Nvidia (NVDA)](theses/nvda.md): experimental position, hold and don't add; the Dec 9 quarterly filing met the report's sell trigger (weak accounting checks), decision parked with Eugene.
 - [SK hynix (SKHY)](theses/skhy.md): watchlist. HBM leader at a low P/E built on peak memory profits; US shares cost about 39% more than Seoul's.
 - Hyperscalers (big cloud companies):
   - [Microsoft (MSFT)](theses/msft.md): starter candidate. Top quality at a 5-year-low valuation.

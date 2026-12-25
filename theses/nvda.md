@@ -1,6 +1,6 @@
 # Nvidia (NVDA)
 
-**Status:** Hold, don't add; step 6 sell trigger met December 9, 2026, decision pending
+**Status:** Experimental position (bought before December 25, 2026): hold, don't add; step 6 sell trigger met December 9, 2026, decision parked with Eugene
 **Verdict:** Exceptional business at a low price, with accounts the company itself says cannot be relied on.
 **Key unknown:** When the control weaknesses are fixed and tested, and what the investigations find.
 **Confidence:** Low near term; high on the business.
@@ -100,6 +100,7 @@ The 10-Q could send the stock sharply up or down; no trade size makes that a goo
 |---|---|
 | 2026-12-05 | Created; revised to the report standard. |
 | 2026-12-25 | Step 6 check: triggered. The Dec 9 10-Q shows weak accounting checks (sell rule 1). Decision pending with Eugene. Status and section 0 updated. |
+| 2026-12-25 | Marked an experimental position under the repo rule: hold, no additions, sell decision parked with Eugene; still counted in exposure. |
 | 2026-12-05 | Corrected 10-Q status (no extension filed); added investigation details, testimony, S&P weight, catalyst dates. |
 | 2026-12-06 | Added debt table vs. peers and industry, with credit ratings. |
 
