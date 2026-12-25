@@ -6,7 +6,7 @@ Last updated: 2026-12-25
 
 **What matters.** Require lasting gains in daily activities and acceptable safety. Avoid doubling the same disease risk.
 
-**Catalysts.** H1 interim 6-month REVEAL results and regulatory feedback. Assess before Neurogene’s later data.
+**Catalysts.** [First half of 2027](https://ir.tayshagtx.com/node/10641/html) brings expected 6-month REVEAL results and FDA feedback on how to file. Compare against [Neurogene (NGNE)](ngne.md) for 1 Rett position. The [financing update](https://ir.tayshagtx.com/node/10541/html) reports $230M in gross proceeds and estimated funding into the second half of 2028. The September balance already reflects the June offering.
 
 **Market (Dec 24 close):** [US 10-year Treasury](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv) 5.04% on Dec 24. S&P 500 forward P/E 16.9× on [Dec 18](https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826A.pdf#page=1). [SPY](https://robinhood.com/us/en/stocks/SPY/) trailing P/E 22.96× on Dec 24.
 
@@ -100,6 +100,7 @@ No exception. The information above cannot clear the full purchase test.
 
 | Date | Finding |
 |---|---|
+| 2026-12-25 | Clarified the shared Rett position and distinguished FDA feedback from approval. |
 | 2026-12-25 | Checked the dates and support for the analyst highs. |
 | 2026-12-25 | Tested the 2027 milestone, financing through a delay and sales needed per share. |
 

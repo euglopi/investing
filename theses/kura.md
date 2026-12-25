@@ -6,7 +6,9 @@ Last updated: 2026-12-25
 
 **What matters.** An approved product gives early sales evidence. The bigger trial lies beyond the 2027 window.
 
-**Catalysts.** Track quarterly repeat prescribing in 2027. The larger pivotal test is expected in 2028. No verified near-term expansion result.
+**Catalysts.** Watch only. The [Nov 10 update](https://ir.kuraoncology.com/node/13926) puts the first KOMET-017 leukemia results in 2028. Track quarterly repeat prescribing and net KOMZIFTI sales against $13.9M in Q3 2026, excluding partner payments.
+
+In the first half of 2027 watch for a salivary gland cancer study to start and for FIT-001 kidney cancer enrollment to finish. In the second half, Kura expects initial kidney cancer data and aims to report preliminary pancreatic cancer results if that trial starts on time. These early darlifarnib studies test a different drug. Neither has a fixed release date.
 
 **Market (Dec 24 close):** [US 10-year Treasury](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv) 5.04% on Dec 24. S&P 500 forward P/E 16.9× on [Dec 18](https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826A.pdf#page=1). [SPY](https://robinhood.com/us/en/stocks/SPY/) trailing P/E 22.96× on Dec 24.
 
@@ -42,7 +44,7 @@ The September filing reported effective disclosure controls. This alone cannot c
 | Quarterly cash use before stress | $68.03M |
 | Cash after stress through Dec 2027 | $18.1M shortfall |
 
-Start with September liquidity. Use 1.5× the higher quarterly cash use over the last 3 or 4 quarters, with a floor of zero and the stated adjustment where applicable. The review month is Jun 2027. This sensitivity excludes new loans, financing, new deals, debt payments and cost changes. A positive balance cannot establish funding certainty. A dash indicates an unavailable comparison.
+Start with September liquidity. Use 1.5× the higher quarterly cash use over the last 3 or 4 quarters, with a floor of zero and the stated adjustment where applicable. The June 2027 review tests funding through December. To cover a late December result plus a 6-month delay through June 2028, 7 quarters at 1.5× $68.03M would use about $714.3M, or $222.2M more than September liquidity before new funding or partner payments. This sensitivity excludes new loans, financing, new deals, debt payments and cost changes. A positive balance cannot establish funding certainty. A dash indicates an unavailable comparison.
 
 Comparable net cash / trailing free cash flow, USD at the Dec 24 snapshot. [KURA](https://stockanalysis.com/stocks/kura/statistics/) 466.27M / -89.12M · [GILD](https://stockanalysis.com/stocks/gild/statistics/) -18.28B / 13.78B · [ALNY](https://stockanalysis.com/stocks/alny/statistics/) 590.40M / 806.31M. Earnings-based debt comparisons are less useful when cash flow varies sharply.
 
@@ -100,6 +102,7 @@ No exception. The information above cannot clear the full purchase test.
 
 | Date | Finding |
 |---|---|
+| 2026-12-25 | Separated early 2027 study milestones from the 2028 leukemia results and tested a later funding date. |
 | 2026-12-25 | Tested the 2027 milestone, financing through a delay and sales needed per share. |
 
 ## Sources
