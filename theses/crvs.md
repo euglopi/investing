@@ -6,7 +6,9 @@ Last updated: 2026-12-25
 
 **What matters.** A small first group gives an early signal. Require confirmation in a larger group.
 
-**Catalysts.** March 2027 early atopic dermatitis results from partner Angel. Separate this from lymphoma development.
+**Catalysts.** March 2027 results cover the first 24 patients in the Phase 1b part of [Angel Pharmaceuticals’ eczema trial in China](https://investor.corvuspharma.com/news-releases/news-release-details/corvus-pharmaceuticals-provides-business-update-and-reports-29). Compare each dose with placebo. The Phase 2 portion depends on earlier results. Corvus runs a separate Phase 2 eczema trial.
+
+Also watch for first-half 2027 Phase 1b results in a different skin condition, hidradenitis suppurativa. Both early signals carry less weight than a regulatory decision. Management estimates its $202.9M in September cash and investments will support operations into Q2 2028.
 
 **Market (Dec 24 close):** [US 10-year Treasury](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv) 5.04% on Dec 24. S&P 500 forward P/E 16.9× on [Dec 18](https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826A.pdf#page=1). [SPY](https://robinhood.com/us/en/stocks/SPY/) trailing P/E 22.96× on Dec 24.
 
@@ -100,6 +102,7 @@ No exception. The information above cannot clear the full purchase test.
 
 | Date | Finding |
 |---|---|
+| 2026-12-25 | Identified the March cohort, its sponsor and the separate first-half skin study. |
 | 2026-12-25 | Tested the 2027 milestone, financing through a delay and sales needed per share. |
 
 ## Sources

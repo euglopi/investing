@@ -6,7 +6,7 @@ Last updated: 2026-12-25
 
 **What matters.** A reactor has used its fuel. Two buyers drove most quarterly sales. Only one high clears 2.5×.
 
-**Catalysts.** February is a company target for plant authorization. Verify the mid-January share release estimate, exceptions and actual sales separately.
+**Catalysts.** February is a company target for plant authorization. The [July 15, 2026 prospectus](https://www.sec.gov/Archives/edgar/data/2086716/000121390026078747/ea0276071-13.htm) sets a 180-day restriction with exceptions. Day 180 falls on Jan 11, 2027. Check eligibility around Jan 12 and verify actual sales separately.
 
 **Market (Dec 24 close):** [US 10-year Treasury](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv) 5.04% on Dec 24. S&P 500 forward P/E 16.9× on [Dec 18](https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826A.pdf#page=1). [SPY](https://robinhood.com/us/en/stocks/SPY/) trailing P/E 22.96× on Dec 24.
 
@@ -100,6 +100,7 @@ No exception. The information above cannot clear the full purchase test.
 
 | Date | Finding |
 |---|---|
+| 2026-12-25 | Dated the potential release using the final prospectus. |
 | 2026-12-25 | Checked the dates and support for the analyst highs. |
 | 2026-12-25 | Tested the 2027 milestone, financing through a delay and sales needed per share. |
 
