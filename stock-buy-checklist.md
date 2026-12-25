@@ -147,7 +147,7 @@ Keep new individual-stock positions below 5% and total exposure to 1 company at 
 | Short-term trading account | 10% |
 | Speculative businesses (step 3 early-stage row) | 5% |
 
-With every set of picks, show sector and industry weights as shares of invested money and total capital, including experimental holdings. Count funds by holding where known, flag gaps and show shared risks separately.
+With every set of picks, show sector and industry weights as shares of invested money and total capital, including experimental holdings. Count funds by holding where known and flag gaps. Label the businesses in each sector and show its AI infrastructure amount. Reconcile AI exposure across regular stocks, Next Wave, funds and earlier experiments. Count each dollar once. Show other shared risks separately.
 
 Limits overlap. Companies that sell AI hardware, memory, networking, power and cooling, and the cloud companies that buy it, all count as AI-dependent: a spending slowdown lowers the buyers' stock prices along with the sellers', so the buyers are no hedge. Report shared exposure 2 ways, as a share of invested stocks and as a share of total investment capital, because cash on the side hides concentration; the cap applies to the invested-stocks figure. Compute both before and after every proposed purchase. Apply the same 2-way check to other shared risks when they appear: interest rates, consumer spending, oil, cryptocurrency.
 

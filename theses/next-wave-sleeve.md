@@ -4,7 +4,7 @@ Last updated: 2026-12-25. Prices are Dec 24, 2026 closes. Not personal financial
 
 ## Bottom line
 
-The [dated portfolio example](../portfolio-example.md) sets the weights. Biotech comes first, then quantum and robotics. Funds spread the risk of backing the wrong company. They can still fall together. XBI is the first fund to assess. QTUM needs AI room. BOTZ and XAR have no allocation. No single early-stage stock qualifies.
+The [portfolio example](../portfolio-example.md#next-wave-breakouts) tracks 2 unproven profit opportunities. For SpaceX, existing launches and Starlink support a bet on much cheaper reusable flights and profitable AI rentals. For CRISPR Therapeutics, approval of 1 treatment still leaves large-scale profit unproven. Neither has cleared the purchase tests. Track XBI, QTUM, BOTZ and XAR as separate comparisons.
 
 ## Company review
 
@@ -133,7 +133,7 @@ Track drones, counter-drone systems, sensing and autonomous aircraft separately 
 
 ### Other waves
 
-Space, nuclear and power each have posts. Nuclear and power are mostly today's AI build-out, and space is heavily SpaceX. Neither gets sleeve money now.
+The [SpaceX case](spcx.md) depends on the returns from scaling Starship and AI rentals. Established power and nuclear suppliers belong in the regular portfolio when their existing operations support the valuation.
 
 ## Comparing 25 next-wave funds
 
@@ -213,7 +213,7 @@ Fund sources: [stockanalysis.com](https://stockanalysis.com/etf/xbi/holdings/) f
 
 | Name | Verdict | Reason |
 | --- | --- | --- |
-| XBI | **Default for biotech** | Cheapest biotech fund, spread in near-equal slices across the young drug makers |
+| XBI | **Biotech comparison** | Cheapest biotech fund, spread in near-equal slices across the young drug makers |
 | BOTZ | Robotics watch only | Mostly profitable leaders; down 12.6% this year, so less chasing |
 | QTUM | **Default for quantum, small** | Owns every quantum name in small slices beside profitable chip firms |
 | [CRSP](crsp.md) | Watchlist | Has an approved product and $2.28B cash against a $3.9B value |
@@ -232,7 +232,7 @@ Fund sources: [stockanalysis.com](https://stockanalysis.com/etf/xbi/holdings/) f
 | OUST, SYM, MP, AGLT | Pass | Losses or very high price for thin profit |
 | ROBO, ARKQ | Pass | Higher fee; ARKQ is not mainly robots |
 | HLTH, AIHC | Pass | Tiny, new or not trading |
-| UFO, ARKX, NLR, URA | Pass | Not sleeve waves now |
+| UFO, ARKX, NLR, URA | Pass | No fund allocation in this example |
 | PHOS, GRDX, paid clubs, private pre-listing deals | Avoid | Paid promotion or no way to check |
 
 ## 4) Exposure and evidence
