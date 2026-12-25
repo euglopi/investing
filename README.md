@@ -1,20 +1,28 @@
 # Investing
 
-Notes and tools for buying stocks, kept as two separate strategies.
+Read the [shared investing rules](CLAUDE.md) first. The [agent entry point](AGENTS.md) points to the same rules.
 
 **Long-term investing**
+- [Portfolio example](portfolio-example.md) · Ranked research priorities, entry conditions, next-wave funds, reserve and exit tests.
 - [Stock Buy Checklist](stock-buy-checklist.md): business-specific financial tests, entry price, risk limits and review rules for long-term holds.
 
 **Stock research**
 
 This list is the only watchlist. These are dated research notes. Check the date inside each note before using its conclusion. New and refreshed reports follow the [template](theses/_template.md), including analyst comparisons and the highest 20-session average.
 
-- Starters (small first buy, in lots; Codex's challenge done Dec 25, Eugene decides):
+- Conditional starters. The price alone never clears a purchase.
   - [Microsoft (MSFT)](theses/msft.md): starter at $450 or less (Codex: watchlist at $400). Top quality near a 5-year-low valuation; OpenAI is 11% of sales.
   - [Uber (UBER)](theses/uber.md): starter at $59 or less (Codex: watchlist at $49). Record free cash flow, 14 to 15x forward earnings; robotaxi risk.
-- Watchlist, with the price that reopens the case:
+- Watchlist, conditional on operating and price tests:
+  - [Autodesk (ADSK)](theses/adsk.md) · Watchlist. Direct pitch. Test renewals and cash per share.
+  - [Brookfield Corporation (BN)](theses/bn.md) · Watchlist. Value recurring cash at the parent and check debt guarantees before counting asset sales.
+  - [S&P Global (SPGI)](theses/spgi.md) · Watchlist. Index fees help finance investment. Test credit issuance and data retention after the split.
+  - [Intuitive Surgical (ISRG)](theses/isrg.md) · Watchlist. Procedure growth supports recurring tool sales. Test placement costs and hospital budgets.
+  - [Eli Lilly (LLY)](theses/lly.md) · Watchlist. Growth already generates cash. Value drug sales without assuming faster AI discovery.
+  - [Visa (V)](theses/v.md) · Watchlist. Network economics diversify hardware risk. Require a better entry.
+  - [CRISPR Therapeutics (CRSP)](theses/crsp.md) · Watchlist. Compare paid treatments, partner profit and cash needs.
   - [MercadoLibre (MELI)](theses/meli.md): watchlist at $1,335 or after the Feb 23 results (Codex: $1,140). Latin America's leading online store and payments app; margins falling.
-  - [Netflix (NFLX)](theses/nflx.md): watchlist for new money at $69 after the Jan 21 report; held shares are hold-only.
+  - [Netflix (NFLX)](theses/nflx.md) · Experimental holding only. No new allocation.
   - [ICE (ICE)](theses/ice.md): watchlist at $178. Exchange owner, Pershing Square's newest position; debt 3.3x cash earnings.
   - [Alphabet (GOOGL)](theses/googl.md): watchlist at $264. Cloud doubling, net cash, but free cash flow below zero.
   - [Amazon (AMZN)](theses/amzn.md): watchlist at $219. Free cash flow below zero during the AI build-out.
@@ -30,7 +38,10 @@ This list is the only watchlist. These are dated research notes. Check the date 
   - [SK hynix (SKHY)](theses/skhy.md): watchlist. HBM leader at a low P/E built on peak memory profits; US shares cost about 39% more than Seoul's.
 - Hold: [Nvidia (NVDA)](theses/nvda.md): experimental position, hold and don't add; the Dec 9 quarterly filing met the report's sell trigger (weak accounting checks), decision parked with Eugene.
 - Pass: [Oracle (ORCL)](theses/orcl.md): fails financial health (debt, cash burn).
-- [Next-wave sleeve](theses/next-wave-sleeve.md): biotech, quantum and robotics screen. Funds first (XBI, BOTZ, QTUM); CRSP, LLY and ISRG earn a full report.
+- [Next-wave sleeve](theses/next-wave-sleeve.md) · Biotech first, then quantum and robotics. Fund exposure and individual reports share the same limits.
+
+- [Regal Rexnord (RRX)](theses/rrx.md) · Pass. Replace a generic robot story with orders, debt reduction and sustained free cash flow.
+- [Vista Energy (VIST)](theses/vist.md) · Pass. Real production growth. Test low oil prices and refinancing together.
 
 **Short-term trading**
 - [Trading Playbook](trading-playbook.md): rules for trades held days to weeks, including attention, momentum and options.

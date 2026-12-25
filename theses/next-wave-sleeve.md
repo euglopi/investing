@@ -4,12 +4,7 @@ Last updated: 2026-12-25. Prices are Dec 24, 2026 closes. Not personal financial
 
 ## Bottom line
 
-| Question | Answer |
-| --- | --- |
-| How much | $1,000 of $10,000 (10%) |
-| In funds | $900: XBI $500, BOTZ $250, QTUM $150 |
-| In single names | $0 today. $100 held back for 1 name that passes a full report |
-| Money in loss-making companies, counted inside the funds | About $470 at most on the parts checked, under the $500 cap |
+The [dated portfolio example](../portfolio-example.md) sets the weights. Biotech comes first, then quantum and robotics. Funds spread the risk of backing the wrong company. They can still fall together. Only XBI is a candidate before there is room for AI holdings. No single early-stage stock qualifies.
 
 ## 1) Posts arguing for a wave
 
@@ -86,7 +81,7 @@ Posted dates for the "Collection" rows are worked out from the post's web addres
 | Quantinuum (QNT) | $64.02 | $17.0B | Sales $9.1M, loss $118M, cash $1.94B | 2026 sales forecast $31M to $34M, so about 500x sales |
 | Rigetti (RGTI) | $10.78 | $3.7B | Sales $1.4M, loss $3.1M | |
 | D-Wave (QBTS) | $9.18 | $3.5B | Sales $4.5M, loss $48M | |
-| IQM (IQMX) | $13.46 | $3.6B | Not checked | |
+| IQM (IQMX) | $13.46 | $3.6B | [Trailing sales $42.19M, net loss $266.56M](https://stockanalysis.com/stocks/iqmx/statistics/) | Funding and dilution matter |
 
 ### Robotics and physical AI
 
@@ -153,9 +148,9 @@ Fund sources: [stockanalysis.com](https://stockanalysis.com/etf/xbi/holdings/) f
 | XBI | **Default for biotech** | Cheapest biotech fund, spread in near-equal slices across the young drug makers |
 | BOTZ | **Default for robotics** | Mostly profitable leaders; down 12.6% this year, so less chasing |
 | QTUM | **Default for quantum, small** | Owns every quantum name in small slices beside profitable chip firms |
-| CRSP | Full report | Has an approved product and $2.28B cash against a $3.9B value |
-| LLY | Full report, for the main 10 to 15 (not the sleeve) | Profitable and already doing AI drug discovery and gene editing |
-| ISRG | Full report, for the main 10 to 15 | The robot business that already earns money |
+| [CRSP](crsp.md) | Watchlist | Has an approved product and $2.28B cash against a $3.9B value |
+| [LLY](lly.md) | Core watchlist | Profitable and already doing AI drug discovery and gene editing |
+| [ISRG](isrg.md) | Core watchlist | The robot business that already earns money |
 | BEAM | Watch | Approval filing due; report after it is filed |
 | NTLA | Watch | All hangs on a Mar 10, 2027 decision |
 | IBB | Pass | Mostly older big drug makers, less "next wave" |
@@ -172,26 +167,13 @@ Fund sources: [stockanalysis.com](https://stockanalysis.com/etf/xbi/holdings/) f
 | UFO, ARKX, NLR, URA | Pass | Not sleeve waves now |
 | PHOS, GRDX, paid clubs, private pre-listing deals | Avoid | Paid promotion or no way to check |
 
-## 4) Recommended sleeve for $10,000
+## 4) Exposure and evidence
 
-| Holding | Dollars | Lot 1 (now) | Lot 2 (+2 weeks) | Lot 3 (+4 weeks) | Loss-making part, estimate |
-| --- | --- | --- | --- | --- | --- |
-| XBI | $500 | $167 | $167 | $166 | about $340 (68%) |
-| BOTZ | $250 | $84 | $83 | $83 | small; all of its top 10 earn money (rest not checked) |
-| QTUM | $150 | $50 | $50 | $50 | about $25 (the 16% pure quantum) |
-| 1 single name after a passing report | $100 | | | | $100 |
-| **Total** | **$1,000** | **$301** | **$300** | **$299** | **about $470** |
+Treat the entire proposed amount in these funds as speculative until each holding has a dated weight, profitability check and shared-risk classification. Count all of QTUM and BOTZ toward the AI limit in the meantime. Inspect each underlying company against the single-stock cap before entry. The earlier top-10 samples cannot establish a ceiling on losses or a full look-through.
 
-Lots: buy the next one early if the price falls 10% from the last buy. The $100 stays in cash until a report passes.
+- [State Street XBI](https://www.ssga.com/us/en/institutional/etfs/state-street-spdr-sp-biotech-etf-xbi) · 158 holdings on Dec 24. The top 10 totaled 15.48% on Dec 23.
+- [Defiance QTUM](https://www.defianceetfs.com/qtum/) · 91 holdings. On Dec 24 IQM was 1.71%, Broadcom 1.40% and CoreWeave 1.35%.
+- [Global X BOTZ](https://www.globalxetfs.com/funds/botz) · Intuitive Surgical about 10.31% and Nvidia 5.53% in the Dec 24 snapshot.
+- [iShares IBB](https://www.ishares.com/us/products/239699/ishares-biotechnology-etf) · 250 holdings on Dec 24. A larger stock count can still mean more weight in a few large companies.
 
-| Point to watch | Why it matters |
-| --- | --- |
-| The funds hold many loss-makers | Counting them, XBI alone uses about $340 of the $500 cap. Any other loss-making stock elsewhere in the portfolio shares the same $500 |
-| The $470 is an estimate with about $30 of room | Loss-makers in the unchecked parts of BOTZ and QTUM could use it up |
-| The fund-counting is a choice | The checklist treats a wide fund differently from 1 stock. Counting XBI this way is the careful reading. Raising the sleeve above $1,000 needs your yes to raise the cap |
-| AI overlap | QTUM and BOTZ add Nvidia, Broadcom, Arm, Oracle, CoreWeave exposure; count it toward the 30% AI cap |
-| Timing | XBI is up a lot in 1 year; that is why it is bought in 3 lots |
-
-## Not checked
-
-Claims marked "not checked" above; how much of BOTZ, QTUM and IBB loses money beyond the top holdings; IQM's results; a single midday price for Insilico. Company figures taken from press summaries should be confirmed in filings during the full report.
+Open items include unchecked claims marked above, full fund weights and classifications, and a reliable closing price for Insilico. Review each fund before assuming it diversifies an existing position.

@@ -135,11 +135,9 @@ Sell if:
 
 Review date: the day after the next earnings report.
 
-## 7. Mechanics — Limit orders only
+## 7. Mechanics and purchase conditions
 
-- At $450 or less, in 3 or more equal lots over 1 to 2 months: every 2 weeks, or sooner on a 10% drop from the last lot.
-- Keep at least 1 lot for after the Jan 27 report.
-- Codex's challenge is done (Dec 25); Eugene makes the final call.
+At or below $450, require room under the shared AI cap and higher free cash flow after finance-lease payments per share year over year in the next release. Avoid subtracting lease payments twice. Follow the [portfolio example](../portfolio-example.md) for sizing and timing. No order is implied.
 
 ## Catalysts
 
