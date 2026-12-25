@@ -19,7 +19,7 @@ Last updated: 2026-12-25
 
 ## Shorthand
 
-- **"p" = position summary.** One section per Robinhood account, each with: a positions table (shares, average cost, price, invested, value, gain $ and %) ending in a total row; cash and how much of it open orders hold; open orders, each with the stock's current price. Totals are computed in code. Shown in chat only, never saved to the repo.
+- **"p" = position summary.** One section per Robinhood account, each with: a positions table (shares, average cost, price, invested, value, gain $ and %) ending in a total row; cash and how much of it open orders hold; open orders, each with the stock's current price. Totals are computed in code. Exclude USDC everywhere (holdings, deposits and cash figures): it pays contractors and isn't an investment. Shown in chat only, never saved to the repo.
 - A shorthand defined here overrides the usual meaning of that single letter.
 
 ## Following big investors
