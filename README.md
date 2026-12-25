@@ -3,14 +3,14 @@
 Read the [shared investing rules](CLAUDE.md) first. The [agent entry point](AGENTS.md) points to the same rules.
 
 **Long-term investing**
-- [Portfolio example](portfolio-example.md) · Ranked research priorities, entry conditions, next-wave funds, reserve and exit tests.
+- [Portfolio example](portfolio-example.md) · Conditional budgets after the [upside screen](stock-buy-checklist.md#analyst-and-price-checks), high targets, reserve and exit tests.
 - [Stock Buy Checklist](stock-buy-checklist.md): business-specific financial tests, entry price, risk limits and review rules for long-term holds.
 
 **Stock research**
 
 This list is the only watchlist. These are dated research notes. Check the date inside each note before using its conclusion. New and refreshed reports follow the [template](theses/_template.md), including analyst comparisons and the highest 20-session average.
 
-- Conditional starters. The price alone never clears a purchase.
+- Conditional starters. Historical verdicts below require the current [upside screen](stock-buy-checklist.md#analyst-and-price-checks) and a fresh review.
   - [Microsoft (MSFT)](theses/msft.md): starter at $450 or less (Codex: watchlist at $400). Top quality near a 5-year-low valuation; OpenAI is 11% of sales.
   - [Uber (UBER)](theses/uber.md): starter at $59 or less (Codex: watchlist at $49). Record free cash flow, 14 to 15x forward earnings; robotaxi risk.
 - Watchlist, conditional on operating and price tests:

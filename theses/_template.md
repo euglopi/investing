@@ -71,6 +71,8 @@ Market cap (date).
 - **Year to date:** Prior close, current return, high and low with dates, drop from high, peak 20-session average with dates and discount.
 - **[Investor purchases and sales](../tracking-investor-trades.md#comparing-entry-prices):** Source, fund, dates, terms, entry and exit prices, gap to today, last confirmed stake and effect on the case.
 
+Apply the [analyst and price checks](../stock-buy-checklist.md#analyst-and-price-checks). Record both price limits, the binding limit, high multiples and their weight in the ranking.
+
 | Source and date | Horizon | Buy / Hold / Sell | Buy % | Target count | Mean / median | Low to high | Upside | Discount |
 |---|---|---|---|---|---|---|---|---|
 | Robinhood | | | | | | | | |
