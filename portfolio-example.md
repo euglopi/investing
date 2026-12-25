@@ -32,7 +32,7 @@ Quarterly changes use [Appaloosa’s June filing](https://www.sec.gov/Archives/e
 
 - [Tesla](theses/tsla.md) is a conditional regular target based on vehicles and storage. Its [Q3 results](https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf#page=7) show why driverless operations need to prove themselves. The $160 business limit is stricter than either analyst cutoff. No waiver applies.
 - [Alphabet](theses/googl.md)'s business ceiling is $264. No analyst-high exception is needed.
-- [Uber](theses/uber.md) clears its first-lot price ($63) at the Dec 24 close of $61.67; the rest of the position needs $59. Pershing’s reported position is dated evidence. No current holding or new purchase is inferred. [MercadoLibre](theses/meli.md) clears its first-lot price ($1,795) at $1,529.80; later lots need $1,335 and the Feb 23 results. [TSMC](theses/tsm.md) needs $230, its business value.
+- [Uber](theses/uber.md) clears its first-lot price ($63) at the Dec 24 close of $61.67; the rest of the position needs $59. Pershing’s reported position is dated evidence. No current holding or new purchase is inferred. [MercadoLibre](theses/meli.md) at $1,529.80 fails the current 50% screen. Recheck at $1,420. Later lots need $1,335 and the Feb 23 results. [TSMC](theses/tsm.md) needs $230, its business value.
 - [Kratos](theses/ktos.md), [Cameco](theses/ccj.md) and [First Solar](theses/fslr.md) account for 21% of this historical example. The first 2 are above their review prices. First Solar is a pass. None qualifies at the Dec 24 close.
 
 ## Next Wave breakouts

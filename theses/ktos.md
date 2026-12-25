@@ -95,7 +95,7 @@ The central case more than doubles Q3 annualized sales. A 7% net margin requires
 | [S&P Global](https://stockanalysis.com/stocks/ktos/forecast/) | 24 / 1 / 0 | 96.0% | Panel 25 | $70.88 / $70.00 | $45.00–$120.00 | +110.9% | 52.6% |
 | [TipRanks](https://www.tipranks.com/stocks/ktos/forecast) | 22 / 1 / 0 | 95.7% | 23 | $70.45 / undisclosed | $46.00–$120.00 | +109.6% | 52.3% |
 
-Retrieved Dec 25. S&P and TipRanks cover 12 months. TipRanks uses the latest 3 months. Robinhood’s target horizon is unconfirmed, so it stays separate. Panels overlap. Missing medians and target counts are undisclosed here. Buy includes strong buys. Highs imply 3.57× at the close and 7.24× at the first review price. The 30% upside test alone allows $54.52. Business value is lower. J.P. Morgan cut $86 to $51 on Nov 30. A 3× outcome would need substantially better contract economics or a much richer multiple. The issuer and date of the panel high remain unconfirmed. The top target lacks a verified profit case and gets no extra weight.
+Retrieved Dec 25. S&P and TipRanks cover 12 months. TipRanks uses the latest 3 months. Robinhood’s target horizon is unconfirmed, so it stays separate. Panels overlap. Missing medians and target counts are undisclosed here. Buy includes strong buys. Highs imply 3.57× at the close and 7.24× at the first review price. The 50% upside test alone allows $47.25. Business value is lower. J.P. Morgan cut $86 to $51 on Nov 30. A 3× outcome would need substantially better contract economics or a much richer multiple. The issuer and date of the panel high remain unconfirmed. The top target lacks a verified profit case and gets no extra weight.
 
 ### Investor purchases and sales
 

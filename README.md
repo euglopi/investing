@@ -3,7 +3,7 @@
 Read the [shared investing rules](CLAUDE.md) first. The [agent entry point](AGENTS.md) points to the same rules.
 
 **Seasonal investing**
-- [January to June 2027 portfolio proposal](seasonal-portfolio.md) · 10 ranked main candidates, 7 separate Unicorn Hunt ideas, price limits, weekly amounts and decisions still open.
+- [January to June 2027 portfolio proposal](seasonal-portfolio.md) · 10 ranked main candidates, 50% average upside goal and documented exceptions, 7 separate Unicorn Hunt ideas, price limits, weekly amounts and decisions still open.
 
 **Long-term investing**
 - [Portfolio example](portfolio-example.md) · Regular stocks and Next Wave with dollar allocations, budget percentages, [12-month forecast ranges, Buy ratings and trailing comparisons](portfolio-example.md#regular-stock-targets), [sector and AI exposure](portfolio-example.md#sector-and-industry-weights), price checks and exits.
@@ -15,9 +15,9 @@ This list is the only watchlist. These are dated research notes. Check the date 
 
 - Conditional starters. Historical verdicts below require the current [upside screen](stock-buy-checklist.md#analyst-and-price-checks) and a fresh review.
   - [Uber (UBER)](theses/uber.md): starter, first lot at $63 or less, rest at $59 or less (Codex: watchlist at $49). Record free cash flow, 14 to 15x forward earnings; robotaxi risk.
-  - [MercadoLibre (MELI)](theses/meli.md): starter, first lot at $1,795 or less; later lots at $1,335 or less after the Feb 23 results show margins and loan losses holding.
-  - [Microsoft (MSFT)](theses/msft.md): starter at $450 or less (Codex: watchlist at $400). Not in the current 12-stock example.
 - Watchlist, conditional on operating and price tests:
+  - [MercadoLibre (MELI)](theses/meli.md) · Review at $1,420. Later lots need $1,335 and results supporting margins and loan quality.
+  - [Microsoft (MSFT)](theses/msft.md) · Review at $423.54. The 50% screen is tighter than the $450 business limit.
   - [Alnylam Pharmaceuticals (ALNY)](theses/alny.md) · Review at $171.76 or less. New patient starts must sustain earnings after the tax gain fades.
   - [Arrowhead Pharmaceuticals (ARWR)](theses/arwr.md) · No entry. The May 2 FDA review is real. Paid use and cash through a delay remain unproven.
   - [Cameco (CCJ)](theses/ccj.md) · Review at $26.57 or less. Contract prices reset slowly and partners keep part of the cash.

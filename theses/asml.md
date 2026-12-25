@@ -3,6 +3,8 @@
 Last updated: 2026-12-25
 
 **Status:** Watchlist
+
+**Dec 24 seasonal comparison.** The US listing closed at $1,344.54. Use this exact quote for the current screen. Earlier rounded valuation examples below use $1,346. [S&P Global](https://stockanalysis.com/stocks/asml/forecast/) gives $1,971, or 46.59% upside. [TipRanks](https://www.tipranks.com/stocks/asml/forecast) gives $2,421.75, or 80.1%. Only the first sets the usual $1,314 analyst limit. ASML alone supplies commercial extreme ultraviolet machines. Its optics, light sources and customer qualification took years to develop. That supports a ranking exception only. Losing exclusive supply, losing access to key buyers or a cut to forward orders ends it. At $1,314 a $45 earnings case at 22 times profit implies $990, down 24.7%. Check the [Jan 27 outlook](https://www.investor.asml.com/). The existing business limit remains $910.
 **Verdict:** The only maker of EUV machines is still growing fast, but at $1,346 the price needs growth to carry on with no real chip downturn.
 **Key unknown:** Whether chipmakers keep adding capacity after 2028 at today's pace.
 **Confidence:** Medium.

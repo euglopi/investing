@@ -139,7 +139,7 @@ $216B market cap (Dec 24, 2026).
 
 **Dec 24 price check.** The [regular close](https://finance.yahoo.com/quote/GEV/history/) was $813.74, +31.9% / -10.0% / -32.0% versus the trailing 12-month low / average close / high. The S&P and TipRanks highs imply 1.72× here and 2.53× at the limit. Panels overlap. No added weight for a high without verified assumptions.
 
-The 30% S&P upside test gives $843.84. The business is worth $553.46 discounted at 15%. The tighter first and full position limit is **$553.45**, 32.0% below the close. Use $44 of profit at 22× before rounding. No separate payout assumed. Test the next orders against the cost of adding capacity. This is a watch price. Measure AI exposure across all positions before buying.
+The 50% S&P upside test gives $731.64. The Dec 24 close fails the analyst test. The business is worth $553.46 discounted at 15%. The tighter first and full position limit is **$553.45**, 32.0% below the close. Use $44 of profit at 22× before rounding. No separate payout assumed. Test the next orders against the cost of adding capacity. This is a watch price. Measure AI exposure across all positions before buying.
 
 - **Revisions, disagreement, missing data and what could break the estimates:** Morgan Stanley (Dec 17), Citi (Dec 14) and BMO (Dec 8) trimmed targets. Targets span $498 to $1,400. Profit estimates ($16 a share for 2026, $27 for 2027) depend on turbine prices holding and Wind losses ending. 2030 company targets are due at a spring 2027 investor day.
 
