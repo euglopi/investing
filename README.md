@@ -3,7 +3,7 @@
 Read the [shared investing rules](CLAUDE.md) first. The [agent entry point](AGENTS.md) points to the same rules.
 
 **Long-term investing**
-- [Portfolio example](portfolio-example.md) · Regular stocks and Next Wave with dollar allocations, budget percentages, [12-month forecasts and trailing comparisons](portfolio-example.md#regular-stock-targets), [sector and AI exposure](portfolio-example.md#sector-and-industry-weights), price checks and exits.
+- [Portfolio example](portfolio-example.md) · Regular stocks and Next Wave with dollar allocations, budget percentages, [12-month forecast ranges, Buy ratings and trailing comparisons](portfolio-example.md#regular-stock-targets), [sector and AI exposure](portfolio-example.md#sector-and-industry-weights), price checks and exits.
 - [Stock Buy Checklist](stock-buy-checklist.md): business-specific financial tests, entry price, risk limits and review rules for long-term holds.
 
 **Stock research**
