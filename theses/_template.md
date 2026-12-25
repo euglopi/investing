@@ -1,5 +1,9 @@
 # Company (TICKER)
 
+Last updated: 2026-12-25
+
+<!-- Replace the date and use the appropriate valuation and debt measures for this industry. -->
+
 **Status:** Buy / Starter / Hold / Hold, don't add / Watchlist / Pass
 **Verdict:** One sentence.
 **Key unknown:** The one thing that would change the call.
@@ -23,6 +27,10 @@ Market cap (date).
 
 ## 3. Financial health — Result
 
+- **Business type and applicable tests:**
+- **3–5 year cash per share, dilution and payback:**
+- **Funding needs in a downturn and next large maturity:**
+
 | Item | Latest quarter (date) |
 |---|---|
 | Sales growth | |
@@ -40,12 +48,14 @@ Market cap (date).
 
 ## 4. Valuation — Result
 
-| Case | P/E | Price | vs. today |
+- **Holding period, required return, case assumptions and maximum entry price:**
+
+| Case | Valuation multiple | Price | vs. today |
 |---|---|---|---|
 | **Today (date)** | Trailing / forward range | Official close | — |
-| Bear: earnings __% below consensus | | | |
-| Base | | | |
-| Bull | | | |
+| Downside and driver | | | |
+| Central and driver | | | |
+| Upside and driver | | | |
 
 | Benchmark | P/E (date) | Stock vs. it |
 |---|---|---|
@@ -56,9 +66,19 @@ Market cap (date).
 | PEG | | |
 
 - **Leader?** Premium or discount, and what the price implies.
-- **Analysts (date):** Buy / Hold / Sell counts; average and range of price targets.
+- **Year to date:** Prior close, current return, high and low with dates, drop from high, peak 20-session average with dates and discount.
+- **Known investor purchases:** Source, fund, dates, terms, confirmed or estimated price, difference from today, subsequent changes.
+
+| Source and date | Horizon | Buy / Hold / Sell | Buy % | Target count | Mean / median | Low to high | Upside | Discount |
+|---|---|---|---|---|---|---|---|---|
+| Robinhood | | | | | | | | |
+| Other source | | | | | | | | |
+
+- **Revisions, disagreement, missing data and what could break the estimates:**
 
 ## 5. Position size — Result
+
+- **Loss budget, exposure through funds and shared risks:** Keep personal figures private.
 
 ## 6. Exit plan — Result
 
@@ -75,7 +95,11 @@ Sell if:
 
 ## Short-term (playbook) — Trade / No trade
 
-Why, in one line.
+Catalyst, attention, volume, relative strength, exit signal and deadline, or why there is no trade.
+
+## Checklist review
+
+List an unusual case, replacement test, counterexample and approval status only if needed.
 
 ## Changes
 

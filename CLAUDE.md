@@ -13,8 +13,8 @@ Last updated: 2026-12-25
 
 ## Who does what
 
-- Claude runs every checklist and playbook step, including step 0, and gives a verdict with evidence for and against. Eugene makes the final call.
-- Every correction Eugene makes becomes a rule in this file, in the same change as the fix.
+- Run every applicable checklist or playbook step, including step 0. Give evidence for and against. Label preliminary comparisons as screens. A screen alone never clears a buy. Eugene makes the final call.
+- Save every correction Eugene makes and agreed refinements on GitHub in the same change. Keep research policy in its owning checklist or playbook and shared working rules here. Follow [Refining the checklist](stock-buy-checklist.md#refining-the-checklist).
 - Change only what Eugene asks for. Propose any other changes and wait for a yes.
 
 ## Shorthand
@@ -26,8 +26,8 @@ Last updated: 2026-12-25
 
 - Filings are a source of ideas, not buy signals. Every idea goes through the checklist or the playbook.
 - Check every claim in a stock pitch (social posts, newsletters) against the filings and current data. Say what's wrong or missing.
-- Purchase prices are rarely disclosed. A 13F shows only quarter-end value. 13Ds and Form 4s show exact trade prices. Label any price worked out from other data as an estimate and show how it was worked out.
 - A saved collection of posts (for example an Instagram collection) is checked in 1 run and reported in 1 message, never in batches with stops between them: for each post the link, who posted it, and a Claim | Check table (true / false / misleading / opinion) with dated numbers and sources; then the stocks worth running through the checklist and a 1-line recommendation. Transcripts and captions stay outside the repo.
+- Follow the [entry price evidence rules](tracking-investor-trades.md#comparing-entry-prices). Identify the filer, fund, security, transaction and reporting dates. Separate disclosed prices, ranges, estimated costs and missing data.
 - Pershing Square is tracked with a weekly filings digest (Saturday mornings) and real-time EDGAR feed alerts. See [Tracking Investor Trades](tracking-investor-trades.md).
 
 ## Report standard
@@ -48,25 +48,22 @@ Last updated: 2026-12-25
 
 ### Debt (section 3), how it's figured (not written in reports)
 
-- Debt table: cash ÷ debt, net debt ÷ EBITDA (the checklist test: under 3), debt ÷ EBITDA, interest coverage, credit rating (S&P / Moody's, with any watch or outlook change). Show the company, its two closest peers and the industry.
+- For ordinary operating companies, use the debt table. For banks, insurers and other exceptions, replace unsuitable measures with the industry tests in [step 3](stock-buy-checklist.md#3-financial-health) and explain why. Debt table: cash ÷ debt, net debt ÷ EBITDA (the checklist test: under 3), debt ÷ EBITDA, interest coverage, credit rating (S&P / Moody's, with any watch or outlook change). Show the company, its two closest peers and the industry.
 - Company and peer figures from StockAnalysis (debt includes leases), so all compare on one basis; industry figures from Damodaran. Write "Not published" where no industry figure exists.
 - Show free cash flow (last 12 months) as a share of operating profit, so paper gains on investments don't hide a cash shortfall.
 
 ### Valuation (section 4), how it's figured (not written in reports)
 
-- Today row: official closing price (not the last trade); trailing P/E from Robinhood (sources agree); forward P/E as a range across sources that disagree, named in Sources.
+- Today row: official closing price (not the last trade); trailing P/E from Robinhood (check any disagreement); forward P/E as a range across comparable sources that disagree, named in Sources. Use matching periods and share classes. Use a suitable alternate measure where earnings multiples would mislead.
 - Trailing P/E = price ÷ reported earnings (last 12 months). Forward P/E = price ÷ analysts' estimate; never call it "actual." Label valuation "P/E," not "x next year's earnings."
-- Scenario P/Es: Bear = earnings 20% below consensus at the 5-year low P/E or today's forward P/E, whichever is lower; Base = consensus at the S&P 500's forward P/E; Bull = consensus at the 5-year median P/E.
-- The scenario P/E column names the benchmark used (for example "5-year low") instead of repeating its number.
-- Scenarios: no EPS column. Price = consensus earnings × P/E; a case that changes earnings says so in its label (for example "Bear: earnings 30% below consensus"). Prices built on forward ranges are ranges.
-- Benchmarks: industry, closest rivals, S&P 500, own 5-year range, PEG. PEG uses expected EPS growth, never revenue growth.
-- Add the leader premium/discount and analyst ratings.
+- Use [step 4](stock-buy-checklist.md#4-what-is-the-most-you-would-pay) for downside, central and upside assumptions. Use the same time horizon and matching accounting basis. Justify the valuation in each case and name the driver. Record a maximum purchase price independently of analyst targets.
+- Apply the [analyst and price checks](stock-buy-checklist.md#analyst-and-price-checks) to every new or refreshed priority and comparison. Keep historical reports dated. Distinguish analyst targets from our estimates and market prices.
 
 ## Research standards
 
 - Use current data, with dates, and link sources.
 - Keep facts, estimates and opinions clearly separate.
-- Compare valuation on the same basis (forward vs. forward, past vs. past) against the industry, the closest rivals, the stock's own 5-year range, the market and its growth (PEG). Note whether the company is the market leader and whether its premium or discount makes sense. Use the P/E table in the checklist.
+- Use the checklist’s valuation comparisons. Explain whether a leader’s premium or discount is justified. State why each omitted comparison would mislead and give a suitable replacement.
 - Not personal financial advice.
 
 ## Repo upkeep
