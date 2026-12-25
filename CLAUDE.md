@@ -2,7 +2,7 @@
 
 How this repo is organized and the rules for adding to it. Claude reads this file automatically when working in the repo.
 
-Last updated: 2026-12-12
+Last updated: 2026-12-25
 
 ## Two separate strategies
 
@@ -16,6 +16,11 @@ Last updated: 2026-12-12
 - Claude runs every checklist and playbook step, including step 0, and gives a verdict with evidence for and against. Eugene makes the final call.
 - Every correction Eugene makes becomes a rule in this file, in the same change as the fix.
 - Change only what Eugene asks for. Propose any other changes and wait for a yes.
+
+## Shorthand
+
+- **"p" = position summary.** One section per Robinhood account, each with: a positions table (shares, average cost, price, invested, value, gain $ and %) ending in a total row; cash and how much of it open orders hold; open orders, each with the stock's current price. Totals are computed in code. Shown in chat only, never saved to the repo.
+- A shorthand defined here overrides the usual meaning of that single letter.
 
 ## Following big investors
 
