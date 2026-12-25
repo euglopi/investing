@@ -142,9 +142,9 @@ Sell if:
 
 Review with each earnings report. Add only if margin is rising year over year.
 
-## 7. Mechanics — Limit orders only
+## 7. Mechanics and purchase conditions
 
-No order now. If the price reaches $1,335, or the Feb 23, 2027 results show operating margin recovering toward 8%: limit orders in 3 or more equal lots over 1 to 2 months (a lot every 2 weeks, or sooner on a 10% drop from the last lot), under 5% of capital in total, after confirming the app accepts a limit order on a fraction of a share. Codex's challenge is done (Dec 25); Eugene makes the final call.
+Both conditions must pass before buying. The price is at or below $1,335 and the next results show at least 7% operating margin with loan-loss charges growing no faster than the loan book. A reporting date alone only reopens the review. Follow the [portfolio example](../portfolio-example.md) for sizing and timing. No order is implied.
 
 ## Catalysts
 

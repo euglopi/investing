@@ -113,9 +113,9 @@ Sell if:
 
 Review after Q4 results.
 
-## 7. Mechanics — Limit orders only
+## 7. Mechanics and purchase conditions
 
-Three equal lots at $59 or less, two weeks apart, or sooner on a 10% drop from the last lot. Codex's challenge is done (Dec 25); Eugene makes the final call.
+At or below $59, verify deal funding first. Hold lots 3 and 4 unless fourth-quarter free cash flow excluding the benefit from building insurance reserves rises year over year. If the comparison is unavailable, wait. Follow the [portfolio example](../portfolio-example.md) for sizing and timing. No order is implied.
 
 ## Catalysts
 
